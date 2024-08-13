@@ -18,11 +18,9 @@ In this Micro Sprint you will:
 
 ### Exchange Bliss 5 minute audio interviews
 
-https://github.com/user-attachments/assets/1cfe0550-1bc4-44a6-9abf-fa0616d8a5cf
+[Entrevista 1](https://github.com/user-attachments/assets/1cfe0550-1bc4-44a6-9abf-fa0616d8a5cf)
 
-<audio controls>
-  <source src=https://github.com/dcuevasa/imagenes/blob/9d4c7298710075514786794d4bfc9b8756f51714/audio1884319376.m4a type="audio/mpeg">
-</audio>
+[Entrevista 2](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
 
 
 ### Exchange Bliss Full audio interviews
