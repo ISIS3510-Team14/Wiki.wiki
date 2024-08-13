@@ -9,3 +9,11 @@ In this Micro Sprint you will:
 2. ExchangeBliss: Simplifying the Journey
 3. Los Andes Parking App
 4. Turn Machine
+
+## Interview
+
+### Interview script
+
+[Interview Script (Exchange Bliss).docx](https://github.com/user-attachments/files/16604247/Interview.Script.Exchange.Bliss.docx)
+
+
