@@ -18,12 +18,10 @@ In this Micro Sprint you will:
 
 ### Exchange Bliss 5 minute audio interviews
 
-[Entrevista 1](https://github.com/user-attachments/assets/1cfe0550-1bc4-44a6-9abf-fa0616d8a5cf)
-
-[Entrevista 2](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
-
+https://github.com/user-attachments/assets/1cfe0550-1bc4-44a6-9abf-fa0616d8a5cf
 
 ### Exchange Bliss Full audio interviews
 
+[Full interview 2](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
 
 
