@@ -24,4 +24,8 @@ https://github.com/user-attachments/assets/1cfe0550-1bc4-44a6-9abf-fa0616d8a5cf
 
 [Full interview 2](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
 
+### Insights
+
+[Insights (Maria Alejandra Estrada Garcia)](https://github.com/user-attachments/files/16607229/Insights.docx)
+
 
