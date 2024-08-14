@@ -32,4 +32,5 @@ In this Micro Sprint you will:
 
 [Insights (Maria Alejandra Estrada Garcia)](https://github.com/user-attachments/files/16607229/Insights.docx)
 
+[Insights (David Cuevas Alba)](https://github.com/user-attachments/files/16615532/Insights.docx)
 
