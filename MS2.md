@@ -26,7 +26,7 @@ In this Micro Sprint you will:
 
 [Full interview 2](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
 
-### Insights
+## Insights
 
 [Insights (Maria Alejandra Estrada Garcia)](https://github.com/user-attachments/files/16607229/Insights.docx)
 
