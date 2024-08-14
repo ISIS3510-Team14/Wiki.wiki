@@ -18,9 +18,11 @@ In this Micro Sprint you will:
 
 ### Exchange Bliss 5 minute audio interviews
 
-https://github.com/user-attachments/assets/1cfe0550-1bc4-44a6-9abf-fa0616d8a5cf
+[5 min interview audio - Maria Alejandra Estrada Garcia](https://github.com/user-attachments/files/16607245/5.min.interview.audio.zip)
 
 ### Exchange Bliss Full audio interviews
+
+[Full interview audio - Maria Alejandra Estrada Garcia](https://github.com/user-attachments/files/16607248/Full.interview.audio.zip)
 
 [Full interview 2](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
 
