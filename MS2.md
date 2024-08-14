@@ -28,6 +28,8 @@ In this Micro Sprint you will:
 
 ## Insights
 
+### Exchange Bliss
+
 [Insights (Maria Alejandra Estrada Garcia)](https://github.com/user-attachments/files/16607229/Insights.docx)
 
 
