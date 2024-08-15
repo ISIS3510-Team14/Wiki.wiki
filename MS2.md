@@ -43,3 +43,12 @@ In this Micro Sprint you will:
 
 [Insights (David Cuevas Alba)](https://github.com/user-attachments/files/16615532/Insights.docx)
 
+## Ideate
+
+### Brainstorming ideas
+
+![IMG_0411](https://github.com/user-attachments/assets/9179a52b-c9d0-4959-b126-3e2798343d27)
+![IMG_0413](https://github.com/user-attachments/assets/daaa6fbd-a0ba-40a6-a754-c37dbd113fd7)
+
+
+
