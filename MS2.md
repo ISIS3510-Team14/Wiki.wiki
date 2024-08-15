@@ -22,12 +22,18 @@ In this Micro Sprint you will:
 
 [5 minute interview audio - David Cuevas Alba](https://github.com/user-attachments/files/16615787/exchange_bliss_interview_2.zip)
 
+[5 minute interview audio - Marilyn Joven Fonseca](https://github.com/user-attachments/files/16621038/croppedInterview.zip)
+
 
 ### Exchange Bliss Full audio interviews
 
 [Full interview audio - Maria Alejandra Estrada Garcia](https://github.com/user-attachments/files/16607248/Full.interview.audio.zip)
 
 [Full interview audio - David Cuevas Alba](https://github.com/user-attachments/files/16606274/audio1884319376.zip)
+
+[Full interview audio - Marilyn Joven Fonseca](https://github.com/user-attachments/files/16621036/Interview.zip)
+
+
 
 ## Insights
 
