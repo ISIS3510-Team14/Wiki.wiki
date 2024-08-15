@@ -47,8 +47,9 @@ In this Micro Sprint you will:
 
 ### Brainstorming ideas
 
-![IMG_0411](https://github.com/user-attachments/assets/9179a52b-c9d0-4959-b126-3e2798343d27)
-![IMG_0413](https://github.com/user-attachments/assets/daaa6fbd-a0ba-40a6-a754-c37dbd113fd7)
+https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg
+
+https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg
 
 
 
