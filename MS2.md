@@ -62,6 +62,8 @@ In this Micro Sprint you will:
 
 [Insights (David Cuevas Alba)](https://github.com/user-attachments/files/16615532/Insights.docx)
 
+### Green Campus
+
 ## Ideate
 
 ### Brainstorming ideas
@@ -71,4 +73,6 @@ https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg
 https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg
 
 
+### Customer Journey Map
 
+### Green Campus
