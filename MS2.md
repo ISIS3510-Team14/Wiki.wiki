@@ -41,7 +41,7 @@ In this Micro Sprint you will:
 
 #### Interview script
 
-[Interview Script (Green Campus).docx](fatal)
+[Interview Script (Green Campus).docx](falta)
 
 #### 5 minute audio interviews
 
@@ -50,7 +50,6 @@ In this Micro Sprint you will:
 #### Full audio interviews
 
 [Full interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16625062/entrevista_original.zip)
-
 
 
 
