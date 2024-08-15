@@ -41,7 +41,7 @@ In this Micro Sprint you will:
 
 #### Interview script
 
-[Interview Script (Green Campus).docx](falta)
+[Interview Script (Green Campus).docx](https://github.com/user-attachments/files/16629890/Script.Green.Campus.docx)
 
 #### 5 minute audio interviews
 
