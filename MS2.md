@@ -3,12 +3,14 @@ In this Micro Sprint you will:
 - Explore different methods for collecting and analyzing data from a context.  
 - Analyze constraints and motivational elements that impact design decisions and you will get a deeper understanding of the Design Thinking methodology
 
+
 ## Problems Selected
 
 1. Green Campus
 2. ExchangeBliss: Simplifying the Journey
 3. Los Andes Parking App
 4. Turn Machine
+
 
 ## Interviews
 
@@ -26,7 +28,6 @@ In this Micro Sprint you will:
 
 [5 minute interview audio - Marilyn Joven Fonseca](https://github.com/user-attachments/files/16621038/croppedInterview.zip)
 
-
 #### Full audio interviews
 
 [Full interview audio - Maria Alejandra Estrada Garcia](https://github.com/user-attachments/files/16607248/Full.interview.audio.zip)
@@ -35,11 +36,12 @@ In this Micro Sprint you will:
 
 [Full interview audio - Marilyn Joven Fonseca](https://github.com/user-attachments/files/16621036/Interview.zip)
 
-### Exchange Bliss 
+
+### Green Campus
 
 #### Interview script
 
-[Interview Script (Green Campus).docx](https://github.com/user-attachments/files/16604247/Interview.Script.Exchange.Bliss.docx)
+[Interview Script (Green Campus).docx](fatal)
 
 #### 5 minute audio interviews
 
