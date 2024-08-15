@@ -73,6 +73,9 @@ https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg
 https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg
 
 
-### Customer Journey Map
+## Customer Journey Map
 
-#### Green Campus
+### Green Campus
+
+![CJM GreenCampus](https://github.com/user-attachments/assets/1cfe1504-e78a-4b3d-b90b-fcba386019e8)
+
