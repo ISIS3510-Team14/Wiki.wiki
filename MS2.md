@@ -43,11 +43,11 @@ In this Micro Sprint you will:
 
 #### 5 minute audio interviews
 
-[5 minute interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16607245/5.min.interview.audio.zip)
+[5 minute interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16625070/entrevista_cortada.zip)
 
 #### Full audio interviews
 
-[Full interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16607248/Full.interview.audio.zip)
+[Full interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16625062/entrevista_original.zip)
 
 
 
