@@ -67,6 +67,10 @@ In this Micro Sprint you will:
 
 ### Green Campus
 
+[Insights (Eduardo José Herrera Alba)](https://github.com/user-attachments/files/16632893/interview_insights_eduardo.docx)
+
+
+
 ## Ideate
 
 ### Brainstorming ideas
