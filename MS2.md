@@ -79,3 +79,9 @@ https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg
 
 ![CJM GreenCampus](https://github.com/user-attachments/assets/1cfe1504-e78a-4b3d-b90b-fcba386019e8)
 
+### Exchange Bliss: Simplying the problem
+
+![Whiteboard](https://github.com/user-attachments/assets/00dcee0e-f790-440f-a987-95aabe6a8bdb)
+
+
+
