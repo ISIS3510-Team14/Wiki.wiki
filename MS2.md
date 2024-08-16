@@ -75,10 +75,11 @@ In this Micro Sprint you will:
 
 ### Brainstorming ideas
 
-https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg
+[Exchange Bliss](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg)
+![](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg)
 
-https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg
-
+[Green Campus](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg)
+![](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg)
 
 ## Customer Journey Map
 
