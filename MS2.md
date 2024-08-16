@@ -69,6 +69,7 @@ In this Micro Sprint you will:
 
 [Insights (Eduardo José Herrera Alba)](https://github.com/user-attachments/files/16632893/interview_insights_eduardo.docx)
 
+[Insights (Lina María Gómez Mesa)](https://github.com/user-attachments/files/16642301/Lina.Maria.Gomez.Mesa.docx)
 
 
 ## Ideate
