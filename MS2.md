@@ -62,6 +62,9 @@ In this Micro Sprint you will:
 
 [Insights (David Cuevas Alba)](https://github.com/user-attachments/files/16615532/Insights.docx)
 
+[Insights (Marilyn Joven Fonseca)](https://github.com/user-attachments/files/16631857/Insights.docx)
+
+
 ### Green Campus
 
 ## Ideate
