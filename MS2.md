@@ -157,7 +157,7 @@ Recycled places, competence, users, and information are the four basic concepts.
 
 ![Whiteboard](https://github.com/user-attachments/assets/00dcee0e-f790-440f-a987-95aabe6a8bdb)
 
-#Prototype
+# Prototype
 
 ## Mockup
 
