@@ -47,6 +47,9 @@ In this Micro Sprint you will:
 #### 5 minute audio interviews
 
 [5 minute interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16625070/entrevista_cortada.zip)
+[5 minute interview audio - Ernesto Jose Duarte Mantilla] Uploading Interview Valeria.mp4…
+
+
 
 #### Full audio interviews
 
