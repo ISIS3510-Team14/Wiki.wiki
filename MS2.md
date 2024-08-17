@@ -82,26 +82,26 @@ In this Micro Sprint you will:
 ### Overview of the Brainstorming Session (C2)
 
 *Objective:*  
-To generate innovative solutions for two identified problems at Universidad de los Andes, Bogotá, Colombia, focusing on two main ideas: *ExchangeBlitz* and *Green Campus*.
+To generate innovative solutions for two identified problems at Universidad de los Andes, Bogotá, Colombia, focusing on two main ideas: *ExchangeBliss* and *Green Campus*.
 
 *Participants:*  
 Six team members participated in the session.
 
 *Duration:*  
-The session lasted approximately [total duration].
+The session lasted approximately 40 minutes.
 
 ### Brainstorming Procedure
 
 1. *Idea Generation:*
    - The team gathered in a collaborative environment, equipped with a whiteboard and post-it notes to facilitate the free flow of ideas.
-   - The brainstorming was divided into two segments, one for each of the ideas (ExchangeBlitz and Green Campus).
+   - The brainstorming was divided into two segments, one for each of the ideas (ExchangeBliss and Green Campus).
    - Each participant was given 10 minutes to write down as many ideas as possible related to potential features, solutions, and improvements for both applications.
    - By the end of this phase, around 60 ideas had been generated collectively across both concepts.
 
 2. *Clustering of Ideas:*
    - After the idea generation phase, we organized the ideas into thematic clusters.
    - Each idea was grouped based on common themes or objectives, creating clusters that encapsulated the most critical aspects of each application.
-   - For ExchangeBlitz, the clusters focused on areas such as platform usability, partnership networks, and user engagement.
+   - For ExchangeBliss, the clusters focused on areas such as platform usability, partnership networks, and user engagement.
    - For Green Campus, clusters were formed around themes like recycling education, campus navigation, and sustainability incentives.
 
 3. *Voting and Prioritization:*
@@ -128,7 +128,7 @@ The session lasted approximately [total duration].
 
 *Additional Considerations:*
 - As part of the brainstorming session, we also considered gamification elements to incentivize recycling, such as rewards for consistent usage or contributions to the campus's sustainability efforts.
-- Though the ExchangeBlitz idea had promising aspects, the consensus was to focus our immediate efforts on developing SustainU, given its broader impact and immediate applicability to campus life.
+- Though the ExchangeBliss idea had promising aspects, the consensus was to focus our immediate efforts on developing SustainU, given its broader impact and immediate applicability to campus life.
 
 ### Conclusion
 
