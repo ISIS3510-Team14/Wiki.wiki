@@ -3,6 +3,7 @@ In this Micro Sprint you will:
 - Explore different methods for collecting and analyzing data from a context.  
 - Analyze constraints and motivational elements that impact design decisions and you will get a deeper understanding of the Design Thinking methodology
 
+# Emphatize
 
 ## Problems Selected
 
@@ -53,6 +54,7 @@ In this Micro Sprint you will:
 
 [Full interview audio - Lina María Gómez Mesa](https://github.com/user-attachments/files/16629040/FullAudio.zip)
 
+# Define
 
 ## Insights
 
@@ -72,18 +74,64 @@ In this Micro Sprint you will:
 [Insights (Lina María Gómez Mesa)](https://github.com/user-attachments/files/16642301/Lina.Maria.Gomez.Mesa.docx)
 
 
-## Ideate
+# Ideate
 
-### Brainstorming process
+## Brainstorming Process (C2) and Derived Solutions
 
-**Divergence Phase:**
-The brainstorming began with an open discussion in which team members came up with as many suggestions as they could for encouraging recycling on campus. All suggestions were accepted and encouraged to be creative, with an emphasis on different characteristics such as user involvement, motivation, and accessibility.
+### Overview of the Brainstorming Session (C2)
 
-**Convergence Phase:**
-The group sorted and assessed the concepts, grouping them according to themes and selecting the most useful and significant ones. In this stage, the team voted to choose the primary concept that will be developed. 
+*Objective:*  
+To generate innovative solutions for two identified problems at Universidad de los Andes, Bogotá, Colombia, focusing on two main ideas: *ExchangeBlitz* and *Green Campus*.
 
-**Refinement Phase:**
-All of the selected concepts were thoroughly developed with an emphasis on implementation and their potential to function as a unit as a strategy. The group made certain that every idea could be implemented and improved Uniandes' recycling initiatives.
+*Participants:*  
+Six team members participated in the session.
+
+*Duration:*  
+The session lasted approximately [total duration].
+
+### Brainstorming Procedure
+
+1. *Idea Generation:*
+   - The team gathered in a collaborative environment, equipped with a whiteboard and post-it notes to facilitate the free flow of ideas.
+   - The brainstorming was divided into two segments, one for each of the ideas (ExchangeBlitz and Green Campus).
+   - Each participant was given 10 minutes to write down as many ideas as possible related to potential features, solutions, and improvements for both applications.
+   - By the end of this phase, around 60 ideas had been generated collectively across both concepts.
+
+2. *Clustering of Ideas:*
+   - After the idea generation phase, we organized the ideas into thematic clusters.
+   - Each idea was grouped based on common themes or objectives, creating clusters that encapsulated the most critical aspects of each application.
+   - For ExchangeBlitz, the clusters focused on areas such as platform usability, partnership networks, and user engagement.
+   - For Green Campus, clusters were formed around themes like recycling education, campus navigation, and sustainability incentives.
+
+3. *Voting and Prioritization:*
+   - To identify the most promising ideas, each team member was allocated three votes. They could distribute these votes among the clusters they believed held the highest potential.
+   - The voting was conducted within a two-minute time frame to encourage quick, instinctive decision-making.
+   - The results of the voting showed a clear preference for the Green Campus concept, particularly a cluster focused on the integration of *artificial intelligence* to enhance the user experience.
+
+4. *Solution Refinement:*
+   - Given the overwhelming support for the Green Campus application, the team decided to concentrate on this concept.
+   - We explored the highest-rated cluster, which involved using AI to scan waste and provide users with information on the appropriate disposal methods and locations of recycling bins on campus.
+   - This solution evolved into a more comprehensive application, now named *SustainU*, which would not only assist with waste management but also educate users on sustainable practices through real-time feedback and location-based services. 
+
+5. *Naming and Branding:*
+   - To capture the essence of our solution, we employed generative AI tools to brainstorm potential names for the application.
+   - The name *SustainU* was selected, reflecting our commitment to sustainability and the educational environment of the university.
+
+### Derived Solutions
+
+*Primary Solution: SustainU*
+- *Core Functionality:* 
+   - *AI Integration:* Users can scan items they wish to discard, and the app will suggest the correct bin based on the material composition. 
+   - *Campus Navigation:* The app provides a map of the campus with the nearest recycling points highlighted.
+   - *Educational Features:* SustainU offers tips and insights on sustainable living and the impact of recycling, aiming to increase awareness and encourage eco-friendly behaviors.
+
+*Additional Considerations:*
+- As part of the brainstorming session, we also considered gamification elements to incentivize recycling, such as rewards for consistent usage or contributions to the campus's sustainability efforts.
+- Though the ExchangeBlitz idea had promising aspects, the consensus was to focus our immediate efforts on developing SustainU, given its broader impact and immediate applicability to campus life.
+
+### Conclusion
+
+The brainstorming process was instrumental in honing our focus and arriving at a solution that aligns with our goals of promoting sustainability on campus. *SustainU* emerged as a robust and innovative application that we believe can make a tangible difference at Universidad de los Andes, helping students and staff recycle more effectively and adopt greener practices.
 
 ### Brainstorming ideas
 
@@ -109,6 +157,11 @@ Recycled places, competence, users, and information are the four basic concepts.
 
 ![Whiteboard](https://github.com/user-attachments/assets/00dcee0e-f790-440f-a987-95aabe6a8bdb)
 
+#Prototype
+
+## Mockup
+
+https://www.figma.com/design/1OVY8HHFbzDbxInAdcJzBr/Recicle.me-%7C-Recycling-App-Layout-%7C-UX%2FUI-(Community)?node-id=0-1&t=igfJrCze5WXf0K36-1
 
 ## Prototype Video
 
