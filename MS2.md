@@ -74,6 +74,17 @@ In this Micro Sprint you will:
 
 ## Ideate
 
+### Brainstorming process
+
+**Divergence Phase:**
+The brainstorming began with an open discussion in which team members came up with as many suggestions as they could for encouraging recycling on campus. All suggestions were accepted and encouraged to be creative, with an emphasis on different characteristics such as user involvement, motivation, and accessibility.
+
+**Convergence Phase:**
+The group sorted and assessed the concepts, grouping them according to themes and selecting the most useful and significant ones. In this stage, the team voted to choose the primary concept that will be developed. 
+
+**Refinement Phase:**
+All of the selected concepts were thoroughly developed with an emphasis on implementation and their potential to function as a unit as a strategy. The group made certain that every idea could be implemented and improved Uniandes' recycling initiatives.
+
 ### Brainstorming ideas
 
 [Exchange Bliss](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0411.jpg)
@@ -81,6 +92,12 @@ In this Micro Sprint you will:
 
 [Green Campus](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg)
 ![](https://github.com/mestradag/DataMobileApp/blob/main/IMG_0413.jpg)
+
+### Final idea
+
+**SustainU (Green Campus): **
+
+Recycled places, competence, users, and information are the four basic concepts. Recycle Places entails marking particular spots on a campus map with markers to make recycling bins more visible, improving accessibility and motivating more students to recycle. Competence uses gamification to create a competitive and interesting recycling culture by introducing a website where students can compare their recycling scores and take part in challenges. Students can monitor their recycling progress through an account system that Users concentrate on, encouraging long-term engagement and a personal connection to their sustainability activities. Lastly, Information aims to inform and strengthen students' commitment to the university's sustainability goals by providing a thorough manual on appropriate recycling techniques and the cumulative effect of individual efforts.
 
 ## Customer Journey Map
 
