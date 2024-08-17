@@ -56,7 +56,7 @@ In this Micro Sprint you will:
 
 [Full interview audio - Lina María Gómez Mesa](https://github.com/user-attachments/files/16629040/FullAudio.zip)
 
-[Full interview audio - Ernesto Jose Duarte Mantilla] (https://github.com/user-attachments/files/16643241/Interview.Valeria.mp4.zip)
+[Full interview audio - Ernesto Jose Duarte Mantilla](https://github.com/user-attachments/files/16643241/Interview.Valeria.mp4.zip)
 
 # Define
 
