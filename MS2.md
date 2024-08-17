@@ -45,6 +45,7 @@ In this Micro Sprint you will:
 [Interview Script (Green Campus).docx](https://github.com/user-attachments/files/16629890/Script.Green.Campus.docx)
 
 #### 5 minute audio interviews
+[5 minute interview audio - Lina María Gómez Mesa](https://github.com/user-attachments/files/16643367/Video.lina.zip)
 
 [5 minute interview audio - Eduardo José Herrera Alba](https://github.com/user-attachments/files/16625070/entrevista_cortada.zip)
 
