@@ -95,7 +95,7 @@ All of the selected concepts were thoroughly developed with an emphasis on imple
 
 ### Final idea
 
-**SustainU (Green Campus): **
+**SustainU (Green Campus):**
 
 Recycled places, competence, users, and information are the four basic concepts. Recycle Places entails marking particular spots on a campus map with markers to make recycling bins more visible, improving accessibility and motivating more students to recycle. Competence uses gamification to create a competitive and interesting recycling culture by introducing a website where students can compare their recycling scores and take part in challenges. Students can monitor their recycling progress through an account system that Users concentrate on, encouraging long-term engagement and a personal connection to their sustainability activities. Lastly, Information aims to inform and strengthen students' commitment to the university's sustainability goals by providing a thorough manual on appropriate recycling techniques and the cumulative effect of individual efforts.
 
