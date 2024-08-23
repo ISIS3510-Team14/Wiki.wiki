@@ -61,4 +61,6 @@ The session lasted approximately 40 minutes.
 The brainstorming process was instrumental in honing our focus and arriving at a solution that aligns with our goals of promoting sustainability on campus. *SustainU* emerged as a robust and innovative application that we believe can make a tangible difference at Universidad de los Andes, helping students and staff recycle more effectively and adopt greener practices.
 
 
+# Personas 
 
+1. [Persona - Amanda Benitez.png](https://github.com/mestradag/DataMobileApp/blob/main/Persona%20-%20Amanda%20Benitez.png)
