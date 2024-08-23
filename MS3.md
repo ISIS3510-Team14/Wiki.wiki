@@ -39,6 +39,8 @@ After generating ideas, the team organized them into clusters based on the four 
 
 # Personas 
 
-1. [Persona - Amanda Benitez.png](https://github.com/mestradag/DataMobileApp/blob/main/Persona%20-%20Amanda%20Benitez.png)
+1. [Persona 1](https://github.com/mestradag/DataMobileApp/blob/main/Persona%20-%20Amanda%20Benitez.png)
 
-2. [Persona - JaimeGonzáles.png](https://github.com/mestradag/DataMobileApp/blob/main/WhatsApp%20Image%202024-08-22%20at%205.43.03%20PM.jpeg)
+2. [Persona 2](https://github.com/mestradag/DataMobileApp/blob/main/WhatsApp%20Image%202024-08-22%20at%205.43.03%20PM.jpeg)
+
+3. [Persona 3](https://github.com/mestradag/DataMobileApp/blob/main/Persona%202.drawio.png)
