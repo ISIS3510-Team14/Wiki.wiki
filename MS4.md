@@ -11,4 +11,4 @@ All of this considering the previous information we gathered from the observatio
 3. PAS 
 4. Context Canvas 
 5. Business questions 
-6. VD Ma
+6. VD Map
