@@ -74,6 +74,8 @@ The combination of divergent and convergent thinking strategies allowed us to ex
 
  1. [Empathy Map - Maria Alejandra Estrada](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_mariale.png)
 
+ 2. [Empathy Map - Marilyn Joven](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_marilyn.png)
+
 # Personas 
 
 1. [Persona 1](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%201.png)
