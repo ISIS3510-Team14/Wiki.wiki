@@ -32,6 +32,9 @@ After generating ideas, the team organized them into clusters based on the four 
 # Decision Process
 
 
+# Empathy Maps
+
+ 1. [Empathy Map - Maria Alejandra Estrada](https://github.com/mestradag/DataMobileApp/blob/main/Empathy%20maps.png)
 
 # Personas 
 
