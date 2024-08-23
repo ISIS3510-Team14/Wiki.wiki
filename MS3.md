@@ -64,3 +64,5 @@ The brainstorming process was instrumental in honing our focus and arriving at a
 # Personas 
 
 1. [Persona - Amanda Benitez.png](https://github.com/mestradag/DataMobileApp/blob/main/Persona%20-%20Amanda%20Benitez.png)
+
+2. [Persona - JaimeGonzáles.png](https://github.com/mestradag/DataMobileApp/blob/main/WhatsApp%20Image%202024-08-22%20at%205.43.03%20PM.jpeg)
