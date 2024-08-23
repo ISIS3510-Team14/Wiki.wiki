@@ -28,7 +28,7 @@ After generating ideas, the team organized them into clusters based on the four 
 - **Users:** Ideas about personalizing the recycling experience, like account creation, progress tracking, and personalized feedback.
 - **Information:** Ideas related to educational content, such as tutorials, tips, and the environmental impact of recycling, delivered through the app.
 
-[ Smart Features Brainstorming](https://github.com/mestradag/DataMobileApp/blob/main/WhatsApp%20Image%202024-08-23%20at%209.21.36%20AM.jpeg)
+[ Smart Features Brainstorming](https://github.com/ISIS3510-Team14/Data/blob/master/smart_feature_brainstorming.jpeg)
 
 # Decision Process
 
@@ -72,12 +72,12 @@ The combination of divergent and convergent thinking strategies allowed us to ex
 
 # Empathy Maps
 
- 1. [Empathy Map - Maria Alejandra Estrada](https://github.com/mestradag/DataMobileApp/blob/main/Empathy%20maps.png)
+ 1. [Empathy Map - Maria Alejandra Estrada](https://github.com/ISIS3510-Team14/Data/blob/master/empathy_map_mariale.png)
 
 # Personas 
 
-1. [Persona 1](https://github.com/mestradag/DataMobileApp/blob/main/Persona%20-%20Amanda%20Benitez.png)
+1. [Persona 1](https://github.com/ISIS3510-Team14/Data/blob/master/Persona%201.png)
 
-2. [Persona 2](https://github.com/mestradag/DataMobileApp/blob/main/WhatsApp%20Image%202024-08-22%20at%205.43.03%20PM.jpeg)
+2. [Persona 2](https://github.com/ISIS3510-Team14/Data/blob/master/Persona%202.jpeg)
 
-3. [Persona 3](https://github.com/mestradag/DataMobileApp/blob/main/Persona%202.drawio.png)
+3. [Persona 3](https://github.com/ISIS3510-Team14/Data/blob/master/Persona%203.png)
