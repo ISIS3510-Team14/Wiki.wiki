@@ -32,11 +32,9 @@ After generating ideas, the team organized them into clusters based on the four 
 
 # Decision Process
 
-### Decision Process for Selecting the Green Campus App: SustainU
-
 As part of our Design Thinking strategy, we engaged in a comprehensive process to generate and evaluate ideas, ultimately converging on a single solution that would guide our project for the semester. This process involved both divergent and convergent thinking techniques, which are essential in exploring a wide range of possibilities before narrowing down to the most viable solution.
 
-#### Divergent Phase: Brainstorming Process and Idea Generation
+## Divergent Phase: Brainstorming Process and Idea Generation
 
 The divergent phase of our process began with a structured brainstorming session aimed at generating as many ideas as possible. Our objective was to explore solutions for two identified problems at Universidad de los Andes: ExchangeBliss, a platform for exchange students, and Green Campus, an application focused on promoting recycling and sustainability on campus.
 
@@ -47,7 +45,7 @@ The divergent phase of our process began with a structured brainstorming session
 - **Clustering of Ideas:**  
   After the idea generation, we organized the ideas into thematic clusters. This step allowed us to identify common themes and objectives, which were essential in understanding the broader impact of each idea. For ExchangeBliss, clusters focused on platform usability, partnership networks, and user engagement. For Green Campus, clusters revolved around recycling education, campus navigation, and sustainability incentives.
 
-#### Convergent Phase: Voting, Prioritization, and Decision Making
+## Convergent Phase: Voting, Prioritization, and Decision Making
 
 The convergent phase involved narrowing down our options and selecting the most promising idea for development.
 
@@ -68,7 +66,7 @@ The decision to choose SustainU over ExchangeBliss was based on several key fact
 - **Immediate Applicability:** The Green Campus concept addresses a pressing need within the university, making it a solution that can be implemented and adopted quickly.
 - **Innovative Use of AI:** The integration of AI to assist with recycling decisions and campus navigation adds a layer of innovation that sets SustainU apart from traditional environmental apps.
 
-#### Conclusion
+## Conclusion
 
 The combination of divergent and convergent thinking strategies allowed us to explore a wide range of ideas and then focus on the one with the most potential. SustainU emerged as the clear choice due to its alignment with our goals of promoting sustainability on campus, its potential for immediate impact, and its innovative approach to solving a common problem at Universidad de los Andes. We are confident that SustainU will make a tangible difference in helping students and staff recycle more effectively and adopt greener practices.
 
