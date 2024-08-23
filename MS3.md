@@ -28,6 +28,7 @@ After generating ideas, the team organized them into clusters based on the four 
 - **Users:** Ideas about personalizing the recycling experience, like account creation, progress tracking, and personalized feedback.
 - **Information:** Ideas related to educational content, such as tutorials, tips, and the environmental impact of recycling, delivered through the app.
 
+[ Smart Features Brainstorming](https://github.com/mestradag/DataMobileApp/blob/main/WhatsApp%20Image%202024-08-23%20at%209.21.36%20AM.jpeg)
 
 # Decision Process
 
