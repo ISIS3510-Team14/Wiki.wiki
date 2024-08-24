@@ -86,6 +86,8 @@ The combination of divergent and convergent thinking strategies allowed us to ex
 
 3. [Persona 3](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%203.png)
 
+4. [Persona 4](https://github.com/user-attachments/assets/606e0d9d-1458-4414-88d1-5620b5d6bfd0)
+
 # Solution description
 
 The selected solution, SustainU, addresses the problem of promoting recycling and sustainability on campus by integrating technology with user engagement. The application aims to influence individual behaviors and foster a campus culture of environmental responsibility through several key features.
