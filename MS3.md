@@ -82,6 +82,8 @@ The combination of divergent and convergent thinking strategies allowed us to ex
 
  5. [Empathy Map - David Cuevas](https://github.com/user-attachments/assets/606e0d9d-1458-4414-88d1-5620b5d6bfd0)
 
+ 6. [Empathy Map - Lina Gómez](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_lina.png)
+
 # Personas 
 
 1. [Persona 1](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%201.png)
