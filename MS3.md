@@ -85,3 +85,16 @@ The combination of divergent and convergent thinking strategies allowed us to ex
 2. [Persona 2](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%202.jpeg)
 
 3. [Persona 3](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%203.png)
+
+# Solution description
+
+The selected solution, SustainU, addresses the problem of promoting recycling and sustainability on campus by integrating technology with user engagement. The application aims to influence individual behaviors and foster a campus culture of environmental responsibility through several key features.
+
+1. Campus Recycling Map: The app includes a campus map that highlights the locations of recycling bins and other waste disposal points. This feature ensures that users can easily find the nearest recycling bin, making recycling more convenient and accessible.
+
+2. User Engagement through Gamification: SustainU incorporates a gamified experience where users can track their recycling progress, earn points, and compete in challenges. This approach motivates students and staff to actively participate in sustainability efforts, turning recycling into a rewarding and engaging activity.
+
+3. Educational Content: To support informed recycling decisions, SustainU offers comprehensive educational resources, including guides on proper recycling techniques and information about the environmental impact of waste management practices.
+
+4.Verification through Camera:
+To ensure that users are genuinely recycling, SustainU uses the cellphone camera to verify actions. When users dispose of items in recycling bins, they can scan the process, and the app uses image recognition to confirm proper disposal. Points are awarded only after successful verification, adding a layer of accountability and reinforcing positive recycling habits.
