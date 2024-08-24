@@ -96,5 +96,5 @@ The selected solution, SustainU, addresses the problem of promoting recycling an
 
 3. Educational Content: To support informed recycling decisions, SustainU offers comprehensive educational resources, including guides on proper recycling techniques and information about the environmental impact of waste management practices.
 
-4.Verification through Camera:
+4. Verification through Camera:
 To ensure that users are genuinely recycling, SustainU uses the cellphone camera to verify actions. When users dispose of items in recycling bins, they can scan the process, and the app uses image recognition to confirm proper disposal. Points are awarded only after successful verification, adding a layer of accountability and reinforcing positive recycling habits.
