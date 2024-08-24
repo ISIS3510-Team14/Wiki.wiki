@@ -40,7 +40,7 @@ The divergent phase of our process began with a structured brainstorming session
 
 **Steps in the Divergent Phase:**
 - **Idea Generation:**  
-  The team, consisting of six members, gathered in a collaborative environment equipped with a whiteboard and post-it notes. We divided our brainstorming session into two segments, dedicating equal time to each concept—ExchangeBliss and Green Campus. Each participant had 10 minutes to generate ideas related to potential features, solutions, and improvements for both applications. By the end of this phase, we had collectively produced around 60 ideas across both concepts.
+  The team, consisting of six members, gathered in a collaborative environment equipped with a whiteboard and post-it notes. Each participant had approximately 10 minutes to generate ideas related to potential features, solutions, and improvements for both applications. By the end of this phase, we had collectively produced around 60 ideas across both concepts.
 
 - **Clustering of Ideas:**  
   After the idea generation, we organized the ideas into thematic clusters. This step allowed us to identify common themes and objectives, which were essential in understanding the broader impact of each idea. For ExchangeBliss, clusters focused on platform usability, partnership networks, and user engagement. For Green Campus, clusters revolved around recycling education, campus navigation, and sustainability incentives.
