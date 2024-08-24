@@ -78,6 +78,8 @@ The combination of divergent and convergent thinking strategies allowed us to ex
 
  3. [Empathy Map - Ernesto Duarte](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_ernesto.png)
 
+ 4. [Empathy Map - Eduardo Herrera](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_eduardo.png)
+
 # Personas 
 
 1. [Persona 1](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%201.png)
