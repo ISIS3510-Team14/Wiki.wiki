@@ -4,4 +4,7 @@ Group:
 
 - Maria Alejandra Estrada Garcia 
 - Marilyn Stehpany Joven Fonseca
-- Ernesto José Duarte
+- Ernesto Jose Duarte Mantilla
+- Eduardo Jose Herrera Alba
+- Lina Maria Gomez Mesa
+- David Cuevas Alba
