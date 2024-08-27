@@ -21,9 +21,11 @@ All of this considering the previous information we gathered from the observatio
 5. Business questions 
 6. VD Map
 
-# Context Canva
+# Context Canvas
 
 ![Context Canvas drawio](https://github.com/user-attachments/assets/d6868ec9-2180-44d7-81a5-724330e6c04f)
+
+[Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio.png)
 
 
 # 10 Business Questions 
