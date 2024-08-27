@@ -21,6 +21,11 @@ All of this considering the previous information we gathered from the observatio
 5. Business questions 
 6. VD Map
 
+# Context Canva
+
+![Context Canvas drawio](https://github.com/user-attachments/assets/d6868ec9-2180-44d7-81a5-724330e6c04f)
+
+
 # 10 Business Questions 
 
 ### Type 1:   
@@ -36,3 +41,4 @@ All of this considering the previous information we gathered from the observatio
 - Does the user encounters problems while making a complaint of their experience with the application?: This one is a type 2 question because the ease of making a complaint allows the user to express their experience with the application for us to fix. 
 
 - How intuitive do users find the process of tracking their recycling progress, through the calendar and streak feature?: This one is a type 2 question because an intuitive process in the tracking of these features enhances the user experience. 
+
