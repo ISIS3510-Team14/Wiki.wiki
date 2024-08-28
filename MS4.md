@@ -28,6 +28,24 @@ All of this considering the previous information we gathered from the observatio
 [Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio%20(1).png)
 
 
+# 12 PAS (Problem - Alternative - Solution)
+
+| #  | Problem | Alternative | Solution |
+|----|---------|-------------|----------|
+| 1  |There is no incentive for students in Uniandes to recycle|RecycleBank rewards users with points for their recycling efforts|Provide a service contextualized in the Uniandes community to rank top users and give them streaks for daily recyling|
+| 2  |         |             |          |
+| 3  |         |             |          |
+| 4  |         |             |          |
+| 5  |         |             |          |
+| 6  |         |             |          |
+| 7  |         |             |          |
+| 8  |         |             |          |
+| 9  |         |             |          |
+| 10 |         |             |          |
+| 11 |         |             |          |
+| 12 |         |             |          |
+
+
 # 10 Business Questions 
 
 ### Type 1:   
@@ -60,13 +78,3 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 5 (*):
 - What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
-
-# 12 PAS (Problem - Alternative - Solution)
-
-## Number 1:
-### Problem: 
-There is no incentive for students in Uniandes to recycle.
-### Alternative: 
-RecycleBank rewards users with points for their recycling efforts.
-### Solution: 
-Provide a service contextualized in the Uniandes community to rank top users and give them streaks for daily recyling.
