@@ -61,3 +61,11 @@ All of this considering the previous information we gathered from the observatio
 ### Type 5 (*):
 - What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
 
+# 12 PAS (Problem - Alternative - Solution)
+
+### Problem: 
+There is no incentive for students in Uniandes to recycle.
+### Alternative: 
+RecycleBank rewards users with points for their recycling efforts.
+### Solution: 
+Provide a service contextualized in the Uniandes community to rank top users and give them streaks for daily recyling.
