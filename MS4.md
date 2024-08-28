@@ -46,7 +46,7 @@ All of this considering the previous information we gathered from the observatio
 
 - How intuitive do users find the process of tracking their recycling progress, through the calendar and streak feature?: This one is a type 2 question because an intuitive process in the tracking of these features enhances the user experience. 
 
-## Type 3:
+### Type 3:
 
 - Which core functionalities are not often used in the app?: This is type 3 because it focuses on knowing which functionalities could be implemented or removed. 
 
@@ -54,10 +54,10 @@ All of this considering the previous information we gathered from the observatio
 
 - How frequently does someone consult the score points of other users?: This is type 3 because it focuses on knowing metrics of the functionality and if it is being used or not
 
-## Type 4:
+### Type 4:
 
 - What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics 
 
-## Type 5 (*):
+### Type 5 (*):
 - What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
 
