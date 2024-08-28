@@ -54,13 +54,13 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 2:   
 
-- How long do users take when locating recycling points on the campus map within the app?: It’s type 2 because knowing the challenges that users have using the application has a direct impact on their personal experience. 
+- How long do users take when locating recycling points on the campus map within the app?: It’s type 2 because knowing the time that users take using the application and has a direct impact on their personal experience. 
 
-- How easy is it for the user to locate all the features of the app and interact with it?: It's type 2 because the ease of finding the features and interacting with them is an important part of the user interaction with the application. 
+- What is the average time it takes for users to locate and access key features (scan verification, profile streak, recycling points and information) within the app?: It's type 2 because the ease of finding the features and interacting with them is an important part of the user interaction with the application. 
 
-- Does the user encounters problems while making a complaint of their experience with the application?: This one is a type 2 question because the ease of making a complaint allows the user to express their experience with the application for us to fix. 
+- What is the average number of taps or clicks the users use to complete standard actions for the recycling points feature?: This one is a type 2 question because it focuses on improving user experience through direct insights into how users interact with an app in their daily use.
 
-- How intuitive do users find the process of tracking their recycling progress, through the calendar and streak feature?: This one is a type 2 question because an intuitive process in the tracking of these features enhances the user experience. 
+- What is the average user satisfaction rating for each feature of the app?: This question is Type 2 because it measures user satisfaction and correlates it with feature usage and task completion time.
 
 ### Type 3:
 
