@@ -50,13 +50,11 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 1:   
 
-- How frequently do users engage with the recycling information section of the app, and how often is the scan feature used? : It’s type 1 because it focuses on quantitative data related to user interactions within the app.  
-
-- How long are users experiencing longer loading times when accessing the camera verification feature? It's type 1 because is related to crashes, bugs, performance, stability issues, device-related statistics, etc.
+- How long are users experiencing longer loading times when accessing the camera verification feature? It's type 1 because is related to the performance of the app, related to the time expected to access the certain feature.
 
 ### Type 2:   
 
-- What challenges do users encounter when locating recycling points on the campus map within the app?: It’s type 2 because knowing the challenges that users have using the application has a direct impact on their personal experience. 
+- How long do users take when locating recycling points on the campus map within the app?: It’s type 2 because knowing the challenges that users have using the application has a direct impact on their personal experience. 
 
 - How easy is it for the user to locate all the features of the app and interact with it?: It's type 2 because the ease of finding the features and interacting with them is an important part of the user interaction with the application. 
 
