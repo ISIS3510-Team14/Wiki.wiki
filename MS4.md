@@ -63,6 +63,7 @@ All of this considering the previous information we gathered from the observatio
 
 # 12 PAS (Problem - Alternative - Solution)
 
+## Number 1:
 ### Problem: 
 There is no incentive for students in Uniandes to recycle.
 ### Alternative: 
