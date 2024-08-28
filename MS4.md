@@ -23,9 +23,9 @@ All of this considering the previous information we gathered from the observatio
 
 # Context Canvas
 
-![Context Canvas drawio](https://github.com/user-attachments/assets/d6868ec9-2180-44d7-81a5-724330e6c04f)
+![Context Canvas drawio (1)](https://github.com/user-attachments/assets/a1705862-10f0-4f21-b37d-ce002d7ca803)
 
-[Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio.png)
+[Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio%20(1).png)
 
 
 # 10 Business Questions 
