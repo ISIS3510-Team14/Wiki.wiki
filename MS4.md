@@ -50,7 +50,7 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 1:   
 
-- How long are users experiencing longer loading times when accessing the camera verification feature? It's type 1 because is related to the performance of the app, related to the time expected to access the certain feature.
+- How often are users experiencing longer loading times when accessing the camera verification feature? It's type 1 because is related to the performance of the app, related to the time expected to access the certain feature.
 
 ### Type 2:   
 
