@@ -22,7 +22,8 @@ All of this considering the previous information we gathered from the observatio
 
 # Analytics Persona
 
-
+![Analytics Persona](https://github.com/user-attachments/assets/ebf26465-bcf0-46da-88ac-94f3a5344fc3)
+[Analytics Persona image path ](https://github.com/ISIS3510-Team14/Data/blob/master/MS4/Analytics%20Persona.png)
 
 # Context Canvas
 
