@@ -5,7 +5,6 @@ At the Universidad de los Andes, many students struggle with understanding the p
 SustainU is an innovative mobile application designed to tackle the recycling challenges at the Universidad de los Andes. The app provides students with real-time information on correct recycling practices, guides them to nearby recycling points, and offers interactive features that promote environmental awareness. By gamifying the recycling process and offering educational resources, SustainU encourages students to adopt sustainable habits, ultimately fostering a greener campus community.
 
 
-
 In this week, we finish the first sprint and therefore the first challenge of the course.
 
 * The analytics engine of our proposed solutions
@@ -15,11 +14,15 @@ In this week, we finish the first sprint and therefore the first challenge of th
 All of this considering the previous information we gathered from the observational process.
 
 1. Description of the problems and the proposed solution (MUST)
-2. Personas 
+2. Analytics Persona
 3. PAS 
 4. Context Canvas 
 5. Business questions 
 6. VD Map
+
+# Analytics Persona
+
+
 
 # Context Canvas
 
