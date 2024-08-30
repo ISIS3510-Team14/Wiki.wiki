@@ -59,9 +59,9 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 2:   
 
-- How long do users take when locating recycling points on the campus map within the app?: It’s type 2 because knowing the time that users take using the application and has a direct impact on their personal experience. 
+- What is the app usage by career?: It’s type 2 because knowing the percentage of usage by career gives insight into where our users are coming from and which careers are not liking the app.
 
-- What is the average time it takes for users to locate and access key features (scan verification, profile streak, recycling points and information) within the app?: It's type 2 because the ease of finding the features and interacting with them is an important part of the user interaction with the application. 
+- What is the average number of clicks or taps users make when opening the app till completing the scan verification?: It's type 2 because the number of taps should be minimal, if it's not we would know that we are doing something wrong with the user experience. 
 
 - What is the average number of taps or clicks the users use to complete standard actions for the recycling points feature?: This one is a type 2 question because it focuses on improving user experience through direct insights into how users interact with an app in their daily use.
 
