@@ -39,8 +39,8 @@ All of this considering the previous information we gathered from the observatio
 | 1  |There is no incentive for students in Uniandes to recycle|RecycleBank rewards users with points for their recycling efforts|Provide a service contextualized in the Uniandes community to rank top users and give them streaks for daily recycling|
 | 2  |Users often misidentify waste, leading to contamination in recycling bins.|Users rely on signs or general knowledge, which are often inaccurate and time-consuming.|SustainU's AI-powered scanning feature identifies materials instantly, guiding users to the correct bin and reducing contamination.|
 | 3  |Users lack knowledge about proper waste disposal, leading to lower recycling engagement.|Educational campaigns exist but are often ineffective and easily forgotten.|SustainU's scanning feature provides instant feedback and gamifies recycling, increasing user engagement and proper disposal habits.|
-| 4  |         |             |          |
-| 5  |         |             |          |
+| 4  | Users are often unsure about which materials belong to each recycling category, leading to frequent mistakes in waste separation | Users try to guess or search online, which is confusing and time-consuming | SustainU’s recycle information feature clearly and concisely displays the recycling categories and the waste items that belong to each, reducing confusion and errors in waste separation |
+| 5  | The lack of accessible information about recycling categories decreases users' motivation to recycle correctly | Although awareness campaigns exist, they are often forgotten or ignored by users | SustainU’s recycle information feature provides detailed and visual explanations of waste categories and materials, making the process more educational and motivating users to actively participate in proper recycling |
 | 6  |         |             |          |
 | 7  |         |             |          |
 | 8  |         |             |          |
