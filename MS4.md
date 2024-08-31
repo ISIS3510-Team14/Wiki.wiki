@@ -36,8 +36,8 @@ All of this considering the previous information we gathered from the observatio
 | 5  | The lack of accessible information about recycling categories decreases users' motivation to recycle correctly | Although awareness campaigns exist, they are often forgotten or ignored by users | SustainU’s recycle information feature provides detailed and visual explanations of waste categories and materials, making the process more educational and motivating users to actively participate in proper recycling |
 | 6  |There is no information that shows who is recycling in a given community|RecycleBank awards points to the users that recycle and showcases them on a public leaderboard|SustainU's leaderboard is tailormade for the Uniandes community to showcase their recycling efforts.|
 | 7  | Students lack motivation when properly sorting the recyclables.      | Students can recycle whenever they are in front of the different trashcans by following the labels on them, but maybe they don’t do so at home, or do not always follow the recycling system. | Implementing in the app SustainU a streak feature where the streak consists of recycling daily, motivates to compete with friends.|
-| 8  | Users do not feel motivated to engage in sustainable practices because they cannot track their progress or receive personalized feedback. | RecycleBank offers rewards for recycling but lacks personalized feedback and detailed progress tracking. |  Creating personal accounts, track their recycling progress over time, and receive customized feedback based on their specific recycling habits, making the experience more engaging and relevant. |
-| 9  | Users often forget about their sustainability goals without a system to monitor their progress and provide reminders. |  EcoCRED tracks environmental impact but doesn't provide integrated reminders or personalized recycling progress tracking.  | Implementing personalized accounts integrated progress tracking and personalized reminders, encouraging users to stay committed to their sustainability goals by keeping them engaged through tailored notifications and progress updates. |
+| 8  | Users do not feel motivated to engage in sustainable practices because they cannot track their progress or receive personalized feedback. | RecycleBank offers rewards for recycling but lacks personalized feedback and detailed progress tracking. |  SustainU allows users to create personal accounts, track their recycling progress over time, and receive customized feedback based on their specific recycling habits, making the experience more engaging and relevant. |
+| 9  | Users often forget about their sustainability goals without a system to monitor their progress and provide reminders. |  coCRED tracks environmental impact but doesn't provide integrated reminders or personalized recycling progress tracking.  | SustainU's personalized accounts offer integrated progress tracking and personalized reminders, encouraging users to stay committed to their sustainability goals by keeping them engaged through tailored notifications and progress updates. |
 | 10 |         |             |          |
 | 11 |         |             |          |
 | 12 |         |             |          |
@@ -80,6 +80,8 @@ All of this considering the previous information we gathered from the observatio
 ### Type 5 (*):
 - What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
 
-# Visualization map
+# Visualization data map (VD map)
 
+![VDMapd](https://github.com/user-attachments/assets/0e0d2411-ac9d-43a8-a02c-6fa8eb071d2c)
 
+https://github.com/ISIS3510-Team14/Data/blob/master/MS4/VDMapd.png
