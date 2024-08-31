@@ -14,7 +14,7 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
 
 
-# Problem Description with YX PAS Structure
+# Problem Description with PAS Structure
 
 # Context Canvas
 
