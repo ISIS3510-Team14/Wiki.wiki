@@ -25,13 +25,6 @@ All of this considering the previous information we gathered from the observatio
 ![Analytics Persona](https://github.com/user-attachments/assets/ebf26465-bcf0-46da-88ac-94f3a5344fc3)
 [Analytics Persona image path ](https://github.com/ISIS3510-Team14/Data/blob/master/MS4/Analytics%20Persona.png)
 
-# Context Canvas
-
-![Context Canvas drawio (1)](https://github.com/user-attachments/assets/a1705862-10f0-4f21-b37d-ce002d7ca803)
-
-[Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio%20(1).png)
-
-
 # 12 PAS (Problem - Alternative - Solution)
 
 | #  | Problem | Alternative | Solution |
@@ -49,6 +42,11 @@ All of this considering the previous information we gathered from the observatio
 | 11 |         |             |          |
 | 12 |         |             |          |
 
+# Context Canvas
+
+![Context Canvas drawio (1)](https://github.com/user-attachments/assets/a1705862-10f0-4f21-b37d-ce002d7ca803)
+
+[Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio%20(1).png)
 
 
 # 10 Business Questions 
@@ -81,3 +79,7 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 5 (*):
 - What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
+
+# Visualization map
+
+
