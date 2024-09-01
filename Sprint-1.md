@@ -37,6 +37,13 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
 # Business Questions
 
+### Type 1:   
+
+- How often are users experiencing longer loading times when accessing the camera verification feature? It's type 1 because is related to the performance of the app, related to the time expected to access the certain feature.
+
+- How many users encounter connectivity issues when trying to upload images for verification?
+is a Type 1 question because it examines the frequency of connectivity problems during a critical user action, highlighting potential issues with server communication or data handling.
+
 # VD Map
 
 # Functional Scenarios
