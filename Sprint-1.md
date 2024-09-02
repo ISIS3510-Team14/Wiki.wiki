@@ -20,6 +20,18 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
 # Personas
 
+## Prospective Personas 
+
+1. [Persona 1](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%201.png)
+
+2. [Persona 2](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%202.jpeg)
+
+3. [Persona 3](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/Persona%203.png)
+
+## Analytics Persona
+
+
+
 # Empathy Maps
 
  1. [Empathy Map - Maria Alejandra Estrada](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_mariale.png)
