@@ -90,6 +90,8 @@ time.
 
 - How frequently does someone consult the score points of other users?: This is type 3 because it focuses on knowing metrics of the functionality and if it is being used or not
 
+- How frequently does someone consult the recycle map section to locate the recycling points?: This is a type 3 question as the feature might be upgraded to be more appealing for the user.
+
 ### Type 4: 
 
 - What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics.
