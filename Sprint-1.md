@@ -79,6 +79,17 @@ It's type 1 because is related to the performance of the app, related to the tim
 - How many users encounter connectivity issues when trying to upload images for verification?**
 Is a Type 1 question because it examines the frequency of connectivity problems during a critical user action, highlighting potential issues with server communication or data handling.
 
+
+time.
+
+### Type 3:
+
+- Which core functionalities are not often used in the app?: This is type 3 because it focuses on knowing which functionalities could be implemented or removed. 
+
+- How much time does the user spend on the the camera section (taking the picture and uploading it in the app)?: This is type 3 because it focuses on the functionality of taking the picture while recycling and knowing if it must be improved 
+
+- How frequently does someone consult the score points of other users?: This is type 3 because it focuses on knowing metrics of the functionality and if it is being used or not
+
 ### Type 4: 
 
 - What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics.
