@@ -35,6 +35,10 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
 # Context Canvas
 
+![Context Canvas drawio (1)](https://github.com/user-attachments/assets/a1705862-10f0-4f21-b37d-ce002d7ca803)
+
+[Context Canvas](https://github.com/ISIS3510-Team14/Data/blob/master/Context%20Canvas.drawio%20(1).png)
+
 # Personas
 
 ## Prospective Personas 
