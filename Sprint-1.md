@@ -98,6 +98,11 @@ time.
 
 - What are the users most frequent locations when accessing the app?: This is type 4 because it will find the frequent locations when users are either trying to find a trashcan or they are even thinking about recycling. If this location is far away from all the recycling points, the university can take action by adding or managing the disposal locations.
 
+### Type 5 (*):
+- What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
+
+- What times of day do users most frequently use the app?: i) This is type 2 as it reveals when users are most active, helping us optimize notifications and content delivery to match their habits. ii) This is type 4 because we can align our marketing and engagement strategies with peak usage times, maximizing the app’s impact and user satisfaction.
+
 # VD Map
 
 # Functional Scenarios
