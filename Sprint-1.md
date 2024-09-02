@@ -24,7 +24,7 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
  1. [Empathy Map - Maria Alejandra Estrada](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_mariale.png)
 
- 2. [Empathy Map - Marilyn Joven](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_marilyn.png)
+ 2. [Empathy Map - Marilyn Joven](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_marilyn2.png)
 
  3. [Empathy Map - Ernesto Duarte](https://github.com/ISIS3510-Team14/Data/blob/master/MS3/empathy_map_ernesto.png)
 
