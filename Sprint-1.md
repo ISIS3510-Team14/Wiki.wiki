@@ -57,6 +57,12 @@ It's type 1 because is related to the performance of the app, related to the tim
 - How many users encounter connectivity issues when trying to upload images for verification?**
 Is a Type 1 question because it examines the frequency of connectivity problems during a critical user action, highlighting potential issues with server communication or data handling.
 
+### Type 4: 
+
+- What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics.
+
+- What are the users most frequent locations when accessing the app?: This is type 4 because it will find the frequent locations when users are either trying to find a trashcan or they are even thinking about recycling. If this location is far away from all the recycling points, the university can take action by adding or managing the disposal locations.
+
 # VD Map
 
 # Functional Scenarios
