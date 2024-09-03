@@ -114,7 +114,7 @@ time.
 
 # Quality Scenarios
 
-| Scenerio | Quality attribute involved | App Status and Context | Changes in the Context | System Reaction to the Changes in the Context |
+| Scenerio | Quality attributes | App Status and Context | Changes in the Context | System Reaction |
 |----|---------|-------------|----------|----------|
 | (1) Quick Response in Crowded Areas | Performance, Responsiveness | The user is in a crowded area on campus during peak hours, with multiple users accessing the app simultaneously | The user's device is connected to a public Wi-Fi network with potential congestion due to high demand | The system maintains optimal performance by minimizing latency and ensuring quick loading times, regardless of network congestion, providing a seamless experience for the user |
 | (2) Accurate Location Tracking user's device | Usability, Accuracy | The user is inside a university building with multiple floors and walls that might obstruct the location (GPS) signals | The user’s location is difficult to track due to the building’s structure | The system switches to Wi-Fi-based location tracking or uses indoor positioning techniques to accurately determine the user's location, ensuring the nearest recycling point is correctly identified on the map |
