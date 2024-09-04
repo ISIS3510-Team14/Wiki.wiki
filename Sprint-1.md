@@ -10,7 +10,7 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
 ### Revenue Model
 
-[Revenue Model](https://github.com/ISIS3510-Team14/Data/blob/master/Sprint 1/sustainu - revenue model.pdf)
+[Revenue Model](https://github.com/ISIS3510-Team14/Data/blob/master/Sprint%201/sustainu_revenue_model.pdf)
 
 ### Value Proposition
 
