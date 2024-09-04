@@ -10,6 +10,8 @@ SustainU is an innovative mobile application designed to tackle the recycling ch
 
 ### Revenue Model
 
+[Revenue Model](https://github.com/ISIS3510-Team14/Data/blob/master/Sprint 1/sustainu - revenue model.pdf)
+
 ### Value Proposition
 
 SustainU transforms recycling at Universidad de los Andes into an intuitive and engaging experience, empowering students to make informed and environmentally responsible choices. By providing real-time guidance on proper waste sorting and easy navigation to nearby recycling points, SustainU addresses the confusion and inefficiency that obstruct effective recycling on campus. Through its interactive and gamified approach, the app not only educates but also motivates the university community to embrace sustainable practices, leading to a significant reduction in environmental impact and fostering a culture of sustainability across the campus. SustainU offers a seamless, educational, and rewarding experience that aligns with the university's commitment to environmental stewardship.
