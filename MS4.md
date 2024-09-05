@@ -56,7 +56,13 @@ All of this considering the previous information we gathered from the observatio
 - How often are users experiencing longer loading times when accessing the camera verification feature? It's type 1 because is related to the performance of the app, related to the time expected to access the certain feature.
 
 ### Type 2:   
-
+___________________________________________________________________________________________________________________________________________
+"MODIFIED"
+- What are the closest recycling points?: It’s type 2 because the user is going to interact with the map displayed on the app.
+- What are the streak points of other users?: It's type 2 because the user is going to interact with the scoreboard. 
+- What items can be recycled in each trashcan?: It's type 2 because the user is going to interact with the information section.
+- What people are using the app?: It's type 2 as in the scoreboard section, people can see who is using the app as well. 
+___________________________________________________________________________________________________________________________________________
 - What is the app usage by career?: It’s type 2 because knowing the percentage of usage by career gives insight into where our users are coming from and which careers are not liking the app.
 
 - What is the average number of clicks or taps users make when opening the app till completing the scan verification?: It's type 2 because the number of taps should be minimal, if it's not we would know that we are doing something wrong with the user experience. 
@@ -67,7 +73,7 @@ All of this considering the previous information we gathered from the observatio
 
 ### Type 3:
 
-- Which core functionalities are not often used in the app?: This is type 3 because it focuses on knowing which functionalities could be implemented or removed. 
+- Which core functionality is the least used in the app?: This is type 3 because it focuses on knowing which functionalities could be implemented or removed. 
 
 - How much time does the user spend on the the camera section (taking the picture and uploading it in the app)?: This is type 3 because it focuses on the functionality of taking the picture while recycling and knowing if it must be improved 
 
@@ -77,8 +83,8 @@ All of this considering the previous information we gathered from the observatio
 
 - What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics 
 
-### Type 5 (*):
-- What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
+### Type 5 (*): **Check**
+- What is the engaging time in the most used feature of the app?: i) This is type 1 as it tells which of the features the user spends most of their time (telemetrics), ii) This is type 3 because we can update the most used feature to continue engaging people on it
 
 # Visualization data map (VD map)
 
