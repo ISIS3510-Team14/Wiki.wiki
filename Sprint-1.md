@@ -89,7 +89,7 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 ### Type 2:
 
 - What are the closest recycling points?: It’s type 2 because the user is going to interact with the map displayed on the app.
-- What are the streak points of other users?: It's type 2 because the user is going to interact with the scoreboard. 
+- What are the recycle points of other users?: It's type 2 because the user is going to interact with the scoreboard. 
 - How can the user track their recycling progress over time?: It's type 2 because the user is going to interact with the calendar to track their recycle progress.
 - Who are the top 25 users currently active on the scoreboard?: It's type 2 as in the scoreboard section, people can see who is using the app as well. 
 
