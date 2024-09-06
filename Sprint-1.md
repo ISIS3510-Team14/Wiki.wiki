@@ -87,8 +87,6 @@ It's type 1 because is related to the performance of the app, related to the tim
 Is a Type 1 question because it examines the frequency of connectivity problems during a critical user action, highlighting potential issues with server communication or data handling.
 
 
-time.
-
 ### Type 2:
 
 - What are the closest recycling points?: It’s type 2 because the user is going to interact with the map displayed on the app.
