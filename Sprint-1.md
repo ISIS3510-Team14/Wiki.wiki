@@ -116,14 +116,15 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 
 # VD Map
 
+
 # Functional Scenarios
 
 | Scenario | User Action | System Response | Execution Context |
 |----|---------|-------------|----------|
 | (1) Scanning Waste for Recycling | The user opens the SustainU app, selects the scanning feature, and points the camera at an item of waste | The system uses ML to analyze the item, identifies the correct recycling category | The user is on campus, standing near a waste bin, trying to determine the correct way to dispose of their waste |
 | (2) Locating the Nearest Recycling Point | The user opens the SustainU map feature and searches for the nearest recycling point from their current location | The system detects the user’s location, displays the nearest recycling points on the map, and provides directions | The user is walking across campus with waste in hand, needing to find the closest recycling station quickly |
-| (3) Looking for recycling information | The user opens the SustainU app, selects the information section of the app and is shown detailed information on recycling. | The user can be anywhere looking for general recycling information |
-| (4) | | |
+| (3) Looking for recycling information | The user opens the SustainU app, selects the information section of the app and is shown detailed information on recycling. | The user can be anywhere looking for general recycling information. |
+| (4) Register correct discarding of materials | The user opens the SustainU app, selects the scanning feature and registers the appropiate disposal of materials | The user can be anywhere looking for general recycling information. |
 
 # Quality Scenarios
 
