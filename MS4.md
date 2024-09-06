@@ -84,7 +84,7 @@ ________________________________________________________________________________
 - What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics 
 
 ### Type 5 (*): **Check**
-- What is the engaging time in the most used feature of the app?: i) This is type 1 as it tells which of the features the user spends most of their time (telemetrics), ii) This is type 3 because we can update the most used feature to continue engaging people on it
+- What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
 
 # Visualization data map (VD map)
 
