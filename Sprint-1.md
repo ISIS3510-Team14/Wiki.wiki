@@ -133,7 +133,7 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 |----|---------|-------------|----------|----------|
 | (1) Quick Response in Crowded Areas | Performance, Responsiveness | The user is in a crowded area on campus during peak hours, with multiple users accessing the app simultaneously | The user's device is connected to a public Wi-Fi network with potential congestion due to high demand | The system maintains optimal performance by minimizing latency and ensuring quick loading times, regardless of network congestion, providing a seamless experience for the user |
 | (2) Accurate Location Tracking user's device | Usability, Accuracy | The user is inside a university building with multiple floors and walls that might obstruct the location (GPS) signals | The user’s location is difficult to track due to the building’s structure | The system switches to Wi-Fi-based location tracking or uses indoor positioning techniques to accurately determine the user's location, ensuring the nearest recycling point is correctly identified on the map |
-| (3) | | |
-| (4) | | |
+| (3) Appropiate instructions on how to recycle | Accuracy, Usability | The User is in a campus library | The user's device is connected to a public Wi-Fi network with potential congestion due to high demand | The system stores recycling information locally for the user to access, regardless of Wi-Fi connectivity |
+| (4) Deliver points appropiately| Accuracy, Usability| The User is in a recycling zone of the university | The weather conditions and lighting can affect photos quality | The system tries to analyze the photo to give the points, if the photo isn't good enough the system requests the user to take another photo|
 
 
