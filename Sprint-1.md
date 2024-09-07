@@ -151,4 +151,4 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 | (10) Supporting Accessibility for Visually Impaired Users | Accessibility, Usability | A visually impaired user is navigating the SustainU app using a screen reader | The app must accommodate assistive technologies and provide alternative text for visual elements | The system ensures all UI elements are properly labeled for screen readers, provides voice-guided navigation, and offers high-contrast modes to enhance usability for visually impaired users |
 
 # Ethics Video
-[Ethics video](https://www.canva.com/design/DAGP7vq9X1I/EN92yz1pGt--7unrZQQuNw/edit)
+[Ethics video](https://youtu.be/d_6JWm9blUc)
