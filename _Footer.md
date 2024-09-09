@@ -1,9 +1,1 @@
-<img 
-    style="display: block; 
-           margin-left: auto;
-           margin-right: auto;
-           height: 50px;"
-    src="https://github.com/user-attachments/assets/a86f06de-727b-4a93-83be-21ee35cbeee3" 
-    alt="Logo" />
-
-
+![Logo](https://github.com/user-attachments/assets/a86f06de-727b-4a93-83be-21ee35cbeee3)
