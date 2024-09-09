@@ -1,1 +1,1 @@
-![Logo](https://github.com/user-attachments/assets/a86f06de-727b-4a93-83be-21ee35cbeee3)
+![Logo](https://github.com/user-attachments/assets/a86f06de-727b-4a93-83be-21ee35cbeee3){:width="10"}
