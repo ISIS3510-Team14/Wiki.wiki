@@ -1,6 +1,6 @@
-Welcome to the Wiki Team 14!
+### Welcome to the SustainU app Wiki!
 
-Group: 
+Team 14: 
 
 - Maria Alejandra Estrada Garcia 
 - Marilyn Stephany Joven Fonseca
