@@ -4,4 +4,4 @@
     style="display: block; 
            margin-left: auto; 
            margin-right: auto; 
-           width: 150px; /* Adjust width as needed */" />
+           width: 10%; /* Adjust width as needed */" />
