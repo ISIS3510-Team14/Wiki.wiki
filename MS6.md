@@ -21,15 +21,15 @@ In alignment with Universidad de los Andes' commitment to environmental goals, S
 
 ### Colour palette and its rational:
 
-El logo de SustainU tiene una paleta de colores que incluye los siguientes tonos predominantes:
+The SustainU logo features a color palette with the following predominant tones:
 
-1. Azul claro (#129ED8): Utilizado en la "S", este color simboliza frescura, confiabilidad y calma, reflejando el enfoque en soluciones limpias y sostenibles. Además, el azul es comúnmente asociado con la tecnología, subrayando la plataforma digital de SustainU.
+1. Light Blue (#129ED8): Used in the "S", this color symbolizes freshness, reliability, and calm, reflecting the focus on clean and sustainable solutions. Additionally, blue is commonly associated with technology, highlighting SustainU's digital platform.
 
-2. Naranja coral (#E66B4D): También presente en la "S", el naranja transmite energía, motivación y acción, lo que incentiva a los usuarios a participar activamente en el reciclaje. Este color añade un sentido de urgencia y creatividad al proyecto.
+2. Coral Orange (#E66B4D): Also present in the "S", orange conveys energy, motivation, and action, encouraging users to actively engage in recycling. This color adds a sense of urgency and creativity to the project.
 
-3. Verde lima (#B1CC33): El verde en la "U" y la flecha hacia arriba es el color principal que asocia el logo con el medio ambiente y la sostenibilidad. El verde lima simboliza crecimiento, renovación y conciencia ecológica, destacando el propósito de la aplicación en la promoción de prácticas sostenibles en el campus.
+3. Lime Green (#B1CC33): The green in the "U" and the upward arrow is the primary color linking the logo to the environment and sustainability. Lime green symbolizes growth, renewal, and ecological awareness, underscoring the app's purpose in promoting sustainable practices on campus.
 
- La paleta refuerza la misión de SustainU al integrar colores que representan la tecnología, el medio ambiente y la acción positiva. El uso del azul, verde y naranja asegura que el logo sea atractivo, dinámico y acorde con la temática ecológica.  Los tres colores contrastan bien entre sí, asegurando que el logo (y la aplicación en sí) sea legible y fácilmente reconocible, lo que facilita su uso tanto en la interfaz de la app como en otras comunicaciones visuales.
+The color palette reinforces SustainU’s mission by integrating colors that represent technology, the environment, and positive action. The use of blue, green, and orange ensures that the logo is attractive, dynamic, and aligned with the ecological theme. The three colors contrast well with each other, making the logo (and the app itself) readable and easily recognizable, facilitating its use in both the app interface and other visual communications.
 
 ###  Icons and images:
 
