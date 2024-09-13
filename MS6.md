@@ -23,7 +23,7 @@ In alignment with Universidad de los Andes' commitment to environmental goals, S
 
 El logo de SustainU tiene una paleta de colores que incluye los siguientes tonos predominantes:
 
-1. Azul claro (#3BB3E6): Utilizado en la "S", este color simboliza frescura, confiabilidad y calma, reflejando el enfoque en soluciones limpias y sostenibles. Además, el azul es comúnmente asociado con la tecnología, subrayando la plataforma digital de SustainU.
+1. Azul claro (#129ED8): Utilizado en la "S", este color simboliza frescura, confiabilidad y calma, reflejando el enfoque en soluciones limpias y sostenibles. Además, el azul es comúnmente asociado con la tecnología, subrayando la plataforma digital de SustainU.
 
 2. Naranja coral (#E66B4D): También presente en la "S", el naranja transmite energía, motivación y acción, lo que incentiva a los usuarios a participar activamente en el reciclaje. Este color añade un sentido de urgencia y creatividad al proyecto.
 
