@@ -27,7 +27,7 @@ El logo de SustainU tiene una paleta de colores que incluye los siguientes tonos
 
 2. Naranja coral (#E66B4D): También presente en la "S", el naranja transmite energía, motivación y acción, lo que incentiva a los usuarios a participar activamente en el reciclaje. Este color añade un sentido de urgencia y creatividad al proyecto.
 
-3. Verde lima (#A6C436): El verde en la "U" y la flecha hacia arriba es el color principal que asocia el logo con el medio ambiente y la sostenibilidad. El verde lima simboliza crecimiento, renovación y conciencia ecológica, destacando el propósito de la aplicación en la promoción de prácticas sostenibles en el campus.
+3. Verde lima (#B1CC33): El verde en la "U" y la flecha hacia arriba es el color principal que asocia el logo con el medio ambiente y la sostenibilidad. El verde lima simboliza crecimiento, renovación y conciencia ecológica, destacando el propósito de la aplicación en la promoción de prácticas sostenibles en el campus.
 
  La paleta refuerza la misión de SustainU al integrar colores que representan la tecnología, el medio ambiente y la acción positiva. El uso del azul, verde y naranja asegura que el logo sea atractivo, dinámico y acorde con la temática ecológica.  Los tres colores contrastan bien entre sí, asegurando que el logo (y la aplicación en sí) sea legible y fácilmente reconocible, lo que facilita su uso tanto en la interfaz de la app como en otras comunicaciones visuales.
 
