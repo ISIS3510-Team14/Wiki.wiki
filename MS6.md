@@ -17,7 +17,8 @@ In alignment with Universidad de los Andes' commitment to environmental goals, S
 
 ### Fonts:
 
-- Montserrat: 
+- Primary font: Montserrat
+- Second font: Body Base
 
 ### Colour palette and its rational:
 
