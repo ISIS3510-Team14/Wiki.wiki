@@ -20,18 +20,6 @@ In alignment with Universidad de los Andes' commitment to environmental goals, S
 - Primary font: Montserrat
 - Second font: Body Base
 
-### Colour palette and its rational:
-
-The SustainU logo features a color palette with the following predominant tones:
-
-1. Light Blue (#129ED8): Used in the "S", this color symbolizes freshness, reliability, and calm, reflecting the focus on clean and sustainable solutions. Additionally, blue is commonly associated with technology, highlighting SustainU's digital platform.
-
-2. Coral Orange (#E66B4D): Also present in the "S", orange conveys energy, motivation, and action, encouraging users to actively engage in recycling. This color adds a sense of urgency and creativity to the project.
-
-3. Lime Green (#B1CC33): The green in the "U" and the upward arrow is the primary color linking the logo to the environment and sustainability. Lime green symbolizes growth, renewal, and ecological awareness, underscoring the app's purpose in promoting sustainable practices on campus.
-
-The color palette reinforces SustainU’s mission by integrating colors that represent technology, the environment, and positive action. The use of blue, green, and orange ensures that the logo is attractive, dynamic, and aligned with the ecological theme. The three colors contrast well with each other, making the logo (and the app itself) readable and easily recognizable, facilitating its use in both the app interface and other visual communications.
-
 ###  Icons and images:
 
 #### Navigation bar
@@ -78,3 +66,15 @@ Figma: https://www.figma.com/design/1OVY8HHFbzDbxInAdcJzBr/Recicle.me-%7C-Recycl
 SustainU follows a hierarchical navigation pattern as this design as this design allows users to move through different levels of information or features within the app in a structured manner (from higher concepts to more detailed ones). This model offers the user a clear and organized navigation flow, starting from broad categories such as the recycling features in the bottom of the app then drilling down into specific sections for more detailed content. 
 
 For example, it shows the button "See green points" and then, when the user clicks on it, it shows the view of the calendar with the streak points the user has acumulated per day. Then, they can return to the main page selecting the back button.
+
+### Colour palette and its rational:
+
+The SustainU logo features a color palette with the following predominant tones:
+
+1. Light Blue (#129ED8): Used in the "S", this color symbolizes freshness, reliability, and calm, reflecting the focus on clean and sustainable solutions. Additionally, blue is commonly associated with technology, highlighting SustainU's digital platform.
+
+2. Coral Orange (#E66B4D): Also present in the "S", orange conveys energy, motivation, and action, encouraging users to actively engage in recycling. This color adds a sense of urgency and creativity to the project.
+
+3. Lime Green (#B1CC33): The green in the "U" and the upward arrow is the primary color linking the logo to the environment and sustainability. Lime green symbolizes growth, renewal, and ecological awareness, underscoring the app's purpose in promoting sustainable practices on campus.
+
+The color palette reinforces SustainU’s mission by integrating colors that represent technology, the environment, and positive action. The use of blue, green, and orange ensures that the logo is attractive, dynamic, and aligned with the ecological theme. The three colors contrast well with each other, making the logo (and the app itself) readable and easily recognizable, facilitating its use in both the app interface and other visual communications.
