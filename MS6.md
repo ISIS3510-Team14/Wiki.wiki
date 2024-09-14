@@ -33,7 +33,11 @@ The SustainU logo features a color palette with the following predominant tones:
 The color palette reinforces SustainU’s mission by integrating colors that represent technology, the environment, and positive action. The use of blue, green, and orange ensures that the logo is attractive, dynamic, and aligned with the ecological theme. The three colors contrast well with each other, making the logo (and the app itself) readable and easily recognizable, facilitating its use in both the app interface and other visual communications.
 
 ###  Icons and images:
+
+#### Navigation bar
+
 ![Picture1](https://github.com/user-attachments/assets/22769685-520c-429b-b5ff-886cdfa997b2)
+
 The icons in this navigation bar for the SustainU app are simple and intuitive, adhering to widely recognized symbols to ensure ease of use:
 
 - Home Icon: A traditional house symbol, representing the app's main screen or dashboard where users can navigate to see the main functionalities.
@@ -43,6 +47,8 @@ The icons in this navigation bar for the SustainU app are simple and intuitive, 
 - Scoreboard Icon: A podium with numbers 1, 2, and 3, representing the ranking features, linked to the leaderboard of who is recycling more on campus
 
 ![Picture2](https://github.com/user-attachments/assets/2bf8e908-8a72-4565-bcc7-359591e060d7)
+
+#### Login Section
 
 The image contains two distinct logos:
 
