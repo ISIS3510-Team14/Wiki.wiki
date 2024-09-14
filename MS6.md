@@ -57,6 +57,14 @@ This are the logo's show in the recycling section of the app. Each represents th
 
 The icons are simple and minimalist in design, using single-color outlines. The paper and glass icons are blue, while the plastic and metal icons are green and orange, respectively.
 
+![Picture6](https://github.com/user-attachments/assets/d8578f9c-4210-49ad-a364-9cbaec47c814)
+
+These are standard waste containers typically used for curbside recycling.
+
+- Grey bin: Used for recycling paper as paper is most of the time thrown in the gray trash can
+- Blue bin: Used for recycling plastic, glass and metal.
+
+
 #### Buttons
 
 ![Picture5](https://github.com/user-attachments/assets/585a664d-96b8-4f47-96b9-399aeb1bd43b)
@@ -65,6 +73,7 @@ The icons are simple and minimalist in design, using single-color outlines. The 
 - Pin location: The first icon on the left is a stylized map pin or location marker. It consists of a large lime green circle with a smaller white circle inside it. It is used in the map section to locate the green recycling locations on campus.
 - Microphone: The middle icon is a representation of a microphone. It's depicted in a light gray color and has a simple, sleek design. It is used so the user instead of typing it can use the voice feature to search for a collection point. 
 - Back arrow: The rightmost icon is a simple chevron or arrow pointing to the left. It's rendered in the same lime green color as the first icon. The chevron is formed by two lines meeting at a point, creating a "<" shape. It is used all over the app to return to the main section.
+
 
 ### UI Prototype:
 
