@@ -57,7 +57,8 @@ This are the logo's show in the recycling section of the app. Each represents th
 
 The icons are simple and minimalist in design, using single-color outlines. The paper and glass icons are blue, while the plastic and metal icons are green and orange, respectively.
 
-![Picture6](https://github.com/user-attachments/assets/d8578f9c-4210-49ad-a364-9cbaec47c814)
+![Picture7](https://github.com/user-attachments/assets/168d531b-b3f4-44ef-9c21-7c491a6ef8ac)
+
 
 These are standard waste containers typically used for curbside recycling.
 
