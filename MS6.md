@@ -58,7 +58,7 @@ This are the logo's show in the recycling section of the app. Each represents th
 The icons are simple and minimalist in design, using single-color outlines. The paper and glass icons are blue, while the plastic and metal icons are green and orange, respectively.
 
 #### Buttons
-![Picture4](https://github.com/user-attachments/assets/e292d1fe-64a7-4e97-83aa-82ea05ad8ba9)
+![Picture4](https://github.com/user-attachments/assets/e292d1fe-64a7-4e97-83aa-82ea05ad8ba9 | width=300)
 
 - Pin location: The first icon on the left is a stylized map pin or location marker. It consists of a large lime green circle with a smaller white circle inside it. It is used in the map section to locate the green recycling locations on campus.
 - Microphone: The middle icon is a representation of a microphone. It's depicted in a light gray color and has a simple, sleek design. It is used so the user instead of typing it can use the voice feature to search for a collection point. 
