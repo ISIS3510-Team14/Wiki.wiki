@@ -46,9 +46,9 @@ The icons in this navigation bar for the SustainU app are simple and intuitive, 
 - Recycle Icon: The classic recycling symbol made of three arrows forming a triangle which gives educational content on what the user should recycle in each trashcan.
 - Scoreboard Icon: A podium with numbers 1, 2, and 3, representing the ranking features, linked to the leaderboard of who is recycling more on campus
 
-![Picture2](https://github.com/user-attachments/assets/2bf8e908-8a72-4565-bcc7-359591e060d7)
-
 #### Login Section
+
+![Picture2](https://github.com/user-attachments/assets/2bf8e908-8a72-4565-bcc7-359591e060d7)
 
 The image contains two distinct logos:
 
