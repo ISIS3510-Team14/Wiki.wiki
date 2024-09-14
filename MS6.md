@@ -33,9 +33,31 @@ The SustainU logo features a color palette with the following predominant tones:
 The color palette reinforces SustainU’s mission by integrating colors that represent technology, the environment, and positive action. The use of blue, green, and orange ensures that the logo is attractive, dynamic, and aligned with the ecological theme. The three colors contrast well with each other, making the logo (and the app itself) readable and easily recognizable, facilitating its use in both the app interface and other visual communications.
 
 ###  Icons and images:
+![Picture1](https://github.com/user-attachments/assets/22769685-520c-429b-b5ff-886cdfa997b2)
+The icons in this navigation bar for the SustainU app are simple and intuitive, adhering to widely recognized symbols to ensure ease of use:
+
+- Home Icon: A traditional house symbol, representing the app's main screen or dashboard where users can navigate to see the main functionalities.
+- Map Icon: A pin marker, commonly used to symbolize maps or location-based features, which leads users to an integrated map showing the green points on campus.
+- Camera Icon: The camera symbol it is the feature for capturing images to check the user is in fact recycling.
+- Recycle Icon: The classic recycling symbol made of three arrows forming a triangle which gives educational content on what the user should recycle in each trashcan.
+- Scoreboard Icon: A podium with numbers 1, 2, and 3, representing the ranking features, linked to the leaderboard of who is recycling more on campus
+
+![Picture2](https://github.com/user-attachments/assets/2bf8e908-8a72-4565-bcc7-359591e060d7)
+
+The image contains two distinct logos:
+
+- Outlook Icon: This is the official logo for Microsoft's Outlook application, which features on the login page so the user can enter with their outlook email.
+
+- Universidad de los Andes Logo: The logo of Universidad de los Andes consists of a shield with a yellow background and a black outline.It is also show on the login page to enter with their email.
+
+
 
 ### UI Prototype:
 
 Figma: https://www.figma.com/design/1OVY8HHFbzDbxInAdcJzBr/Recicle.me-%7C-Recycling-App-Layout-%7C-UX%2FUI-(Community)?node-id=4-3&t=O0NxDYxYXfutcGtR-1 
 
 ### Navigational patterns:
+
+SustainU follows a hierarchical navigation pattern as this design as this design allows users to move through different levels of information or features within the app in a structured manner (from higher concepts to more detailed ones). This model offers the user a clear and organized navigation flow, starting from broad categories such as the recycling features in the bottom of the app then drilling down into specific sections for more detailed content. 
+
+For example, it shows the button "See green points" and then, when the user clicks on it, it shows the view of the calendar with the streak points the user has acumulated per day. Then, they can return to the main page selecting the back button.
