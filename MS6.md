@@ -56,7 +56,18 @@ The image contains two distinct logos:
 
 - Universidad de los Andes Logo: The logo of Universidad de los Andes consists of a shield with a yellow background and a black outline.It is also show on the login page to enter with their email.
 
+#### Recycle section
 
+![Picture3](https://github.com/user-attachments/assets/ba068ee3-af57-450d-9d18-1eb8a7f96d5f)
+
+This are the logo's show in the recycling section of the app. Each represents the following:
+
+- Paper: The icon is a simple outline of a paper boat or origami boat
+- Plastic: The icon is an outline of a water or soda bottle
+- Glass: The icon is an outline of a wine glass
+- Metal: The icon is an An outline of a soda or beverage can
+
+The icons are simple and minimalist in design, using single-color outlines. The paper and glass icons are blue, while the plastic and metal icons are green and orange, respectively.
 
 ### UI Prototype:
 
