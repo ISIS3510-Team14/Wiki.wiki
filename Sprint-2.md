@@ -46,5 +46,24 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 
 ## iOS (Swift)
 
-# List of implementedfeatures (IF)
+# List of implemented features (IF)
 
+### Campus Recycling Map:
+
+* An interactive map that highlights the locations of recycling bins and other waste disposal points across the campus.
+* Users can find the nearest recycling bin, promoting convenience and accessibility.
+
+### User Engagement through streak and points:
+
+* A points-based system where users can track their recycling efforts.
+* Includes streak to track the days and proccess recycled by the user.
+* Leaderboards to motivate consistent recycling behavior.
+
+### Educational Content:
+
+* Comprehensive guides on recycling best practices and waste management.
+
+### Verification through Camera:
+
+* Image recognition feature that uses the phone’s camera to verify that users are properly recycling.
+* Users must scan their recycling actions, and points are only awarded after successful verification, ensuring accountability.
