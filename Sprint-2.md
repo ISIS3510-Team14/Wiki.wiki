@@ -36,3 +36,15 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 - What is the engaging time in the most used feature of the app?: i) This is type 2 as it tells which of the features the user spends most of their time in and we could improve based on that the user experience, ii) This is type 3 because we can update the most used feature to continue engaging people on it
 
 - What times of day do users most frequently use the app?: i) This is type 2 as it reveals when users are most active, helping us optimize notifications and content delivery to match their habits. ii) This is type 4 because we can align our marketing and engagement strategies with peak usage times, maximizing the app’s impact and user satisfaction.
+
+# Analytics  pipeline(AP)
+
+
+# Architectural  design  (AD)
+
+## Flutter (Dart)
+
+## iOS (Swift)
+
+# List of implementedfeatures (IF)
+
