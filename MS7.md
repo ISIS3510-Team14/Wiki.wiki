@@ -18,6 +18,8 @@ Add further value by leveraging campus-specific data, such as the locations of r
 
 # Prototype
 
+Figma Mockup: https://www.figma.com/design/1OVY8HHFbzDbxInAdcJzBr/Recicle.me-%7C-Recycling-App-Layout-%7C-UX%2FUI-(Community)?node-id=4-3&t=O0NxDYxYXfutcGtR-1 
+
 ### Fonts:
 
 - Primary font: Montserrat
@@ -77,11 +79,6 @@ These are standard waste containers typically used for curbside recycling.
 - Pin location: The first icon on the left is a stylized map pin or location marker. It consists of a large lime green circle with a smaller white circle inside it. It is used in the map section to locate the green recycling locations on campus.
 - Microphone: The middle icon is a representation of a microphone. It's depicted in a light gray color and has a simple, sleek design. It is used so the user instead of typing it can use the voice feature to search for a collection point. 
 - Back arrow: The rightmost icon is a simple chevron or arrow pointing to the left. It's rendered in the same lime green color as the first icon. The chevron is formed by two lines meeting at a point, creating a "<" shape. It is used all over the app to return to the main section.
-
-
-### UI Prototype:
-
-Figma: https://www.figma.com/design/1OVY8HHFbzDbxInAdcJzBr/Recicle.me-%7C-Recycling-App-Layout-%7C-UX%2FUI-(Community)?node-id=4-3&t=O0NxDYxYXfutcGtR-1 
 
 ### Navigational patterns:
 
