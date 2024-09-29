@@ -29,6 +29,7 @@ It's type 1 because is related to the performance of the app, related to the tim
 
 
 # Analytics  pipeline(AP)
+![analytics pipeline drawio (2)](https://github.com/user-attachments/assets/36a4bcae-bc9f-48e4-a80d-e66e92b7b11d)
 
 
 # Architectural  design  (AD)
