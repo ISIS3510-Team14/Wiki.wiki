@@ -233,7 +233,7 @@ TextFormField(
 
 ### Class Diagram
 
-![Flutter_Diagram(svg)](https://github.com/ISIS3510-Team14/Data/blob/master/Flutter_Diagram.svg)
+[Flutter_Diagram(svg)](https://github.com/ISIS3510-Team14/Data/blob/master/Flutter_Diagram.svg)
 
 ![Flutter_Diagram(svg)](https://github.com/user-attachments/assets/d830bc4f-ae03-49ee-82f6-8bda1ef4bc7f)
 
