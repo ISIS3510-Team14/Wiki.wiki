@@ -231,6 +231,13 @@ TextFormField(
 )
 ```
 
+### Class Diagram
+
+![Flutter_Diagram(jpg)](https://github.com/user-attachments/assets/0ac7f813-31eb-43f6-9d03-eb5ebe5da008)
+
+![Flutter_Diagram(svg)](https://github.com/user-attachments/assets/d830bc4f-ae03-49ee-82f6-8bda1ef4bc7f)
+
+
 ## iOS (Swift)
 
 # List of implemented features (IF)
