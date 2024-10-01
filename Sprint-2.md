@@ -114,7 +114,11 @@ The repository pattern decouples the business logic from the data access logic, 
 
 ### Design Patterns
 
+Builder Pattern: Is used for the UI components built and configured in Flutter (such as using Padding, Text, and Column widgets). This resembles the builder pattern, where various components such as the mentioned before are added step by step.
+
 ### Tactics
+
+Future Handling: In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks.
 
 ## iOS (Swift)
 
