@@ -112,7 +112,9 @@ Repositories: Repositories handle data retrieval and management, acting as an ab
 
 The repository pattern decouples the business logic from the data access logic, making the app easier to maintain and scale. Each repository abstracts data access and provides a single source of truth for the app, allowing for easier modification (e.g., replacing Firebase with a different backend).
 
+### Design Patterns
 
+### Tactics
 
 ## iOS (Swift)
 
