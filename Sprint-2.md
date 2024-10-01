@@ -231,7 +231,7 @@ TextFormField(
 )
 ```
 
-### Class Diagram
+### Class (widget) Diagram
 
 [Flutter_Diagram(svg)](https://github.com/ISIS3510-Team14/Data/blob/master/Flutter_Diagram.svg)
 
