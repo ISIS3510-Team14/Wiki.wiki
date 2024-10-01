@@ -164,6 +164,25 @@ ElevatedButton(
 
 **Future Handling:** In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks.
 
+**Separation of Concerns:** This tactic divides different responsibilities into distinct modules. For example, the HomeScreen focuses on the UI, while the widgets like HeaderWidget and BottomNavBar are separated into their own files to handle specific tasks.
+
+```dart 
+import '../widgets/head.dart';
+import '../widgets/bottom_navbar.dart';
+```
+
+**Data Validation:** This tactic ensures that user inputs are correctly processed, improving system reliability. In the SignInScreen, validation for text input ensures data correctness.
+
+```dart 
+TextFormField(
+  validator: (value) {
+    if (value.isEmpty) {
+      return 'Please enter your username';
+    }
+  },
+)
+```
+
 ## iOS (Swift)
 
 # List of implemented features (IF)
