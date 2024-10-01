@@ -144,6 +144,7 @@ Widget _buildGridButton(String label, IconData icon, Color color) {
     ),
   );
 }
+```
 
 ### Tactics
 
