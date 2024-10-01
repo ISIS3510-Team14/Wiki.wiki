@@ -118,6 +118,35 @@ This can be seen when it separates the UI (View) from the business logic (ViewMo
 
 **Builder Pattern:** It is used for the UI components built and configured in Flutter (such as using Padding, Text, and Column widgets). This resembles the builder pattern, where various components such as the mentioned before are added step by step.
 
+**Factory Method:** The _buildGridButton() method acts like a factory (in the home_screen.dart), encapsulating the creation of grid buttons. Each button is created with a different label and icon, but the process of creation is unified.
+
+`Widget _buildGridButton(String label, IconData icon, Color color) {
+  return Card(
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(16),
+    ),
+    child: InkWell(
+      onTap: () {},
+      child: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Row(
+          children: [
+            Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Icon(icon, color: color, size: 40),
+                SizedBox(height: 10),
+                Text(label, style: TextStyle(fontFamily: 'Montserrat')),
+              ],
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+`
+
 ### Tactics
 
 **Future Handling:** In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks.
