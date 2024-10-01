@@ -31,6 +31,21 @@ It's type 1 because is related to the performance of the app, related to the tim
 # Analytics  pipeline(AP)
 ![analytics pipeline drawio (2)](https://github.com/user-attachments/assets/36a4bcae-bc9f-48e4-a80d-e66e92b7b11d)
 
+1. Create - Data Collection
+Data from user interactions, apps, or sensors is gathered. This step emphasizes collecting raw data from multiple sources, such as location information using Google Maps/Apple Maps API, user behavior in the app (Auth0), and temporary storage in Firebase. The key here is gathering unprocessed data, which forms the foundation for analysis. In scalable pipelines, this phase can use batch or streaming processes for continuous data flow.
+
+2. Process - Data Transformation
+In this stage, collected data is cleaned and transformed using tools like Google DataPrep or the ChatGPT API for object classification. Processing is crucial in transforming raw data into a structured format that can be used for further analysis. Scalable pipelines often handle these tasks in distributed systems, ensuring real-time processing of large volumes of data, a concept reflected in this step’s usage of external APIs and preprocessing techniques.
+
+3. Store - Data Storage
+After processing, the structured data is stored in Google Cloud or Firebase for further use. Long-term storage solutions are vital to maintaining data accessibility for future use or analysis. Scalable data pipelines typically rely on distributed storage systems that can handle large volumes of data efficiently and securely, allowing scalability as data grows.
+
+4. Analyze - Data Analysis
+With the stored data, tools like Google BigQuery are used to analyze patterns, calculate averages, and count relevant events. The analysis stage of a data pipeline allows for generating insights, performing complex queries, or machine learning model evaluations. In scalable pipelines, distributed computing systems analyze data in parallel, making sure data is analyzed rapidly and efficiently.
+
+5. Use - Data Presentation
+Results are presented to users via platforms like PowerBI or Excel, offering visualizations or dashboards to convey insights. Scalable pipelines ensure that data visualizations and reporting systems handle increasing user demands or larger datasets by integrating with tools like PowerBI, providing easy-to-interpret results for end-users. This part is crucial for user interaction and decision-making based on the analytics provided.
+
 
 # Architectural  design  (AD)
 
