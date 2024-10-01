@@ -51,7 +51,7 @@ Results are presented to users via platforms like PowerBI or Excel, offering vis
 
 ## Flutter (Dart)
 
-### Clean Architecture (MVVM)
+### MVVM with Clean Architecture
 
 **What is clean architecture?**
  
@@ -64,6 +64,54 @@ One of the key benefits of Clean Architecture is the flexibility it provides in 
 Clean Architecture divides a system into two major components: policies and details. The policies refer to the business rules and procedures that guide the system's behavior, while the details refer to the specific implementations needed to carry out these policies, such as database interactions or user interface code.
 
 ![Clean Architecture](https://github.com/user-attachments/assets/d5cc8268-3d4b-4dd6-86bd-f0578eb4f127)
+
+The structure is presented in the next diagram:
+
+![0_soTOxWqpTFqriWKQ](https://github.com/user-attachments/assets/59872590-825e-491c-bce8-2b1d4f0b770c)
+
+The SustainU app’s architecture is designed to be scalable, maintainable, and testable, with a clear separation of concerns. The MVVM pattern ensures that the UI logic is separated from business logic, while Clean Architecture guarantees modularity and ease of extension. The chosen technologies, such as Firebase and Google Maps API, enable efficient real-time data handling and location services, providing a seamless user experience in encouraging sustainable recycling habits on campus.
+
+**Architectural Layers**
+
+1. Presentation Layer (UI/Widgets)
+This is the UI layer of the app, where the user interacts with Flutter widgets. The presentation layer includes both the visual components and the logic responsible for managing the UI state.
+
+Views: These are the UI components that display information to the user and send user interactions to the ViewModel.
+
+* sing_in_view: Handles user authentication using Auth0.
+* map(view): Shows correct recycling practices.
+* greenpoints(view): Displays nearby recycling points.
+* verification_vew: Shows user profile information and recycling history.
+* State Management (ViewModel): This layer is responsible for managing the state of each view. It listens to user input, performs business logic (via the domain layer), and updates the view accordingly. In MVVM, each ViewModel is connected to a specific View.
+
+Each ViewModel performs specific tasks relevant to the corresponding view and interacts with the domain layer to fetch and manipulate data.
+
+2. Domain Layer
+The domain layer is responsible for implementing business logic and use cases for the app. This layer is independent of any specific framework, meaning it does not depend on the UI or data layers.
+
+Use Cases: Each use case represents a specific action or function that the app performs. Use cases are typically implemented as classes that interact with repositories and manage core business rules.
+
+* AuthenticateUser: Manages user login and authentication through Auth0.
+* RecyclingPoints: Fetches location data from the repository using the Google Maps API.
+
+
+3. Data Layer
+This layer is responsible for accessing and managing the data. It includes repositories that abstract data operations and interact with APIs, local databases, or remote services.
+
+Repositories: Repositories handle data retrieval and management, acting as an abstraction between the domain layer and the data sources. Each repository is responsible for interacting with a specific data source or API.
+
+
+* AuthRepository: Manages user authentication and session data via Auth0.
+* RecyclingRepository: Retrieves recycling data and classification from APIs.
+* MapRepository: Fetches locations of nearby recycling points using the Google Maps/Apple Maps API.
+* Data Sources: Each repository can interact with different data sources, such as:
+
+* * Firebase (Cloud Firestore): For user data and image storage.
+* * Google Cloud/Firebase Storage: For storing user data, logs, and images.
+* * Google Maps API: For fetching and displaying recycling points.
+
+The repository pattern decouples the business logic from the data access logic, making the app easier to maintain and scale. Each repository abstracts data access and provides a single source of truth for the app, allowing for easier modification (e.g., replacing Firebase with a different backend).
+
 
 
 ## iOS (Swift)
