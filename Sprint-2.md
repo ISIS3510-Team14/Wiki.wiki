@@ -129,6 +129,27 @@ This can be seen when it separates the UI (View) from the business logic (ViewMo
 
 **Builder Pattern:** It is used for the UI components built and configured in Flutter (such as using Padding, Text, and Column widgets). This resembles the builder pattern, where various components such as the mentioned before are added step by step.
 
+```dart
+Column(
+  children: [
+    const Padding(
+      padding: EdgeInsets.all(8.0),
+        child: Column(
+          children: [
+            Icon(Icons.keyboard_arrow_up, color: Colors.green),
+              Text(
+                "Find collection points near you",
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.black),
+                ),
+           ],
+       ),
+   ),
+
+```
+
 **Factory Method:** The _buildGridButton() method acts like a factory, encapsulating the creation of grid buttons. Each button is created with a different label and icon, but the process of creation is unified.
 
 ```dart
@@ -173,7 +194,23 @@ ElevatedButton(
 
 ### Tactics
 
-**Future Handling:** In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks.
+**Future Handling:** In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks. Such as the making customMarkers in the map.
+
+```dart
+ Future<void> customMarker() async {
+    BitmapDescriptor.asset(
+      const ImageConfiguration(),
+      "assets/ic_pick.png",
+      width: 40,
+      height: 40,
+    ).then((icon) {
+      setState(() {
+        customIcon = icon;
+        setMarkers();
+      });
+    });
+  }
+```
 
 **Separation of Concerns:** This tactic divides different responsibilities into distinct modules. For example, the HomeScreen focuses on the UI, while the widgets like HeaderWidget and BottomNavBar are separated into their own files to handle specific tasks.
 
