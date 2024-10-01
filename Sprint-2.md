@@ -118,6 +118,8 @@ This can be seen when it separates the UI (View) from the business logic (ViewMo
 
 **Builder Pattern:** It is used for the UI components built and configured in Flutter (such as using Padding, Text, and Column widgets). This resembles the builder pattern, where various components such as the mentioned before are added step by step.
 
+**Factory Method:** The _buildGridButton() method acts like a factory, encapsulating the creation of grid buttons. Each button is created with a different label and icon, but the process of creation is unified.
+
 ```dart
 Widget _buildGridButton(String label, IconData icon, Color color) {
   return Card(
