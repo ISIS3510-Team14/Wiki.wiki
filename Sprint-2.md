@@ -277,7 +277,25 @@ Observer is a behavioral design pattern that lets you define a subscription mech
 
 #### 3. Facade Pattern
 
-The Facade pattern is a structural design pattern that provides a simplified interface to a library, a framework, or any other complex set of classes. We decided to use it in the Auth0.webAuth() method in LoginView.swift as it acts as a facade, simplifying the complex authentication process.
+The Facade pattern is a structural design pattern that provides a simplified interface to a library, a framework, or any other complex set of classes. We decided to use it in the Auth0.webAuth() method in LoginView.swift as it acts as a facade, simplifying the complex authentication process. For example, in LoginView.swift the use of Auth0.webAuth().start { result in ... }, acts as the Facade to the underlying authentication process that has many more steps (edirecting the user to a login page, handling OAuth protocols, token management)
+
+```swift
+func authenticate() {
+        Auth0
+            .webAuth()
+            .start { result in
+                switch result {
+                case .failure(let error):
+                    print("Failed with: \(error)")
+                case .success(let credentials):
+                    self.isAuthenticated = true
+                    self.userProfile = Profile.from(credentials.idToken)
+                    print("User profile: \(self.userProfile)")
+                }
+            }
+    
+
+```
 
 #### 4. Factory Method Pattern
 
