@@ -301,6 +301,21 @@ func authenticate() {
 
 The Factory Method is a creational design pattern that provides an interface for creating objects in a superclass, but allows subclasses to alter the type of objects that will be created. We decided to use it on the Profile as Profile.from(_ idToken: String) static method creating a Profile instance from a JWT token.
 
+```swift
+static func from(_ idToken: String) -> Self {
+    guard
+      let jwt = try? decode(jwt: idToken),
+      let id = jwt.subject,
+      let name = jwt.claim(name: "name").string,
+      let email = jwt.claim(name: "email").string,
+      let emailVerified = jwt.claim(name: "email_verified").boolean,
+      let picture = jwt.claim(name: "picture").string,
+      let updatedAt = jwt.claim(name: "updated_at").string
+    else {
+      return .empty
+    }
+```
+
 #### 5. Builder Pattern
 
 The Builder is a creational design pattern that constructs complex objects step by step. Naturally, in the case of Swift, its syntax for building UIs leverages the builder pattern. The body property within views constructs the UI by combining and configuring various view elements. For example, in the HomeView.swift:
