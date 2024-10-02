@@ -349,9 +349,9 @@ var body: some View {
     }
 }
 
-### Tactics
-
 ```
+
+### Tactics
 
 # List of implemented features (IF)
 This are the implemented features for both apps:
