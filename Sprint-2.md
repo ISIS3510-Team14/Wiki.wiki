@@ -285,7 +285,38 @@ The Factory Method is a creational design pattern that provides an interface for
 
 #### 5. Builder Pattern
 
-The Builder is a creational design pattern that constructs complex objects step by step. Naturally, in the case of Swift, its syntax for building UIs leverages the builder pattern. The body property within views constructs the UI by combining and configuring various view elements.
+The Builder is a creational design pattern that constructs complex objects step by step. Naturally, in the case of Swift, its syntax for building UIs leverages the builder pattern. The body property within views constructs the UI by combining and configuring various view elements. For example, in the HomeView.swift:
+
+```swift
+var body: some View {
+    TabView {
+        // Home Tab
+        NavigationView {
+            VStack {
+                // Logo e imagen de perfil
+                HStack {
+                    Image("logoBigger") // Logo personalizado
+                        .resizable()
+                        .frame(width: 50, height: 50)
+                    Spacer()
+                    AsyncImage(url: URL(string: userProfile.picture)) { image in
+                        image
+                            .resizable()
+                            .frame(width: 40, height: 40)
+                            .clipShape(Circle())
+                    } placeholder: {
+                        Image(systemName: "person.circle.fill")
+                            .resizable()
+                            .frame(width: 40, height: 40)
+                            .clipShape(Circle())
+                    }
+                }
+            }
+        }
+    }
+}
+
+```
 
 # List of implemented features (IF)
 
