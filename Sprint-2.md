@@ -357,21 +357,20 @@ var body: some View {
 
 ```swift
 
-func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey : Any]) {
-            if let uiImage = info[.originalImage] as? UIImage {
+if let uiImage = info[.originalImage] as? UIImage {
                 parent.image = uiImage
                 
                 // Procesar la imagen aquí (base64 y requests)
                 func convertImageToBase64String(img: UIImage) -> String {
                     return img.jpegData(compressionQuality: 1)?.base64EncodedString() ?? ""
                 }
-                
-                let photoBase64: String = convertImageToBase64String(img: uiImage)
+```
 
-                var responseTextTrash: String = "Waiting for response..."
-                parent.responseTextBin = "Waiting for response..." // Inicializar el texto del popup con un valor por defecto
+2. Handling of asynchronous requests: On the camera view, we used DispatchGroup to manage multiple asynchronous API requests. dispatchGroup.enter(), dispatchGroup.leave(), and dispatchGroup.notify are used to track the completion of each request and execute code after all requests finish. So it completes correctly a request before doing another.
 
-                let dispatchGroup = DispatchGroup()
+```swift
+
+let dispatchGroup = DispatchGroup()
 
                 // Tipo de basura
                 let promptTrashType = "Answer for the image: Which of these types of trash is the user taking the picture holding?: \(trashTypesString). Answer only with the type."
@@ -384,9 +383,8 @@ func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMe
                         dispatchGroup.leave()
                     }
                 }
-
-
 ```
+
 
 
 # List of implemented features (IF)
