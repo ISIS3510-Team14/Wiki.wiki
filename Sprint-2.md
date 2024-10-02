@@ -261,6 +261,16 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 
 Singleton is a creational design pattern that lets you ensure that a class has only one instance, while providing a global access point to this instance. We decided to apply it on The RequestService class in RequestService.swift as it is a common  pattern for amanaging API requests. 
 
+`
+class RequestService {
+    static let shared = RequestService()
+    
+    let apiEndpoint = APIConfig.apiEndpoint
+    let apiKey = APIConfig.apiKey
+    private init() {}
+}
+`
+
 #### 2. Observer Pattern
 Observer is a behavioral design pattern that lets you define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing. This is implemented through SwiftUI's @State and @Binding property wrappers, which allow views to react to changes in data.
 
