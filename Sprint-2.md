@@ -243,7 +243,7 @@ In this diagram the different components that make up the application are listed
 
 ## iOS (Swift)
 
-### MVVM with Clean Architecture
+### MVVM Architecture
 
 **What is the MVVM architecture in iOS?**
 
@@ -259,11 +259,15 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 
 #### 1. Singleton Pattern
 
+Singleton is a creational design pattern that lets you ensure that a class has only one instance, while providing a global access point to this instance. We decided to apply it on The RequestService class in RequestService.swift as it is a common  pattern for amanaging API requests. 
+
 #### 2. Observer Pattern
 
 #### 3. Facade Pattern
 
 #### 4. Factory Pattern
+
+#### 5. Builder Pattern
 
 ### Campus Recycling Map:
 
