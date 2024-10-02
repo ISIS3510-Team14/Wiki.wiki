@@ -237,6 +237,9 @@ TextFormField(
 
 ![Flutter_Diagram(svg)](https://github.com/user-attachments/assets/d830bc4f-ae03-49ee-82f6-8bda1ef4bc7f)
 
+### Components Diagram
+![component drawio](https://github.com/user-attachments/assets/b26e9a57-61e4-42c5-a764-e9740c19d9d6)
+In this diagram the different components that make up the application are listed and connected to understand the flow and relationships. In first place we have two databases, Firebase and GCP in which Firebase will have a direct connection to the authentication service to store users login data. While GCP while be used for all the other services. From external services, the first Auth0 for the authentication is part of the login interface and will ...
 
 ## iOS (Swift)
 
