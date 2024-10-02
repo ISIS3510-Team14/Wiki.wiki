@@ -349,10 +349,12 @@ var body: some View {
     }
 }
 
+### Tactics
+
 ```
 
 # List of implemented features (IF)
-
+This are the implemented features for both apps:
 ### Campus Recycling Map:
 
 * An interactive map that highlights the locations of recycling bins and other waste disposal points across the campus.
