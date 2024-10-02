@@ -257,7 +257,13 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 
 ### Design Patterns
 
-#### Singleton Pattern
+#### 1. Singleton Pattern
+
+#### 2. Observer Pattern
+
+#### 3. Facade Pattern
+
+#### 4. Factory Pattern
 
 ### Campus Recycling Map:
 
