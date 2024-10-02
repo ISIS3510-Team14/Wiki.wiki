@@ -353,6 +353,42 @@ var body: some View {
 
 ### Tactics
 
+1. Optional handling: In Swift, we implemented optional handling to manage cases where data might be missing. In CameraView.swift, if let uiImage = info[.originalImage] as? UIImage checks if an image was actually captured before proceeding. This works similar to exception handling.
+
+```swift
+
+func imagePickerController(_ picker: UIImagePickerController, didFinishPickingMediaWithInfo info: [UIImagePickerController.InfoKey : Any]) {
+            if let uiImage = info[.originalImage] as? UIImage {
+                parent.image = uiImage
+                
+                // Procesar la imagen aquí (base64 y requests)
+                func convertImageToBase64String(img: UIImage) -> String {
+                    return img.jpegData(compressionQuality: 1)?.base64EncodedString() ?? ""
+                }
+                
+                let photoBase64: String = convertImageToBase64String(img: uiImage)
+
+                var responseTextTrash: String = "Waiting for response..."
+                parent.responseTextBin = "Waiting for response..." // Inicializar el texto del popup con un valor por defecto
+
+                let dispatchGroup = DispatchGroup()
+
+                // Tipo de basura
+                let promptTrashType = "Answer for the image: Which of these types of trash is the user taking the picture holding?: \(trashTypesString). Answer only with the type."
+
+                // Primer request
+                dispatchGroup.enter()
+                RequestService().sendRequest(prompt: promptTrashType, photoBase64: photoBase64) { response in
+                    DispatchQueue.main.async {
+                        responseTextTrash = response ?? "No response"
+                        dispatchGroup.leave()
+                    }
+                }
+
+
+```
+
+
 # List of implemented features (IF)
 This are the implemented features for both apps:
 ### Campus Recycling Map:
