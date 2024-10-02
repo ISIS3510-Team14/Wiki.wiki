@@ -253,7 +253,7 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 
 - View Model: It receives information from VC, handles all this information, and sends it back to VC.
 - Model: This is only your model, nothing much here. It’s the same model as in MVC. It is used by VM and updates whenever VM sends new updates
-# List of implemented features (IF)
+
 
 ### Design Patterns
 
@@ -275,6 +275,8 @@ The Factory Method is a creational design pattern that provides an interface for
 #### 5. Builder Pattern
 
 The Builder is a creational design pattern that constructs complex objects step by step. Naturally, in the case of Swift, its syntax for building UIs leverages the builder pattern. The body property within views constructs the UI by combining and configuring various view elements.
+
+# List of implemented features (IF)
 
 ### Campus Recycling Map:
 
