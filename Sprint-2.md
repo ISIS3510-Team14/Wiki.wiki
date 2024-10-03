@@ -241,6 +241,10 @@ TextFormField(
 ![component drawio](https://github.com/user-attachments/assets/b26e9a57-61e4-42c5-a764-e9740c19d9d6)
 In this diagram the different components that make up the application are listed and connected to understand the flow and relationships. In first place we have the Authentication interface that integrates with Auth0 for secure user login and management. The GreenPoints interface connects with Google Maps to provide users with real-time information about nearby recycling points. The Scan interface interacts with ChatGPT to assist users by offering educational guidance on the correct recycling bin. Additionally, the ScoreBoard interface handles app’s gamification features, tracking user progress. On the backend, the DataBase includes both GCP and Firebase, which store user data, recycling information, and other real-time data necessary for the app’s functioning.
 
+### Deployment Diagram
+![sustainU-Deployment](https://github.com/user-attachments/assets/9f555f52-f906-4401-8fb8-1fc72dbe99ee)
+This diagram provides a clear overview of the SustainU app's deployment architecture. It shows that the Android app communicates with the Django backend, which, in turn, interacts with the PostgreSQL database. Each block has specific roles, ensuring the app runs efficiently for users interested in recycling, with core features such as user management, point tracking, recycling information, and location-based services.
+
 ## iOS (Swift)
 
 ### MVVM Architecture
