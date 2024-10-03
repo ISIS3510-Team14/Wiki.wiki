@@ -256,7 +256,7 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 
 ![1_mLCBJZmn9xXjGs-RmEU2hQ](https://github.com/user-attachments/assets/7538c931-7a4b-4802-bfd8-ac691dce8145)
 
-The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern.
+The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern. The top layer consists of various Views for different app functions, each paired with a corresponding ViewModel in the layer below. These ViewModels interact with a Services layer, which includes specialized services for authentication, camera operations, and location tracking, as well as integration with a ChatGPT API. The Services layer mediates between the ViewModels and the Model layer, which contains data structures for different app features. At the bottom, Firebase/Firestore serves as the data persistence layer, connected to all Models. 
 
 ![SWIFT drawio (1)](https://github.com/user-attachments/assets/3320074c-5e3c-43b5-914d-f10b620f6f59)
 
