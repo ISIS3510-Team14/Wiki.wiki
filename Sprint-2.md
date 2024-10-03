@@ -279,9 +279,8 @@ try {
       }
     } catch (e) {
       print("an error was found: $e");
-    }```
-
-
+    }
+```
 
 ### Class (widget) Diagram
 
