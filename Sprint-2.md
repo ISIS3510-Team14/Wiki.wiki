@@ -260,6 +260,9 @@ The following components diagram shows an overview of the Swift architecture and
 
 ![SWIFT drawio (1)](https://github.com/user-attachments/assets/3320074c-5e3c-43b5-914d-f10b620f6f59)
 
+##### Business Decision
+Using MVVM is the best decision for SWIFT as it separates SustainU's app into 3 base layers responsible for models, business logic and views which are always part of each iOS app. And also to make them independent from each other and not tightly coupled but complementing mutually. Having them prepared using MVVM pattern make them also reusable in more than only one place and testable independently what affects on better code stability and quality.
+
 ### Design Patterns
 
 #### 1. Singleton Pattern
