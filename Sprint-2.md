@@ -246,6 +246,42 @@ TextFormField(
   },
 )
 ```
+**Error Handling:** The code includes error handling in the request method of ChatService, as well as in the FutureBuilder to manage API failures gracefully. This ensures that the application can respond appropriately to errors without crashing.
+
+```dart 
+try {
+      Message message = Message(
+        role: "user",
+          content: [
+            {"type": "text", "text": prompt},
+            {
+              "type": "image_url",
+              "image_url": {"url": "data:image/png;base64,$photoBase64"},
+            },
+          ],
+        );
+
+      ChatRequest request = ChatRequest(maxTokens: 50, messages: [message]);
+      if (prompt.isEmpty) {
+        return null;
+      }
+      http.Response response = await http.post(
+        chatUri,
+        headers: headers,
+        body: request.toJson(),
+      );
+      if (response.statusCode == 200) {
+        var responseBody = jsonDecode(response.body);
+        var result = responseBody['choices'][0]['message']['content'];
+        return result;
+      } else {
+        return null;
+      }
+    } catch (e) {
+      print("an error was found: $e");
+    }```
+
+
 
 ### Class (widget) Diagram
 
