@@ -258,6 +258,7 @@ Model-View-ViewModel (MVVM) is a design pattern widely used in iOS app developme
 
 The following components diagram shows an overview of the Swift architecture and its use of the MVVM architectural pattern.
 
+![SWIFT drawio (1)](https://github.com/user-attachments/assets/3320074c-5e3c-43b5-914d-f10b620f6f59)
 
 ### Design Patterns
 
