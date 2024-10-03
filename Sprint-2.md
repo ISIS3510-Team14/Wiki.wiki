@@ -180,18 +180,6 @@ Widget _buildGridButton(String label, IconData icon, Color color) {
 }
 ```
 
-**Command Pattern:** The use of onPressed callbacks in buttons like in the SplashScreen class demonstrates the Command Pattern, where pressing a button triggers a command (navigating to another screen).
-
-```dart
-ElevatedButton(
-  onPressed: () {
-    Navigator.pushNamed(context, '/sign_in');
-  },
-  child: Text('Sign In', style: TextStyle(color: Colors.white)),
-  style: ElevatedButton.styleFrom(backgroundColor: Color(0xFFB1CC33), minimumSize: Size(200, 50)),
-);
-```
-
 **Facade:** The ChatService class acts as a facade to the underlying complexities of interacting with the chat API. It abstracts the details of how the requests are made, how responses are processed, and how different configurations or parameters may need to be set.
 
 ```dart
