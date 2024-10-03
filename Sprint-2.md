@@ -44,12 +44,14 @@ After processing, the structured data is stored in Google Cloud or Firebase for 
 With the stored data, tools like Google BigQuery are used to analyze patterns, calculate averages, and count relevant events. The analysis stage of a data pipeline allows for generating insights, performing complex queries, or machine learning model evaluations. In scalable pipelines, distributed computing systems analyze data in parallel, making sure data is analyzed rapidly and efficiently.
 
 5. **Use - Data Presentation**
-Results are presented to users via platforms like PowerBI or Excel, offering visualizations or dashboards to convey insights. Scalable pipelines ensure that data visualizations and reporting systems handle increasing user demands or larger datasets by integrating with tools like PowerBI, providing easy-to-interpret results for end-users. This part is crucial for user interaction and decision-making based on the analytics provided. In the end we would have answered all these questions:
-How often are users experiencing longer loading times when accessing the camera verification feature? 
-What is the average time it takes for a user to scan an object and get the right recommendation?
-How much time does the user spend on the the camera section (taking the picture and uploading it in the app)?
-How frequently does someone consult the recycle map section to locate the recycling points?
-What is the most visited location to recycle on campus?
+Results are presented to users via platforms like PowerBI or Excel, offering visualizations or dashboards to convey insights. Scalable pipelines ensure that data visualizations and reporting systems handle increasing user demands or larger datasets by integrating with tools like PowerBI, providing easy-to-interpret results for end-users. This part is crucial for user interaction and decision-making based on the analytics provided. 
+
+In the end we would have answered all these questions:
+* How often are users experiencing longer loading times when accessing the camera verification feature? 
+* What is the average time it takes for a user to scan an object and get the right recommendation?
+* How much time does the user spend on the the camera section (taking the picture and uploading it in the app)?
+* How frequently does someone consult the recycle map section to locate the recycling points?
+* What is the most visited location to recycle on campus?
 
 
 # Architectural  design  (AD)
