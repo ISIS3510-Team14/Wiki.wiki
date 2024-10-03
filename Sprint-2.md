@@ -192,6 +192,22 @@ ElevatedButton(
 );
 ```
 
+**Facade:**The ChatService class acts as a facade to the underlying complexities of interacting with the chat API. It abstracts the details of how the requests are made, how responses are processed, and how different configurations or parameters may need to be set.
+
+```dart
+String trashString = trashTypes.map((e) => e.type).join(', ');
+  openaiAnswer = await ChatService().request("Answer for the image: Which of these types of trash is the user taking the picture holding?: $trashString. Answer only with the type", imageBase64);
+  appropriateBin = "Couldn't find an appropriate bin for this item";
+  for (TrashTypeIcon trash in trashTypes) {
+    if (openaiAnswer!.contains(trash.type)) {
+      foundTrashType = trash.type;
+      openaiAnswer = await ChatService().request("Answer for the image: What is the most appropriate bin to dispose of a $foundTrashType in?. Indicate if none of the present bins are appropriate", imageBase64);
+      appropriateBin = openaiAnswer!;
+      break; // Exit loop after the first match
+    }
+  }
+```
+
 ### Tactics
 
 **Future Handling:** In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks. Such as the making customMarkers in the map.
