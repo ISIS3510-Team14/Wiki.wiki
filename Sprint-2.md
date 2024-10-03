@@ -458,3 +458,7 @@ This are the implemented features for both apps:
 
 * Image recognition feature that uses the phone’s camera to verify that users are properly recycling.
 * Users must scan their recycling actions, and points are only awarded after successful verification, ensuring accountability.
+
+
+# Ethics Video
+[Ethics video](https://youtu.be/1UewiNptEMo)
