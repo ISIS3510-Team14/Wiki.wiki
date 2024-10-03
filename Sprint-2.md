@@ -192,7 +192,7 @@ ElevatedButton(
 );
 ```
 
-**Facade:**The ChatService class acts as a facade to the underlying complexities of interacting with the chat API. It abstracts the details of how the requests are made, how responses are processed, and how different configurations or parameters may need to be set.
+**Facade:** The ChatService class acts as a facade to the underlying complexities of interacting with the chat API. It abstracts the details of how the requests are made, how responses are processed, and how different configurations or parameters may need to be set.
 
 ```dart
 String trashString = trashTypes.map((e) => e.type).join(', ');
