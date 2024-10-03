@@ -265,6 +265,10 @@ The following components diagram shows an overview of the Swift architecture and
 
 ![SWIFT drawio (1)](https://github.com/user-attachments/assets/3320074c-5e3c-43b5-914d-f10b620f6f59)
 
+On the other hand, the deployment pattern shows provides a clear overview of the SustainU app's deployment architecture. It shows that the iOS app communicates with the fastAPI backend, which, in turn, interacts with the PostgreSQL database which will be in GCP. Each block has specific roles, ensuring the app runs efficiently for users interested in recycling, with core features such as user management, point tracking, recycling information, and location-based services.
+
+![sustainU-Deployment-Página-2 drawio](https://github.com/user-attachments/assets/b84b37a4-9bb4-4e73-b767-5fcccab73152)
+
 ##### Business Decision
 Using MVVM is the best decision for SWIFT as it separates SustainU's app into 3 base layers responsible for models, business logic and views which are always part of each iOS app. And also to make them independent from each other and not tightly coupled but complementing mutually. Having them prepared using MVVM pattern make them also reusable in more than only one place and testable independently what affects on better code stability and quality.
 
