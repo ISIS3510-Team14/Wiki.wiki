@@ -29,7 +29,8 @@ It's type 1 because is related to the performance of the app, related to the tim
 
 
 # Analytics  pipeline(AP)
-![analytics pipeline drawio (2)](https://github.com/user-attachments/assets/36a4bcae-bc9f-48e4-a80d-e66e92b7b11d)
+![analytics pipeline](https://github.com/user-attachments/assets/b62d748f-a9cd-4050-94c7-d458b7d4039f)
+
 
 1. **Create - Data Collection**
 Data from user interactions, apps, or sensors is gathered. This step emphasizes collecting raw data from multiple sources, such as location information using Google Maps/Apple Maps API, user behavior in the app (Auth0), and temporary storage in Firebase. The key here is gathering unprocessed data, which forms the foundation for analysis. In scalable pipelines, this phase can use batch or streaming processes for continuous data flow.
