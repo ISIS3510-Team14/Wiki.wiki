@@ -29,7 +29,8 @@ It's type 1 because is related to the performance of the app, related to the tim
 
 
 # Analytics  pipeline(AP)
-![analytics pipeline](https://github.com/user-attachments/assets/b62d748f-a9cd-4050-94c7-d458b7d4039f)
+![analytics pipeline](https://github.com/user-attachments/assets/5feb41f0-c2c0-498c-976e-f9463849ba22)
+
 
 
 1. **Create - Data Collection**
