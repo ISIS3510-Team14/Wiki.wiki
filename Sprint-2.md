@@ -32,22 +32,28 @@ It's type 1 because is related to the performance of the app, related to the tim
 ![analytics pipeline](https://github.com/user-attachments/assets/5feb41f0-c2c0-498c-976e-f9463849ba22)
 
 
-1. Data Source Layer
+1. **Data Source Layer**
+
 The data source layer is the starting point where raw data is generated and collected from different platforms and devices. This layer aggregates data from several origins, such as Firebase, which stores real-time user information and activity logs, and Auth0, which provides authentication data for tracking login patterns, errors, and access methods. Google Maps and Apple Maps APIs collect geolocation data, enhancing map-related features by logging the locations visited by users. Additionally, data from sensors or wearables can be integrated, tracking environmental data (like temperature) or user actions (like steps taken). These sources ensure that the pipeline captures diverse data in both structured and unstructured forms, creating a solid foundation for analysis.
 
-2. Ingestion and Integration Layer
+2. **Ingestion and Integration Layer**
+
 Once the data is collected, it is moved to the next layer using a combination of APIs and transfer mechanisms. REST APIs or Firebase REST APIs transmit real-time data, ensuring smooth integration between sources and storage. For larger datasets, SFTP transfers files in batch processes, often for historical analysis. In cases where instant data ingestion is required, message queues such as MQTT can facilitate the continuous flow of telemetry data, such as the number of app users online at any given time. The ingestion layer formats the data into a usable structure, so the subsequent layers can efficiently process it. It ensures the smooth handling of diverse data formats, ranging from authentication logs to sensor outputs.
 
-3. Storage Layer
+3. **Storage Layer**
+
 In this layer, the ingested data is saved in structured and unstructured formats to ensure future accessibility. Google Cloud Storage stores bulk datasets, including logs and raw data that might need future processing or analysis. Firebase serves as a dynamic repository for real-time data, such as user interactions within the app. SQL and NoSQL databases hold more structured data sets, allowing for efficient querying and analytics. This layer acts as the central data repository, ensuring scalability and data security as the data volume grows. It provides the backbone for the pipeline, ensuring the stored data is organized and readily available for analytics.
 
-4. Processing / Computation Layer
+4. **Processing / Computation Layer**
+
 The processing layer takes the raw or semi-processed data and transforms it into a structured format, ready for analysis. Tools such as Google DataPrep automate the data cleaning process, ensuring the removal of inconsistencies and preparing the data for analysis. Custom Python or SQL scripts aggregate data from multiple sources, compute key metrics, and merge datasets as required. Crashlytics is used to monitor app crashes and errors, helping identify bugs or performance bottlenecks. This layer can also incorporate machine learning models to predict user behaviors or optimize app features. Whether operating in batch mode or real-time streaming, this layer ensures data is preprocessed for quick insights and efficient querying in the next stage.
 
-5. Analysis Layer
+5. **Analysis Layer**
+
 This layer focuses on generating meaningful insights by applying analytics to the processed data. With Google BigQuery, data analysts can run complex queries to calculate averages, find trends, and analyze user patterns efficiently. For instance, the system can identify which times of day see the most user activity, helping developers manage resource allocation. Machine learning algorithms applied in this stage can identify patterns such as the most frequently used recycling points or predict future user behavior. The analysis layer is where raw data transforms into actionable insights that can be used to improve the app and user experience.
 
-6. Presentation Layer
+6. **Presentation Layer**
+
 The final layer presents the insights and results in a way that is understandable and actionable for stakeholders. Dashboards built in Power BI allow users to interact with the data visually, helping them monitor key metrics like user activity or recycling statistics in real-time. Excel offers more granular reporting, providing detailed breakdowns for specific use cases. Real-time dashboards and notifications provide immediate alerts when critical events occur, such as spikes in authentication errors or increased recycling activity. This layer ensures that the results of the analytics are effectively communicated to both administrators and users, supporting informed decision-making and continuous improvement.
 
 In the end we would have answered all these questions:
