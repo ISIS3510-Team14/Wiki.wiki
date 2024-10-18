@@ -11,7 +11,7 @@ First off, you will design your application's UI, going through everything you t
 This is a type 1 question because it analyzes the peaks of app usage by platform and hour, helping to manage service availability and resource allocation.
 
 ### Type 2 - User Experience Improvement:
-- What is the average time the app takes to scan an object and show the recommendation?
+- What is the time the app takes to scan an object and show the recommendation?
 This is a type 2 question because it directly improves the user experience by measuring and optimizing the efficiency of the scanning process in the app.
 
 ### Type 3 - Feature Analysis (Functionality):
