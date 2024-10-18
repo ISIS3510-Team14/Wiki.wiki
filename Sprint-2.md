@@ -61,6 +61,16 @@ In the end, we would have answered all these questions:
 
 # Architectural  design  (AD)
 
+## Swift 
+
+### MVVM with Clean Architecture
+
+The MVVM architecture pattern in the SustainU app is structured to separate the user interface (UI) logic from the business logic, ensuring a clean and scalable design. The **Model** handles the data and business logic, interfacing with services like Firebase and Auth0. The **ViewModel** acts as a bridge, holding the data that the View will display and managing user actions by updating the Model. It ensures the View remains stateless and only focuses on UI rendering. Lastly, the **View** is responsible for presenting the UI and observing the ViewModel for state changes, automatically updating itself when the underlying data changes. This approach improves code maintainability, reusability, and testability across the app.
+
+
+![Captura de pantalla 2024-10-18 a la(s) 3 51 13 p  m](https://github.com/user-attachments/assets/8a64ebe2-5ff3-416a-a0bd-23ee323a96d3)
+
+
 ## Flutter (Dart)
 
 ### MVVM with Clean Architecture
