@@ -52,7 +52,7 @@ Each layer of this pipeline works together to ensure that data is efficiently co
 In the end, we would have answered all these questions:
 
 - How many users access the app by platform (Swift or Flutter) per hour of the day?
-- What are the most common authentication errors users encounter when logging into the app?
+- Which platform (iOS or Android) has been the most used overtime? 
 - What is the average time the app takes to scan an object and show the recommendation?
 - How many times do users consult the recycle map section to locate the recycling points?
 - What is the most visited location to recycle on campus?
