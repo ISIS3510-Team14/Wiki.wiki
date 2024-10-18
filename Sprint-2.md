@@ -8,9 +8,8 @@ First off, you will design your application's UI, going through everything you t
 
 ### Type 1:   
 
-- How often are users experiencing longer loading times when accessing the camera verification feature?
-It's type 1 because is related to the performance of the app, related to the time expected to access the certain feature.
-
+- How many users access the app by platform (Swift or Flutter) per hour of the day?
+This is a type 1 question because it analyzes the peaks of app usage by platform and hour, helping to manage service availability and resource allocation.
 
 ### Type 2:
 
