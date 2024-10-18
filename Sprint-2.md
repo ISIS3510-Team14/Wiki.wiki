@@ -210,6 +210,39 @@ String trashString = trashTypes.map((e) => e.type).join(', ');
   }
 ```
 
+**Singleton Pattern:** Ensures that a class has only one instance and provides a global point of access to it. This pattern is useful when only one instance of a class is needed throughout the lifecycle of the application.
+
+In this case, the `LoginViewModel` is designed using the **Singleton Pattern** to manage user authentication consistently across different views. By implementing the Singleton Pattern, we guarantee that there is a single source of truth for authentication, avoiding duplication and synchronization issues when multiple views need to access the same authentication state.
+
+The code snippet below shows how the Singleton is implemented in the `LoginViewModel` class:
+
+```swift
+class LoginViewModel: ObservableObject {
+    // Singleton instance
+    static let shared = LoginViewModel()
+
+    @Published var isAuthenticated: Bool = false
+    @Published var userProfile: Profile = .empty
+
+    // Private initializer to prevent creating other instances
+    private init() {}
+
+    func authenticate() {
+        Auth0
+            .webAuth()
+            .start { result in
+                switch result {
+                case .failure(let error):
+                    print("Failed with: \(error)")
+                case .success(let credentials):
+                    self.isAuthenticated = true
+                    self.userProfile = Profile.from(credentials.idToken)
+                    print("User profile: \(self.userProfile)")
+                }
+            }
+    }
+}
+
 ### Tactics
 
 **Future Handling:** In the Map view, the use of Future<void> for asynchronous operations such as fetching location updates, reflects a common tactic in Flutter for handling asynchronous tasks. Such as the making customMarkers in the map.
