@@ -162,7 +162,7 @@ Column(
 
 ```
 
-**Factory Method:** Para aplicar el patrón de diseño Factory Method en tu ProfileScreen, se encapsula la creación de objetos relacionados (como la lógica de creación del perfil) dentro de una clase "Factory". Esto permite crear diferentes variaciones o tipos de perfiles sin cambiar la lógica principal del componente, y mejora la escalabilidad y mantenibilidad del código.
+**Factory Method:** To apply the Factory Method design pattern in the ProfileScreen, the creation of related objects (such as the profile creation logic) is encapsulated within a "Factory" class. This allows for creating different variations or types of profiles without changing the main logic of the component, improving code scalability and maintainability.
 
 ```dart
 // ProfileFactory que crea el perfil
@@ -189,11 +189,11 @@ class StorageProfileFactory implements ProfileFactory {
 }
 ```
 
-* Se creó una clase ProfileFactory que tiene un método createProfile. Esto permite que la lógica para obtener los datos del perfil esté separada del código del UI. De esta manera, si en el futuro decides cambiar de StorageService a otro servicio o fuente de datos, solo tendrás que crear una nueva implementación de ProfileFactory.
+* A ProfileFactory class is created with a method createProfile. This separates the logic for retrieving profile data from the UI code. As a result, if you decide to switch from StorageService to another service or data source in the future, you will only need to create a new implementation of ProfileFactory.
 
-* La pantalla ProfileScreen ahora no sabe cómo se obtienen los datos, solo sabe que puede obtener un perfil utilizando el factory. Esto sigue el principio de inversión de dependencias, mejorando la flexibilidad del código.
+* The ProfileScreen now doesn't know how the data is retrieved, it only knows that it can get a profile using the factory. This follows the Dependency Inversion Principle, enhancing code flexibility.
 
-* Si en el futuro necesitas soportar múltiples tipos de perfiles (por ejemplo, perfiles obtenidos de una API externa en lugar de StorageService), puedes crear fácilmente otra clase que implemente ProfileFactory, sin cambiar la lógica de la pantalla.
+* In the future, you need to support multiple types of profiles (e.g., profiles retrieved from an external API instead of StorageService), you can easily create.
 
 **Facade:** The ChatService class acts as a facade to the underlying complexities of interacting with the chat API. It abstracts the details of how the requests are made, how responses are processed, and how different configurations or parameters may need to be set.
 
