@@ -6,31 +6,31 @@ First off, you will design your application's UI, going through everything you t
 
 #  Business questions (BQs)
 
-### Type 1:   
-
+### Type 1 - App Telemetry (Performance):
 - How many users access the app by platform (Swift or Flutter) per hour of the day?
 This is a type 1 question because it analyzes the peaks of app usage by platform and hour, helping to manage service availability and resource allocation.
 
-### Type 2:
+- What are the most common authentication errors users encounter when logging into the app?
+This is a type 1 question because it focuses on performance and identifying technical issues during the authentication process, helping to troubleshoot common errors and improve the login experience.
 
-- What are the closest recycling places?: It’s type 2 because the user is going to interact with the map displayed on the app. It's a type 2 question because it directly enhances the user experience by facilitating interaction with the app's map to find nearby recycling locations.
- 
-- What is the average time it takes for a user to scan an object and get the right recommendation?: It's a type 2 question because it directly improves the user experience by measuring and optimizing the efficiency of the scanning process in the app.
+### Type 2 - User Experience Improvement:
+- What is the average time the app takes to scan an object and show the recommendation?
+This is a type 2 question because it directly improves the user experience by measuring and optimizing the efficiency of the scanning process in the app.
 
-### Type 3:
+### Type 3 - Feature Analysis (Functionality):
+- How many times do the users consult the recycle map section to locate the recycling points?
+This is a type 3 question because the feature might be upgraded to be more appealing or useful for the user.
 
-- How much time does the user spend on the the camera section (taking the picture and uploading it in the app)?: This is type 3 because it focuses on the functionality of taking the picture while recycling and knowing if it must be improved 
+### Type 4 - Data-Derived Insights:
+- What is the most visited location to recycle on campus?
+This is a type 4 question because it focuses on identifying the strategic recycling locations on campus that students use the most. This information can help improve these locations.
 
-- How frequently does someone consult the recycle map section to locate the recycling points?: This is a type 3 question as the feature might be upgraded to be more appealing for the user.
-
-### Type 4: 
-
-- What is the most visited location to recycle on campus?: This is type 4 because it focuses on knowing which are the strategic locations on campus that students use more. By knowing this, the university can improve the location’s characteristics.
+- What are the most frequently recycled objects?
+This is a type 4 question because it focuses on understanding recycling patterns, which can help improve the placement of recycling bins and design educational initiatives based on recycling habits.
 
 
 # Analytics  pipeline(AP)
-![analytics pipeline](https://github.com/user-attachments/assets/5feb41f0-c2c0-498c-976e-f9463849ba22)
-
+![analytics pipeline](https://github.com/user-attachments/assets/59ff9000-911b-4a54-a202-2b8ee2a99809)
 
 1. **Data Source Layer**
 
