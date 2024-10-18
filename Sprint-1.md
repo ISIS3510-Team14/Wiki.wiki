@@ -115,7 +115,7 @@ Is a Type 1 question because it examines the frequency of connectivity problems 
 - What times of day do users most frequently use the app?: i) This is type 2 as it reveals when users are most active, helping us optimize notifications and content delivery to match their habits. ii) This is type 4 because we can align our marketing and engagement strategies with peak usage times, maximizing the app’s impact and user satisfaction.
 
 # VD Map
-![VDMapd](https://github.com/user-attachments/assets/3ea4d6f7-1576-4d0a-80d7-ea134dc53519)
+![VDMap](https://github.com/user-attachments/assets/a1af8467-0b02-4edd-a8c9-474b092a95cf)
 
 
 # Functional Scenarios
