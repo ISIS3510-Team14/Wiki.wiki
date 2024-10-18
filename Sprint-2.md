@@ -139,26 +139,25 @@ This can be seen when it separates the UI (View) from the business logic (ViewMo
 
 ### Design Patterns
 
-**Builder Pattern:** It is used for the UI components built and configured in Flutter (such as using Padding, Text, and Column widgets). This resembles the builder pattern, where various components such as the mentioned before are added step by step.
+**Command Pattern:** Encapsulates a request as a independent object. This object contains all the necessary details to execute the request.
+
+Instead of designing a unique view for each green location, a single execution method can be used across multiple locations. The execution method remains constant while information vary. This way, a single command can manage the construction of the view, and when adding new locations we do not require the developing of new views.
 
 ```dart
-Column(
-  children: [
-    const Padding(
-      padding: EdgeInsets.all(8.0),
-        child: Column(
-          children: [
-            Icon(Icons.keyboard_arrow_up, color: Colors.green),
-              Text(
-                "Find collection points near you",
-                style: TextStyle(
-                  fontSize: 20,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.black),
+Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (context) => GreenPoints(
+                  imagePath: point.img,
+                  title: point.name,
+                  description: point.description,
+                  categories: const [
+                    'Disposables',
+                    'Non disposables',
+                    'Organic',
+                  ],
                 ),
-           ],
-       ),
-   ),
+              ),
 
 ```
 
