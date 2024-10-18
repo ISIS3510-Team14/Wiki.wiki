@@ -458,7 +458,7 @@ var body: some View {
 
 1. Optional handling: In Swift, we implemented optional handling to manage cases where data might be missing. In CameraView.swift, if let uiImage = info[.originalImage] as? UIImage checks if an image was actually captured before proceeding. This works similar to exception handling.
 
-```swift
+swift
 
 if let uiImage = info[.originalImage] as? UIImage {
                 parent.image = uiImage
