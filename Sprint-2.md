@@ -10,9 +10,6 @@ First off, you will design your application's UI, going through everything you t
 - How many users access the app by platform (Swift or Flutter) per hour of the day?
 This is a type 1 question because it analyzes the peaks of app usage by platform and hour, helping to manage service availability and resource allocation.
 
-- What are the most common authentication errors users encounter when logging into the app?
-This is a type 1 question because it focuses on performance and identifying technical issues during the authentication process, helping to troubleshoot common errors and improve the login experience.
-
 ### Type 2 - User Experience Improvement:
 - What is the average time the app takes to scan an object and show the recommendation?
 This is a type 2 question because it directly improves the user experience by measuring and optimizing the efficiency of the scanning process in the app.
@@ -24,6 +21,9 @@ This is a type 3 question because the feature might be upgraded to be more appea
 ### Type 4 - Data-Derived Insights:
 - What is the most visited location to recycle on campus?
 This is a type 4 question because it focuses on identifying the strategic recycling locations on campus that students use the most. This information can help improve these locations.
+
+- Which platform (iOS or Android) has been the most used overtime? 
+This is is a type 4 question because it uses platform usage data (iOS vs Android) to inform strategic decisions about future resource allocation. By analyzing historical trends, the business can optimize development efforts, feature improvements, and support for the most-used platform, leading to more efficient resource utilization and potentially maximizing profit.
 
 - What are the most frequently recycled objects?
 This is a type 4 question because it focuses on understanding recycling patterns, which can help improve the placement of recycling bins and design educational initiatives based on recycling habits.
