@@ -168,35 +168,38 @@ Column(
 
 ```
 
-**Factory Method:** The _buildGridButton() method acts like a factory, encapsulating the creation of grid buttons. Each button is created with a different label and icon, but the process of creation is unified.
+**Factory Method:** Para aplicar el patrón de diseño Factory Method en tu ProfileScreen, se encapsula la creación de objetos relacionados (como la lógica de creación del perfil) dentro de una clase "Factory". Esto permite crear diferentes variaciones o tipos de perfiles sin cambiar la lógica principal del componente, y mejora la escalabilidad y mantenibilidad del código.
 
 ```dart
-Widget _buildGridButton(String label, IconData icon, Color color) {
-  return Card(
-    shape: RoundedRectangleBorder(
-      borderRadius: BorderRadius.circular(16),
-    ),
-    child: InkWell(
-      onTap: () {},
-      child: Padding(
-        padding: const EdgeInsets.all(16.0),
-        child: Row(
-          children: [
-            Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Icon(icon, color: color, size: 40),
-                SizedBox(height: 10),
-                Text(label, style: TextStyle(fontFamily: 'Montserrat')),
-              ],
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
+// ProfileFactory que crea el perfil
+abstract class ProfileFactory {
+  Future<UserProfile> createProfile();
+}
+
+// Implementación concreta de ProfileFactory para crear un perfil desde StorageService
+class StorageProfileFactory implements ProfileFactory {
+  final StorageService _storageService;
+
+  StorageProfileFactory(this._storageService);
+
+  @override
+  Future<UserProfile> createProfile() async {
+    Map<String, dynamic>? userProfile = await _storageService.getUserCredentials();
+
+    return UserProfile(
+      nickname: userProfile?['nickname'] ?? 'Unknown User',
+      email: userProfile?['email'] ?? 'Unknown Email',
+      profilePicture: userProfile?['picture'],
+    );
+  }
 }
 ```
+
+* Se creó una clase ProfileFactory que tiene un método createProfile. Esto permite que la lógica para obtener los datos del perfil esté separada del código del UI. De esta manera, si en el futuro decides cambiar de StorageService a otro servicio o fuente de datos, solo tendrás que crear una nueva implementación de ProfileFactory.
+
+* La pantalla ProfileScreen ahora no sabe cómo se obtienen los datos, solo sabe que puede obtener un perfil utilizando el factory. Esto sigue el principio de inversión de dependencias, mejorando la flexibilidad del código.
+
+* Si en el futuro necesitas soportar múltiples tipos de perfiles (por ejemplo, perfiles obtenidos de una API externa en lugar de StorageService), puedes crear fácilmente otra clase que implemente ProfileFactory, sin cambiar la lógica de la pantalla.
 
 **Facade:** The ChatService class acts as a facade to the underlying complexities of interacting with the chat API. It abstracts the details of how the requests are made, how responses are processed, and how different configurations or parameters may need to be set.
 
