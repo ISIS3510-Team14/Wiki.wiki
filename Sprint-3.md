@@ -5,3 +5,13 @@
 
 * This is the most challenging sprint because your team must deliver a functional prototype for each chosen platform.
 * This prototype must be free of eventual connectivity errors, and, therefore, it must pass the basement, elevator, and Q building tests.
+
+# Business Questions 
+
+# Eventual Connectivity Strategies
+
+# Local Storage Strategies
+
+# Caching Strategies
+
+# Multi-Threading Strategies
