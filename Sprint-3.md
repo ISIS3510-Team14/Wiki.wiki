@@ -42,6 +42,34 @@ We handle the following eventual connectivity scenarios:
 
 ## Flutter version
 
+In the LoginScreen implementation, we utilized the StorageService to manage user credentials using a local storage strategy. This strategy employs the shared_preferences package to persist user data locally on the device. Below is an explanation of how this strategy works in conjunction with the login flow.
+
+* **LoginScreen:** Handles user authentication and state management.
+* **StorageService:** Manages storing and retrieving user credentials using shared preferences.
+
+### Process:
+
+1. User Authentication:
+
+* When the user attempts to log in, the authenticate method is called. This method initiates the authentication process with Auth0, using the webAuthentication method.
+* If authentication is successful, it retrieves the user's credentials (such as ID token, email, name, and other information). These credentials are decoded using JWT Decoder to extract claims (like the user's name, email, picture, etc.).
+
+2. Saving Credentials to Local Storage:
+
+* After decoding the credentials, the app extracts essential user information (e.g., full_name, nickname, email, last_login, and picture).
+* The extracted information is stored in a Map<String, dynamic>, which is then passed to the saveUserCredentials method in the StorageService.
+* The StorageService serializes this data into a JSON string using jsonEncode and saves it locally on the device using the shared_preferences package.
+
+3. Checking for Stored Credentials:
+
+* During the app's initialization, the _checkIfLoggedIn method in LoginScreen attempts to retrieve stored credentials by calling the getUserCredentials method from StorageService.
+* The getUserCredentials method fetches the stored JSON string from shared_preferences, decodes it into a Map<String, dynamic>, and returns the result.
+* If stored credentials are found, the user is automatically navigated to the /home screen, avoiding the need to log in again.
+
+4. Handling User Logout:
+
+* If the user logs out, the app can clear the stored credentials using the clearUserData method in StorageService. This method removes the stored JSON string from shared_preferences.
+
 ## Swift version
 
 ### Session and Profile Data Storage
