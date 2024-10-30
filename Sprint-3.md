@@ -31,9 +31,12 @@ In the Flutter version of the app, we implement the following eventual connectiv
 1. Offline Login Access
 
 * Scenario: Users who have previously logged in while connected to the internet can access the app offline. Profile information and user session data are stored locally, allowing the app to verify the user's identity without an internet connection. However, if a user attempts to log in for the first time without a connection, an internet connection is required to authenticate against the Auth0 service.
-* Design Solution: Local Storage Strategy: Using shared_preferences, the app securely saves session data, such as user credentials, tokens, and profile information. Upon launch, the app checks for existing credentials to bypass authentication if the user is offline.
-* User Prompt: If no credentials are found locally during the initial login, the app prompts the user to connect to the internet for first-time authentication.
+* Design Solution: 
+
+ * * Local Storage Strategy: Using shared_preferences, the app securely saves session data, such as user credentials, tokens, and profile information. Upon launch, the app checks for existing credentials to bypass authentication if the user is offline.
+ * * User Prompt: If no credentials are found locally during the initial login, the app prompts the user to connect to the internet for first-time authentication.
 * App Behavior:
+
 * * When Offline: The app retrieves saved credentials, validates them, and allows access to offline features.
 * * When Online: If credentials are missing or expired, the app connects to Auth0 for authentication.
 
@@ -49,11 +52,16 @@ In the Flutter version of the app, we implement the following eventual connectiv
 * * When Online: The app automatically restores the user interface and informs the user that the connection has been reestablished.
 
 3. Logout with or without Internet Connection
+
 * Scenario: To maintain session security, users should be able to log out whether they are online or offline. If the user is online, the app processes the logout request via the Auth0 service. If the app is offline, it clears the session data locally without attempting to connect to Auth0, ensuring consistent session management.
+
 * Design Solution:
-* Online Logout: When an internet connection is available, the app sends a logout request to Auth0. After successful logout, the app clears locally stored credentials and navigates the user to the login page.
-* Offline Logout: If the app is offline, the app clears locally stored session data using the StorageService without attempting to contact Auth0.
+
+* * Online Logout: When an internet connection is available, the app sends a logout request to Auth0. After successful logout, the app clears locally stored credentials and navigates the user to the login page.
+* * Offline Logout: If the app is offline, the app clears locally stored session data using the StorageService without attempting to contact Auth0.
+
 * App Behavior:
+
 * * When Offline: The app clears all session-related data locally and redirects the user to the login screen.
 * * When Online: The app processes the logout request with Auth0 and navigates the user to the login screen upon success.
 
