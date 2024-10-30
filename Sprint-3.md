@@ -22,7 +22,40 @@
 
 # Eventual Connectivity Strategies
 
+We've implemented connectivity strategies to manage various scenarios where network availability may be intermittent or lost. The primary goal is to ensure that core functionalities remain accessible and usable, even in offline conditions, by leveraging local storage and reactive network monitoring.
+
+## Flutter version
+
+## Swift Version
+
+### Connectivity Scenarios
+
+We handle the following eventual connectivity scenarios:
+
+1. **Offline Login Access:** If a user previously logged in while connected to the internet, their session data and profile information are saved locally. This allows the app to authenticate users and grant access even when they are offline. If the user tries to log in for the first time without internet, they are prompted to connect to the internet since initial authentication with the Auth0 service is required.
+
+2. **Real-time Connectivity Monitoring:** A `ConnectivityManager` singleton monitors the internet connection status continuously. When the connection is lost, an alert is displayed in the login view, and login capabilities are disabled. Upon reconnection, the app provides a "Back online" notification and restores login functionality without requiring a manual page refresh. This ensures a seamless user experience with minimal interruptions.
+
+3. **Logout with or without Internet Connection:** To maintain session security, logout functionality is available both online and offline. If the user is online, the logout request is processed via the Auth0 service. If the app is offline, session data is cleared locally without connecting to Auth0. This approach ensures consistent session management regardless of connectivity.
+
 # Local Storage Strategies
+
+## Flutter version
+
+## Swift version
+
+### Session and Profile Data Storage
+
+To support offline access, user authentication tokens and profile data are stored locally using **Keychain**. This allows the app to access the user’s profile, display their information, and authenticate them even without internet access. We store:
+
+- **ID Tokens** for verifying the user’s login status.
+- **Profile Information** such as the user’s name, nickname, and email to personalize the experience offline.
+
+### Key Design Decisions
+
+The choice to use a `ConnectivityManager` singleton for real-time monitoring provides a centralized way to manage and observe connectivity status across different views. This approach ensures consistency in connectivity-dependent features throughout the app and allows us to quickly adapt to changes in network status.
+
+The **Keychain storage** strategy was selected for security and persistence, ensuring that sensitive authentication data is stored securely on the device.
 
 # Caching Strategies
 
