@@ -26,6 +26,37 @@ We've implemented connectivity strategies to manage various scenarios where netw
 
 ## Flutter version
 
+In the Flutter version of the app, we implement the following eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the Flutter app:
+
+1. Offline Login Access
+
+* Scenario: Users who have previously logged in while connected to the internet can access the app offline. Profile information and user session data are stored locally, allowing the app to verify the user's identity without an internet connection. However, if a user attempts to log in for the first time without a connection, an internet connection is required to authenticate against the Auth0 service.
+* Design Solution: Local Storage Strategy: Using shared_preferences, the app securely saves session data, such as user credentials, tokens, and profile information. Upon launch, the app checks for existing credentials to bypass authentication if the user is offline.
+* User Prompt: If no credentials are found locally during the initial login, the app prompts the user to connect to the internet for first-time authentication.
+* App Behavior:
+* * When Offline: The app retrieves saved credentials, validates them, and allows access to offline features.
+* * When Online: If credentials are missing or expired, the app connects to Auth0 for authentication.
+
+2. Real-time Connectivity Monitoring
+
+* Scenario: The app monitors internet connection status in real time. If the connection is lost while the user is on a critical screen (like the login page or submitting an action), an alert is displayed. Core functionalities that depend on an internet connection are temporarily disabled until the connection is restored. Upon reconnection, a "Back online" notification is shown, and the app resumes its normal functionality without requiring manual page refreshes.
+* Design Solution:
+* Connectivity Monitoring with connectivity_plus: A singleton class (e.g., ConnectivityManager) listens for connectivity changes using the connectivity_plus package. When a change in network status is detected, the app triggers appropriate actions (e.g., disabling or enabling certain functionalities).
+* Offline Alerts: When connectivity is lost, the app displays a non-intrusive banner or dialog informing the user of the loss of connection. Buttons such as "Login" or "Submit" are disabled during this period.
+* Automatic Restoration: Upon regaining connection, the app displays a "Back online" message and re-enables core functionalities without requiring the user to refresh or reload the page manually.
+* App Behavior:
+* *  When Offline: The app displays a message indicating the loss of connectivity and disables relevant actions.
+* * When Online: The app automatically restores the user interface and informs the user that the connection has been reestablished.
+
+3. Logout with or without Internet Connection
+* Scenario: To maintain session security, users should be able to log out whether they are online or offline. If the user is online, the app processes the logout request via the Auth0 service. If the app is offline, it clears the session data locally without attempting to connect to Auth0, ensuring consistent session management.
+* Design Solution:
+* Online Logout: When an internet connection is available, the app sends a logout request to Auth0. After successful logout, the app clears locally stored credentials and navigates the user to the login page.
+* Offline Logout: If the app is offline, the app clears locally stored session data using the StorageService without attempting to contact Auth0.
+* App Behavior:
+* * When Offline: The app clears all session-related data locally and redirects the user to the login screen.
+* * When Online: The app processes the logout request with Auth0 and navigates the user to the login screen upon success.
+
 ## Swift Version
 
 ### Connectivity Scenarios
