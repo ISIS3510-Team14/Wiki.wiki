@@ -126,4 +126,13 @@ The **Keychain storage** strategy was selected for security and persistence, ens
 
 # Caching Strategies
 
+## Flutter version
+To achieve eventual connectivity in Flutter we decided to implement a caching strategy in the map feature, this to improve performance and user experience.
+
+This specifically helps with the loading times and the offline access, as the map is fetching data from Firebase but this data is not constantly being updated, the app will have  in cache the information if it has loaded before. This is specifically important when connectivity is inconsistent, for offline-first experience.
+
+In other cases it is expected to reduce network usage and Battery efficiency by avoiding the constant fetching, as accessing the server takes up high network usage which can impact performance and cause delays in mobile environments.
+
+
+
 # Multi-Threading Strategies
