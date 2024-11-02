@@ -28,7 +28,6 @@ We've implemented connectivity strategies to manage various scenarios where netw
 
 In the Flutter version of the app, we implement the following eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the Flutter app:
 
----
 
 ### 1. Offline Login Access
 
@@ -43,7 +42,6 @@ In the Flutter version of the app, we implement the following eventual connectiv
   - **When Offline:** The app retrieves saved credentials, validates them, and allows access to offline features.
   - **When Online:** If credentials are missing or expired, the app connects to Auth0 for authentication.
 
----
 
 ### 2. Real-time Connectivity Monitoring
 
@@ -58,8 +56,6 @@ In the Flutter version of the app, we implement the following eventual connectiv
 - **App Behavior:**
   - **When Offline:** The app displays a message indicating the loss of connectivity and disables relevant actions.
   - **When Online:** The app automatically restores the user interface and informs the user that the connection has been reestablished.
-
----
 
 ### 3. Logout with or without Internet Connection
 
