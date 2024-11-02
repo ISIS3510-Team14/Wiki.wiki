@@ -35,6 +35,7 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
  * * Local Storage Strategy: Using shared_preferences, the app securely saves session data, such as user credentials, tokens, and profile information. Upon launch, the app checks for existing credentials to bypass authentication if the user is offline.
  * * User Prompt: If no credentials are found locally during the initial login, the app prompts the user to connect to the internet for first-time authentication.
+
 * App Behavior:
 
 * * When Offline: The app retrieves saved credentials, validates them, and allows access to offline features.
@@ -149,3 +150,10 @@ This specifically helps with the loading times and the offline access, as the ma
 **Behavior with eventual connectivity:** When the user access for the first time to the map and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the GreenPoints information will be stored in cache, for when the user access he can still get access to the locations of the green points, but will get the green points in a default order that is nor according its current position.
 
 # Multi-Threading Strategies
+
+# Implemented Features
+
+## Notifications
+
+* Daily Reminder to Recycle: This notification can be scheduled to go off every day at a specific time.
+* End of Day Streak Reminder: This notification can be scheduled towards the end of the day to remind users to recycle and keep their streak.
