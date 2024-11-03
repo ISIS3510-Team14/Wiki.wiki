@@ -7,6 +7,7 @@
 * This prototype must be free of eventual connectivity errors, and, therefore, it must pass the basement, elevator, and Q building tests.
 
 # Business Questions 
+
 ### Type 1:
 
 ### Type 2:
@@ -32,47 +33,37 @@ We've implemented connectivity strategies to manage various scenarios where netw
 
 In the Flutter version of the app, we implement the following eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the Flutter app:
 
+| ID Connectivity Scenario | 1 |
+|--------------------------|---|
+| **Event Description**    | Users who have previously logged in with internet access can access the app offline. Profile and session data are stored locally, allowing offline login. However, first-time login requires internet access to authenticate via Auth0. |
+| **System Response**      | - **When Offline:** The app checks for saved credentials and grants access to offline features.<br>- **When Online:** The app retrieves and updates credentials as necessary, allowing login through Auth0 if needed. |
+| **Possible Antipatterns**| - **Blocked App (Antipattern #1):** If the app doesn’t handle connectivity issues properly, it could fail, preventing access to offline features.<br>- **Non-informative Message (Antipattern #3):** Displaying generic error messages when credentials are missing could confuse users. |
+| **Caching + Retrieving Strategy** | Cache, Falling Back to Network: User credentials and session data are accessed from local storage first; network retrieval occurs only if data is unavailable or outdated. |
+| **Storage Type**         | Shared Preferences (Flutter standard for local storage) |
+| **Storage Data Type**    | Key-Value Pair (`<String, String>`): User credentials, tokens, and profile information. |
 
-### 1. Offline Login Access
+---
 
-- **Scenario:**  
-  Users who have previously logged in while connected to the internet can access the app offline. Profile information and user session data are stored locally, allowing the app to verify the user's identity without an internet connection. However, if a user attempts to log in for the first time without a connection, an internet connection is required to authenticate against the Auth0 service.
+| ID Connectivity Scenario | 2 |
+|--------------------------|---|
+| **Event Description**    | The app continuously monitors internet connectivity. If the connection is lost during a critical operation (e.g., login or data submission), an alert is displayed. Core online features are disabled until connection is restored, at which point a "No internet connection" notification is shown. |
+| **System Response**      | - **When Offline:** A message is displayed, and online-dependent actions are disabled.<br>- **When Online:** The app automatically restores functionalities. |
+| **Possible Antipatterns**| **Lost Content (Antipattern #4):** Data might appear incomplete if the app fails to handle cached data correctly during offline mode. |
+| **Caching + Retrieving Strategy** | Cache, Falling Back to Network: User credentials and session data are accessed from local storage first; network retrieval occurs only if data is unavailable or outdated. |
+| **Storage Type**         | Cache Manager |
+| **Storage Data Type**    | Boolean for connectivity status, Strings for offline messages and error handling. |
 
-- **Design Solution:**  
-  - **Local Storage Strategy:** Using `shared_preferences`, the app securely saves session data, such as user credentials, tokens, and profile information. Upon launch, the app checks for existing credentials to bypass authentication if the user is offline.
-  - **User Prompt:** If no credentials are found locally during the initial login, the app prompts the user to connect to the internet for first-time authentication.
+---
 
-- **App Behavior:**
-  - **When Offline:** The app retrieves saved credentials, validates them, and allows access to offline features.
-  - **When Online:** If credentials are missing or expired, the app connects to Auth0 for authentication.
+| ID Connectivity Scenario | 3 |
+|--------------------------|---|
+| **Event Description**    | To maintain session security, users can log out regardless of connection status. If online, the app logs out through Auth0 and clears local data. If offline, it shows a message indicating internet is required to log out and provides a retry option. |
+| **System Response**      | - **When Offline:** A red dialog with a retry button displays, prompting the user to reconnect for logout.<br>- **When Online:** The logout request is processed through Auth0, and the user is redirected to the login screen after clearing local credentials. |
+| **Possible Antipatterns**| - **Unavailable Functionality After Connection Recovery (Antipattern #7):** If logout is delayed due to lack of connection, the app should ensure that functionality resumes once connected.<br>- **Non-existent Result Notification (Antipattern #5):** The app should avoid ambiguous notifications regarding logout success if offline. |
+| **Caching + Retrieving Strategy** | Cache, Falling Back to Network: Logout status and credentials are cached and in local storage upon network response, allowing quick access when needed. |
+| **Storage Type**         | Shared Preferences |
+| **Storage Data Type**    | Key-Value Pair (`<String, String>`): Token and session data indicating logout status. |
 
-
-### 2. Real-time Connectivity Monitoring
-
-- **Scenario:**  
-  The app monitors internet connection status in real-time. If the connection is lost while the user is on a critical screen (like the login page or submitting an action), an alert is displayed. Core functionalities that depend on an internet connection are temporarily disabled until the connection is restored. Upon reconnection, a "Back online" notification is shown, and the app resumes its normal functionality without requiring manual page refreshes.
-
-- **Design Solution:**  
-  - **Connectivity Monitoring with `connectivity_plus`:** A singleton class (e.g., `ConnectivityManager`) listens for connectivity changes using the `connectivity_plus` package. When a change in network status is detected, the app triggers appropriate actions (e.g., disabling or enabling certain functionalities).
-  - **Offline Alerts:** When connectivity is lost, the app displays a non-intrusive banner or dialog informing the user of the loss of connection. Buttons such as "Login" or "Submit" are disabled during this period.
-  - **Automatic Restoration:** Upon regaining connection, the app displays a "Back online" message and re-enables core functionalities without requiring the user to refresh or reload the page manually.
-
-- **App Behavior:**
-  - **When Offline:** The app displays a message indicating the loss of connectivity and disables relevant actions.
-  - **When Online:** The app automatically restores the user interface and informs the user that the connection has been reestablished.
-
-### 3. Logout with or without Internet Connection
-
-- **Scenario:**  
-  To maintain session security, users should be able to log out whether they are online or offline. If the user is online, the app processes the logout request via the Auth0 service. If the app is offline, it clears the session data locally without attempting to connect to Auth0, ensuring consistent session management.
-
-- **Design Solution:**  
-  - **Online Logout:** When an internet connection is available, the app sends a logout request to Auth0. After successful logout, the app clears locally stored credentials and navigates the user to the login page.
-  - **Offline Logout:** If the app is offline, the app clears locally stored session data using the `StorageService` without attempting to contact Auth0.
-
-- **App Behavior:**
-  - **When Offline:** The app clears all session-related data locally and redirects the user to the login screen.
-  - **When Online:** The app processes the logout request with Auth0 and navigates the user to the login screen upon success.
 
 ## Swift Version
 
@@ -161,7 +152,27 @@ This specifically helps with the loading times and the offline access, as the ma
 
 # Implemented Features
 
-## Notifications
+# List of implemented features (IF)
+This are the implemented features for both apps:
+### Campus Recycling Map:
+
+* An interactive map that highlights the locations of recycling bins and other waste disposal points across the campus.
+* Users can find the nearest recycling bin, promoting convenience and accessibility.
+
+### App authentication
+
+* An interactive GUI that allows the user to log in and log out of the app using Auth0. 
+
+### Verification through Camera:
+
+* Image recognition feature that uses the phone’s camera to verify that users are properly recycling.
+* Users must scan their recycling actions, and points are only awarded after successful verification, ensuring accountability.
+
+### Notifications:
 
 * Daily Reminder to Recycle: This notification can be scheduled to go off every day at a specific time.
 * End of Day Streak Reminder: This notification can be scheduled towards the end of the day to remind users to recycle and keep their streak.
+
+### Recycle view:
+
+The Recycle View feature allows users to view recycling information, displaying the latest information when online and local data when offline, ensuring uninterrupted access. 
