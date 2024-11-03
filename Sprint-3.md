@@ -11,11 +11,13 @@
 
 ### Type 2:
 
-- **What are the closest recycling points?**: It’s type 2 because the user is going to interact with the map displayed on the app.
+- **What are the closest recycling points?:** It’s type 2 because the user is going to interact with the map displayed on the app.
+
+- **How effective is the ‘Daily Reminder to Recycle’ notification in encouraging users to log recycling activity within the same day?**: This is a type 2 question because it measures user interaction with the daily notification by tracking how many users log a recycling activity after receiving it. The data helps optimize notification timing to maximize engagement,  and the notifications are shown to the user.
 
 ### Type 3:
 
-- **How frequently do users return to the app within 24 hours of their last login?** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
+- **How frequently do users return to the app within 24 hours of their last login?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
 
 ### Type 4:
 
