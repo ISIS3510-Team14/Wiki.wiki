@@ -11,6 +11,8 @@
 
 ### Type 2:
 
+- **What are the closest recycling points?**: It’s type 2 because the user is going to interact with the map displayed on the app.
+
 ### Type 3:
 
 - **How frequently do users return to the app within 24 hours of their last login?** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
