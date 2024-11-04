@@ -99,12 +99,12 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
 ## Photos examples:
 
-<img src="https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39" width="400" />\
+<img src="https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39" width="400" />
 
 <img src="https://github.com/user-attachments/assets/f8562c79-a48c-417d-9e70-b118bf86f432" width="400" />\
-No internet notification popup.\
+No internet notification popup.
 
-<img src="https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599" width="400" />\
+<img src="https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599" width="400" />
 
 ### Camera Scan Feature
 <img src="https://github.com/user-attachments/assets/20907bc7-58d1-4524-9ac8-85b7e62d8aad" width="400" />\
@@ -122,7 +122,7 @@ These are the cached images displayed for the user to scan when they are availab
 ### Map Feature
 
 <img src="https://github.com/user-attachments/assets/6f4bd46d-0c28-438f-ac3e-3187598dd9df" width="400" />\
-Once the user access for the first time it should tell that there is no information in cache to be shown.\
+Once the user access for the first time it should tell that there is no information in cache to be shown.
 
 <img src="https://github.com/user-attachments/assets/0856aea6-2816-483b-aa76-a2512bd7fbaf" width="400" />\
 After the user has had accessed the map feature with wifi it will show the map locations stored in cache.
