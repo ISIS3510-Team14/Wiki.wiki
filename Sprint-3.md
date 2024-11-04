@@ -109,24 +109,24 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
 ### Camera Scan Feature
 <img src="https://github.com/user-attachments/assets/20907bc7-58d1-4524-9ac8-85b7e62d8aad" width="400" />\
-Here we can see what happens when the user tries to make a camera scan without an internet connection.\
+Here we can see what happens when the user tries to make a camera scan without an internet connection.
 
 <img src="https://github.com/user-attachments/assets/323fa766-8949-47bd-a704-22d464708838" width="400" />\
-In this case the internet connection is lost mid scan, which requests the user to try again (which would result in the previous image)\
+In this case the internet connection is lost mid scan, which requests the user to try again (which would result in the previous image)
 
 <img src="https://github.com/user-attachments/assets/c5fb5a4f-5703-4afe-919e-5ed467ca1c38" width="400" />\
-This is what the user sees after storing their images for later use when they visit the home screen and there is an internet connection\
+This is what the user sees after storing their images for later use when they visit the home screen and there is an internet connection.
 
 <img src="https://github.com/user-attachments/assets/39f00519-3329-4a41-bafd-83e46df9b0e5" width="400" />\
-These are the cached images displayed for the user to scan when they are available\
+These are the cached images displayed for the user to scan when they are available.
 
 ### Map Feature
 
-<img src="https://github.com/user-attachments/assets/6f4bd46d-0c28-438f-ac3e-3187598dd9df" width="400" />\
+<img src="https://github.com/user-attachments/assets/a0739130-c3f1-49a3-93f7-1ec62a556664f" width="400" />\
 Once the user access for the first time it should tell that there is no information in cache to be shown.
 
-<img src="https://github.com/user-attachments/assets/0856aea6-2816-483b-aa76-a2512bd7fbaf" width="400" />\
-After the user has had accessed the map feature with wifi it will show the map locations stored in cache.
+<img src="https://github.com/user-attachments/assets/50f2daab-f92e-486d-9220-180671a3e02c" width="400" />\
+After the user has had accessed the map feature with WiFi it will show the map locations stored in cache.
 
 ## Swift Version
 
