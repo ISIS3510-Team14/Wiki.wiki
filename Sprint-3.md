@@ -101,7 +101,7 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
 <img src="https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39" width="400" />
 
-![Home Screan](https://github.com/user-attachments/assets/f8562c79-a48c-417d-9e70-b118bf86f432)
+<img src="https://github.com/user-attachments/assets/f8562c79-a48c-417d-9e70-b118bf86f432" width="400" />
 No internet notification popup.\
 
 <img src="https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599" width="400" />
@@ -123,7 +123,7 @@ These are the cached images displayed for the user to scan when they are availab
 
 <img src="https://github.com/user-attachments/assets/6f4bd46d-0c28-438f-ac3e-3187598dd9df" width="400" />
 
-<img src="https://github.com/user-attachments/assets/6eb5e19f-e94e-45f0-839e-ec4578943089" width="400" />
+<img src="https://github.com/user-attachments/assets/0856aea6-2816-483b-aa76-a2512bd7fbaf" width="400" />
 
 ## Swift Version
 
