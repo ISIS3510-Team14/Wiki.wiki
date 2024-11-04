@@ -88,13 +88,13 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
 ### Camera Scan Feature
 ![No Internet Scan](https://github.com/user-attachments/assets/20907bc7-58d1-4524-9ac8-85b7e62d8aad)\
-Here we can see what happens when the user tries to make a camera scan without an internet connection.
+Here we can see what happens when the user tries to make a camera scan without an internet connection.\
 ![Error Mid Prompt](https://github.com/user-attachments/assets/323fa766-8949-47bd-a704-22d464708838)\
-In this case the internet connection is lost mid scan, which requests the user to try again (which would result in the previous image)
+In this case the internet connection is lost mid scan, which requests the user to try again (which would result in the previous image)\
 ![Temporal Images Loaded](https://github.com/user-attachments/assets/c5fb5a4f-5703-4afe-919e-5ed467ca1c38)\
-This is what the user sees after storing their images for later use when they visit the home screen and there is an internet connection
+This is what the user sees after storing their images for later use when they visit the home screen and there is an internet connection\
 ![Temporal Images List](https://github.com/user-attachments/assets/39f00519-3329-4a41-bafd-83e46df9b0e5)\
-These are the cached images displayed for the user to scan when they are available
+These are the cached images displayed for the user to scan when they are available\
 
 
 ## Swift Version
