@@ -84,7 +84,6 @@ In the Flutter version of the app, we implement the following eventual connectiv
 | **Caching + Retrieving Strategy** | Firebase Data Caching for Offline Availability: On the first online access, the app retrieves GreenPoints data from Firebase, caches it locally, and automatically checks for updates when connectivity is available. The cached data allows seamless access to GreenPoints information during offline sessions. |
 | **Storage Type**         | Local Device Cache (used for caching GreenPoints information retrieved from Firebase) |
 | **Storage Data Type**    | Firestore documents: data format for storing GreenPoints locations, descriptions, and other details in the local cache. |
-| **Behavior with Eventual Connectivity** | On first access, if there is no internet connection, users are prompted to connect to the internet to proceed. Once connected, the app caches GreenPoints information, allowing offline access for future sessions. |
 
 ## Photos examples:
 
