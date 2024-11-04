@@ -99,20 +99,23 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
 ## Photos examples:
 
-![Login](https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39)
+<img src="https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39" width="400" />
 
-![Home View](https://github.com/user-attachments/assets/07a5d932-3d9a-488b-b48f-71a7cd5ce806)
+<img src="https://github.com/user-attachments/assets/07a5d932-3d9a-488b-b48f-71a7cd5ce806" width="400" />
 
-![Profile/Logout](https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599)
+<img src="https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599" width="400" />
 
 ### Camera Scan Feature
-![No Internet Scan](https://github.com/user-attachments/assets/20907bc7-58d1-4524-9ac8-85b7e62d8aad)\
+<img src="https://github.com/user-attachments/assets/20907bc7-58d1-4524-9ac8-85b7e62d8aad" width="400" />\
 Here we can see what happens when the user tries to make a camera scan without an internet connection.\
-![Error Mid Prompt](https://github.com/user-attachments/assets/323fa766-8949-47bd-a704-22d464708838)\
+
+<img src="https://github.com/user-attachments/assets/323fa766-8949-47bd-a704-22d464708838" width="400" />\
 In this case the internet connection is lost mid scan, which requests the user to try again (which would result in the previous image)\
-![Temporal Images Loaded](https://github.com/user-attachments/assets/c5fb5a4f-5703-4afe-919e-5ed467ca1c38)\
+
+<img src="https://github.com/user-attachments/assets/c5fb5a4f-5703-4afe-919e-5ed467ca1c38" width="400" />\
 This is what the user sees after storing their images for later use when they visit the home screen and there is an internet connection\
-![Temporal Images List](https://github.com/user-attachments/assets/39f00519-3329-4a41-bafd-83e46df9b0e5)\
+
+<img src="https://github.com/user-attachments/assets/39f00519-3329-4a41-bafd-83e46df9b0e5" width="400" />\
 These are the cached images displayed for the user to scan when they are available\
 
 
