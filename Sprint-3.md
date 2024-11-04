@@ -101,8 +101,8 @@ In the Flutter version of the app, we implement the following eventual connectiv
 
 <img src="https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39" width="400" />
 
-<img src="https://github.com/user-attachments/assets/f8562c79-a48c-417d-9e70-b118bf86f432" width="400" />\
-No internet notification popup.
+![Home Screen](https://github.com/user-attachments/assets/5b553c35-fa46-4769-8d0f-687b0cd0d8ee)
+No internet notification popup.\
 
 <img src="https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599" width="400" />
 
