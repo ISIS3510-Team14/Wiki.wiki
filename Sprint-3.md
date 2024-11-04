@@ -16,17 +16,16 @@
 
 - **How effective is the ‘Daily Reminder to Recycle’ notification in encouraging users to log recycling activity within the same day?**: This is a type 2 question because it measures user interaction with the daily notification by tracking how many users log a recycling activity after receiving it. The data helps optimize notification timing to maximize engagement,  and the notifications are shown to the user.
 
-- **What is the average time users spend interacting with recycling tips?**: This is a Type 2 question, as it helps assess the effectiveness of educational resources by measuring user interaction with them, indicating whether tutorials are engaging or if they could be improved.
-
 ### Type 3:
 
 - **How frequently do users return to the app within 24 hours of their last login?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
 
 - **What percentage of users access the map through the navbar vs. the main page button?:** This is a type 3 question because it focuses on understanding user engagement with the app's flow. By analyzing this return frequency (fraction), the business can measure the most accessible way of entering this feature and consider changes on the user interface given the proportions of usage.
 
-### Type 4:
 
 ### Type 5:
+
+- **What is the average time users spend interacting with recycling tips?**: This is a Type 2 question, as it helps assess the effectiveness of educational resources by measuring user interaction with them, indicating whether tutorials are engaging or if they could be improved.
 
 
 # Eventual Connectivity Strategies
