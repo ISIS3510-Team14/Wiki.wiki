@@ -90,10 +90,11 @@ We handle the following eventual connectivity scenarios:
 
 ## Flutter version
 
-In the LoginScreen implementation, we utilized the StorageService to manage user credentials using a local storage strategy. This strategy employs the shared_preferences package to persist user data locally on the device. Below is an explanation of how this strategy works in conjunction with the login flow.
+In the Flutter implementation, the LoginScreen and ProfileScreen leverage a local storage strategy to manage user credentials and profile data using the shared_preferences package. This strategy allows for offline data persistence, enabling users to remain logged in even without an active internet connection.
 
-* **LoginScreen:** Handles user authentication and state management.
-* **StorageService:** Manages storing and retrieving user credentials using shared preferences.
+* **LoginScreen:** Manages user authentication, handles login state, and checks connectivity.
+* **ProfileScreen:** Displays user profile data retrieved from local storage.
+* **StorageService:** A service responsible for saving, retrieving, and clearing user credentials and other profile data locally.
 
 ### Process:
 
@@ -117,6 +118,10 @@ In the LoginScreen implementation, we utilized the StorageService to manage user
 4. Handling User Logout:
 
 * If the user logs out, the app can clear the stored credentials using the clearUserData method in StorageService. This method removes the stored JSON string from shared_preferences.
+
+**Expected behavior:** Users can seamlessly log in, view their profile, and maintain access to their data without re-authenticating every time they open the app, as long as their credentials are stored locally. The LoginScreen should recognize previously saved credentials upon launch, allowing automatic navigation to the main content of the app. ProfileScreen retrieves and displays the user’s profile data, ensuring that the experience feels continuous and stable. If the user logs out, all data should be cleared from local storage, and the app will prompt for login on the next launch.
+
+**Behavior under eventual connectivity:** Such as intermittent or no internet access, the local storage strategy allows the app to operate in an offline-first mode. The LoginScreen can leverage stored credentials to bypass the login process even without an active internet connection, providing a smooth offline experience. However, actions requiring a network, such as updating profile data or logging out (if it triggers a server-side logout), may be temporarily delayed until connectivity is restored. Upon reconnection, these pending actions should sync with the server, ensuring data consistency across both the app and Auth0.
 
 ## Swift version
 
