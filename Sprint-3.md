@@ -20,6 +20,8 @@
 
 - **How frequently do users return to the app within 24 hours of their last login?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
 
+- **What percentage of users access collection point details through the map vs. the list view?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality of getting to the detail view. By analyzing this return frequency (fraction), the business can measure how users prefer to interact with the interface. This would help to prioritize the more popular access method and optimizing the less-used method to be more intuitive.
+
 ### Type 4:
 
 ### Type 5:
