@@ -119,6 +119,11 @@ This is what the user sees after storing their images for later use when they vi
 <img src="https://github.com/user-attachments/assets/39f00519-3329-4a41-bafd-83e46df9b0e5" width="400" />\
 These are the cached images displayed for the user to scan when they are available\
 
+### Map Feature
+
+<img src="https://github.com/user-attachments/assets/6f4bd46d-0c28-438f-ac3e-3187598dd9df" width="400" />
+
+<img src="https://github.com/user-attachments/assets/6eb5e19f-e94e-45f0-839e-ec4578943089" width="400" />
 
 ## Swift Version
 
