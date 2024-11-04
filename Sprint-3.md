@@ -163,6 +163,15 @@ In other cases it is expected to reduce network usage and Battery efficiency by 
 
 **Behavior with eventual connectivity:** When the user access for the first time to the map and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the GreenPoints information will be stored in cache, for when the user access he can still get access to the locations of the green points, but will get the green points in a default order that is nor according its current position.
 
+To implement eventual connectivity in Flutter, we have designed a caching strategy for the camera scan feature. This approach improves user experience and performance, especially under inconsistent network conditions, by allowing offline access to previously captured images.
+
+When users capture images while offline, the app saves these images locally. This allows users to continue using the feature even without a stable internet connection, ensuring they don’t lose access to their scans. When connectivity is restored, the app notifies users that their images are now viewable in the home screen gallery. This offline-first approach is critical for maintaining seamless functionality and a positive user experience.
+
+This caching strategy also conserves network usage and battery efficiency, as it avoids unnecessary data transfers when connectivity is unreliable. Accessing the server repeatedly can strain network resources, slowing the app down and reducing mobile performance.
+
+**Expected Behavior:** Once a user completes a scan, the captured image data is saved to local storage. If the user is online, these images are immediately uploaded to the server and available in the gallery.
+
+**Behavior with Eventual Connectivity:** If the user performs a scan offline, the image is stored locally with a notification displayed in the home screen once internet connectivity returns. This notification allows users to review all stored images. Additionally, if a scan is performed while offline for the first time, a pop-up advises the user that a connection is required to view and sync data in the gallery upon returning online.
 
 ## Swift version
 
