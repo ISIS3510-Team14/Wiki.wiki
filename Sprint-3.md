@@ -22,7 +22,7 @@
 
 - **How frequently do users return to the app within 24 hours of their last login?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
 
-- **What percentage of users access collection point details through the map vs. the list view?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality of getting to the detail view. By analyzing this return frequency (fraction), the business can measure how users prefer to interact with the interface. This would help to prioritize the more popular access method and optimizing the less-used method to be more intuitive.
+- **What percentage of users access the map through the navbar vs. the main page button?:** This is a type 3 question because it focuses on understanding user engagement with the app's flow. By analyzing this return frequency (fraction), the business can measure the most accessible way of entering this feature and consider changes on the user interface given the proportions of usage.
 
 ### Type 4:
 
@@ -77,6 +77,15 @@ In the Flutter version of the app, we implement the following eventual connectiv
 | **Storage Type**         | Device Temporary Storage (for offline storage of images) |
 | **Storage Data Type**    | File: List of image files saved temporarily to be viewed once connectivity is restored. | 
 
+| ID Connectivity Scenario | 5 |
+|--------------------------|---|
+| **Event Description**    | Users attempt to access the map feature to view GreenPoints locations for the first time. If they are offline, a pop-up message informs them that an internet connection is required for the initial data fetch. However, if they are online during the initial access, the app fetches GreenPoints data from Firebase, caches it locally, and allows users to view the locations offline in future sessions. |
+| **System Response**      | - **When Offline (First Access):** A pop-up is displayed, notifying users that an internet connection is needed to access GreenPoints information for the first time. Users cannot view the map or GreenPoints data until connectivity is restored.<br>- **When Online (First Access):** The app fetches data from Firebase, saves GreenPoints locations and information in cache, and displays the data on the map. For subsequent offline sessions, users can access the cached GreenPoints information even without an internet connection. |
+| **Possible Antipatterns**| - **Unclear Initial Requirement (Antipattern #7):** Not informing users that connectivity is necessary for initial access may lead to confusion if they try to access the map offline for the first time.<br>- **Excessive Connectivity Requirement (Antipattern #3):** Requiring an internet connection for each access after the initial fetch instead of caching the data could frustrate users in areas with limited connectivity. |
+| **Caching + Retrieving Strategy** | Firebase Data Caching for Offline Availability: On the first online access, the app retrieves GreenPoints data from Firebase, caches it locally, and automatically checks for updates when connectivity is available. The cached data allows seamless access to GreenPoints information during offline sessions. |
+| **Storage Type**         | Local Device Cache (used for caching GreenPoints information retrieved from Firebase) |
+| **Storage Data Type**    | Firestore documents: data format for storing GreenPoints locations, descriptions, and other details in the local cache. |
+| **Behavior with Eventual Connectivity** | On first access, if there is no internet connection, users are prompted to connect to the internet to proceed. Once connected, the app caches GreenPoints information, allowing offline access for future sessions. |
 
 ## Photos examples:
 
@@ -172,7 +181,7 @@ In other cases it is expected to reduce network usage and Battery efficiency by 
 
 **Expected Behavior:** Once the user access the map feature the app fetches all the information to be displayed in the list view, and when accessing directly to the information of a green point takes the info that was just brought and displays it in a new view.
 
-**Behavior with eventual connectivity:** When the user access for the first time to the map and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the GreenPoints information will be stored in cache, for when the user access he can still get access to the locations of the green points, but will get the green points in a default order that is nor according its current position.
+**Behavior with eventual connectivity:** When the user access for the first time to the map and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the GreenPoints information will be stored in cache, for when the user access offline he can still get the locations and info of the green points.
 
 To implement eventual connectivity in Flutter, we have designed a caching strategy for the camera scan feature. This approach improves user experience and performance, especially under inconsistent network conditions, by allowing offline access to previously captured images.
 
