@@ -68,6 +68,16 @@ In the Flutter version of the app, we implement the following eventual connectiv
 | **Storage Type**         | Shared Preferences |
 | **Storage Data Type**    | Key-Value Pair (`<String, String>`): Token and session data indicating logout status. |
 
+| ID Connectivity Scenario | 4 |
+|--------------------------|---|
+| **Event Description**    | Users attempt to perform a scan using the camera feature while offline. The app saves the scanned images temporarily to local storage. When internet connectivity is restored and users return to the home screen, a pop-up notifies them that the images are available for viewing, providing an option to review the stored images. |
+| **System Response**      | - **When Offline:** The camera scan proceeds, and scanned images are saved locally in temporary storage.<br>- **When Online:** The app detects the restored connectivity and, upon navigating to the home screen, displays a pop-up indicating that previously scanned images are available. Users can view these images by selecting the option presented in the pop-up. |
+| **Possible Antipatterns**| - **Unclear Behavior (Antipattern #8):** If users aren’t informed of how to access their scans when the connection is back it maybe difficult to find them. |
+| **Caching + Retrieving Strategy** | Temporary Storage, with Pop-up Notification on Connectivity Restoration: Images are cached in local storage first, and users are notified of image availability only when the app detects internet connectivity. |
+| **Storage Type**         | Device Temporary Storage (for offline storage of images) |
+| **Storage Data Type**    | File: List of image files saved temporarily to be viewed once connectivity is restored. | 
+
+
 Photos examples:
 
 ![Login](https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39)
