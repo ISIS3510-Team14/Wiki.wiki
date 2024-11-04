@@ -66,6 +66,13 @@ In the Flutter version of the app, we implement the following eventual connectiv
 | **Storage Type**         | Shared Preferences |
 | **Storage Data Type**    | Key-Value Pair (`<String, String>`): Token and session data indicating logout status. |
 
+Photos examples:
+
+![Login](https://github.com/user-attachments/assets/0cdd7d94-7890-451c-aab6-79ef718e4e39)
+
+![Home View](https://github.com/user-attachments/assets/07a5d932-3d9a-488b-b48f-71a7cd5ce806)
+
+![Profile/Logout](https://github.com/user-attachments/assets/66f3a588-024d-40d7-b930-7a71bad60599)
 
 ## Swift Version
 
