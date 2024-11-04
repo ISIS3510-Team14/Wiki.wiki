@@ -144,9 +144,9 @@ In other cases it is expected to reduce network usage and Battery efficiency by 
 
 To achieve eventual connectivity in Swift we decided to implement a caching strategy in the map feature, this to improve performance and user experience.
 
-This specifically helps with the loading times and the offline access, as the map is fetching data from Firebase but this data is not constantly being updated, the app will have in cache the information if it has loaded before at least once. This is specifically important when connectivity is inconsistent, for offline-first experience.
+This specifically helps with the loading times and the offline access, as the map is fetching data from Firebase but this data is not constantly being updated, the app will have in cache the information if it has loaded before at least once before. This is specifically important when connectivity is inconsistent, for offline-first experience. So when the user first download the app the map would be downloaded for the first time.
 
-**Expected Behavior:** Once the user access the map feature the app fetches all the information to be displayed in the list view, and when accessing directly to the information of a green point takes the info that was just brought and displays it in a new view.
+**Expected Behavior:** Once the user access the map feature the app fetches all the information to be displayed in the list view and detailed view, and when accessing directly to the information of a green point it will take the information that was just brought in and displays it in a new detailed view and saves it to the caché in case there is lost connection.
 
 **Behavior with eventual connectivity:** When the user access for the first time to the map and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the GreenPoints information will be stored in cache, for when the user access he can still get access to the locations of the green points, but will get the green points in a default order that is nor according its current position.
 
