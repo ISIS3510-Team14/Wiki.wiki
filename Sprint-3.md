@@ -238,6 +238,15 @@ In this app, multi-threading strategies are implemented using async functions fo
 
 **Behavior with Eventual Connectivity:** If the user captures images offline, these are cached locally through async operations and processed in the background. Once connectivity is re-established, a notification appears on the home screen to indicate that the images have synced with the server. This ensures that the app remains responsive even when performing complex tasks, providing a seamless user experience regardless of connectivity status.
 
+## Swift Version
+Since Flutter is single-threaded by default, we use asynchronous functions and isolates to handle complex tasks without blocking the main UI thread, ensuring smooth and responsive performance in scenarios involving image capturing and caching.
+
+In this app, multi-threading strategies are implemented using async functions for tasks that rely on network connectivity, such as fetching or uploading images. For tasks that could strain the main thread, like processing or caching large image files, isolates are used to manage these operations separately. This approach helps maintain the app’s responsiveness, allowing users to continue interacting with the interface smoothly while image processing and caching occur in the background.
+
+**Expected Behavior:** When a user captures an image, the processing and caching occur in a background isolate, freeing the main thread for user interactions. For instance, when images are uploaded after a connection is restored, the async functions handle network requests without interrupting the UI.
+
+**Behavior with Eventual Connectivity:** If the user captures images offline, these are cached locally through async operations and processed in the background. Once connectivity is re-established, a notification appears on the home screen to indicate that the images have synced with the server. This ensures that the app remains responsive even when performing complex tasks, providing a seamless user experience regardless of connectivity status.
+
 
 # List of implemented features (IF)
 
