@@ -47,9 +47,9 @@
 
 We've implemented connectivity strategies to manage various scenarios where network availability may be intermittent or lost. The primary goal is to ensure that core functionalities remain accessible and usable, even in offline conditions, by leveraging local storage and reactive network monitoring.
 
-## Flutter version
+## Flutter & Swift version
 
-In the Flutter version of the app, we implement the following eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the Flutter app:
+In both the Flutter and Swift versions of the app, we implemented the same eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the app:
 
 | ID Connectivity Scenario | 1 |
 |--------------------------|---|
@@ -57,7 +57,7 @@ In the Flutter version of the app, we implement the following eventual connectiv
 | **System Response**      | - **When Offline:** The app checks for saved credentials and grants access to offline features.<br>- **When Online:** The app retrieves and updates credentials as necessary, allowing login through Auth0 if needed. |
 | **Possible Antipatterns**| - **Blocked App (Antipattern #1):** If the app doesn’t handle connectivity issues properly, it could fail, preventing access to offline features.<br>- **Non-informative Message (Antipattern #3):** Displaying generic error messages when credentials are missing could confuse users. |
 | **Caching + Retrieving Strategy** | Cache, Falling Back to Network: User credentials and session data are accessed from local storage first; network retrieval occurs only if data is unavailable or outdated. |
-| **Storage Type**         | Shared Preferences (Flutter standard for local storage) |
+| **Storage Type**         | Shared Preferences (Flutter standard for local storage) and Keychain (Swift) |
 | **Storage Data Type**    | Key-Value Pair (`<String, String>`): User credentials, tokens, and profile information. |
 
 ---
@@ -79,7 +79,7 @@ In the Flutter version of the app, we implement the following eventual connectiv
 | **System Response**      | - **When Offline:** A red dialog with a retry button displays, prompting the user to reconnect for logout.<br>- **When Online:** The logout request is processed through Auth0, and the user is redirected to the login screen after clearing local credentials. |
 | **Possible Antipatterns**| - **Unavailable Functionality After Connection Recovery (Antipattern #7):** If logout is delayed due to lack of connection, the app should ensure that functionality resumes once connected.<br>- **Non-existent Result Notification (Antipattern #5):** The app should avoid ambiguous notifications regarding logout success if offline. |
 | **Caching + Retrieving Strategy** | Cache, Falling Back to Network: Logout status and credentials are cached and in local storage upon network response, allowing quick access when needed. |
-| **Storage Type**         | Shared Preferences |
+| **Storage Type**         | Shared Preferences for Flutter  and Keychain for Swift |
 | **Storage Data Type**    | Key-Value Pair (`<String, String>`): Token and session data indicating logout status. |
 
 | ID Connectivity Scenario | 4 |
@@ -129,17 +129,6 @@ Once the user access for the first time it should tell that there is no informat
 <img src="https://github.com/user-attachments/assets/50f2daab-f92e-486d-9220-180671a3e02c" width="400" />\
 After the user has had accessed the map feature with WiFi it will show the map locations stored in cache.
 
-## Swift Version
-
-### Connectivity Scenarios
-
-We handle the following eventual connectivity scenarios:
-
-1. **Offline Login Access:** If a user previously logged in while connected to the internet, their session data and profile information are saved locally. This allows the app to authenticate users and grant access even when they are offline. If the user tries to log in for the first time without internet, they are prompted to connect to the internet since initial authentication with the Auth0 service is required.
-
-2. **Real-time Connectivity Monitoring:** A `ConnectivityManager` singleton monitors the internet connection status continuously. When the connection is lost, an alert is displayed in the login view, and login capabilities are disabled. Upon reconnection, the app provides a "Back online" notification and restores login functionality without requiring a manual page refresh. This ensures a seamless user experience with minimal interruptions.
-
-3. **Logout with or without Internet Connection:** To maintain session security, logout functionality is available both online and offline. If the user is online, the logout request is processed via the Auth0 service. If the app is offline, session data is cleared locally without connecting to Auth0. This approach ensures consistent session management regardless of connectivity.
 
 # Local Storage Strategies
 
@@ -178,20 +167,46 @@ In the Flutter implementation, the LoginScreen and ProfileScreen leverage a loca
 
 **Behavior under eventual connectivity:** Such as intermittent or no internet access, the local storage strategy allows the app to operate in an offline-first mode. The LoginScreen can leverage stored credentials to bypass the login process even without an active internet connection, providing a smooth offline experience. However, actions requiring a network, such as updating profile data or logging out (if it triggers a server-side logout), may be temporarily delayed until connectivity is restored. Upon reconnection, these pending actions should sync with the server, ensuring data consistency across both the app and Auth0.
 
-## Swift version
+## Swift Version
 
-### Session and Profile Data Storage
+In the Swift implementation, the `LoginView` and `ProfileView` leverage a local storage strategy to manage user credentials and profile data using the Keychain. This strategy allows for offline data persistence, enabling users to remain logged in even without an active internet connection.
 
-To support offline access, user authentication tokens and profile data are stored locally using **Keychain**. This allows the app to access the user’s profile, display their information, and authenticate them even without internet access. We store:
+- **LoginView:** Manages user authentication, handles login state, and checks connectivity.
+- **ProfileView:** Displays user profile data retrieved from local storage.
+- **LoginViewModel:** Handles the business logic for authentication and session management.
+- **KeychainService:** A service responsible for saving, retrieving, and clearing user credentials and other profile data securely in the Keychain.
+- **ConnectivityManager:** Monitors network connectivity status throughout the app.
 
-- **ID Tokens** for verifying the user’s login status.
-- **Profile Information** such as the user’s name, nickname, and email to personalize the experience offline.
+### Process:
 
-### Key Design Decisions
+1. **User Authentication:**
 
-The choice to use a `ConnectivityManager` singleton for real-time monitoring provides a centralized way to manage and observe connectivity status across different views. This approach ensures consistency in connectivity-dependent features throughout the app and allows us to quickly adapt to changes in network status.
+   - When the user attempts to log in, the `authenticate()` method in `LoginViewModel` is called. This method initiates the authentication process with Auth0 using `Auth0.webAuth().start`.
+   - If authentication is successful, it retrieves the user's credentials (such as ID token). The ID token is then decoded to extract claims (like the user's name, email, picture, etc.).
+   - The extracted user profile information is stored in a `UserProfile` struct.
 
-The **Keychain storage** strategy was selected for security and persistence, ensuring that sensitive authentication data is stored securely on the device.
+2. **Saving Credentials to Local Storage:**
+
+   - After decoding the credentials, the app extracts essential user information (e.g., name, nickname, email, picture).
+   - The extracted information is stored in a `UserProfile` instance, which is then passed to the `saveSession()` method in `LoginViewModel`.
+   - The `saveSession()` method uses the `KeychainService` to securely store the ID token and user profile in the Keychain.
+
+3. **Checking for Stored Credentials:**
+
+   - During the app's initialization, the `loadSession()` method in `LoginViewModel` attempts to retrieve stored credentials by calling `KeychainService.loadToken()` and `KeychainService.loadProfile()`.
+   - If stored credentials are found, `isAuthenticated` is set to `true`, and the user is automatically navigated to the `HomeView`, avoiding the need to log in again.
+
+4. **Handling User Logout:**
+
+   - When the user logs out, the app calls the `logout()` method in `ProfileView`.
+   - This method clears the session both locally and optionally with Auth0, depending on connectivity.
+   - The `clearLocalSession()` method in `LoginViewModel` is called to remove the stored token and profile from the Keychain.
+   - `isAuthenticated` is set to `false`, which navigates the user back to the `LoginView`.
+
+**Expected Behavior:** Users can seamlessly log in, view their profile, and maintain access to their data without re-authenticating every time they open the app, as long as their credentials are stored locally. The `LoginView` recognizes previously saved credentials upon launch, allowing automatic navigation to the main content of the app. `ProfileView` retrieves and displays the user’s profile data, ensuring that the experience feels continuous and stable. If the user logs out, all data is cleared from local storage, and the app will prompt for login on the next launch.
+
+**Behavior under Eventual Connectivity:** In scenarios such as intermittent or no internet access, the local storage strategy allows the app to operate in an offline-first mode. The `LoginView` leverages stored credentials to bypass the login process even without an active internet connection, providing a smooth offline experience. However, actions requiring a network, such as updating profile data or logging out via Auth0 (if online logout is desired), may be temporarily delayed until connectivity is restored. Upon reconnection, these pending actions can sync with the server, ensuring data consistency across both the app and Auth0.
+
 
 # Caching Strategies
 
@@ -273,3 +288,8 @@ This are the implemented features for both apps:
 ### Recycle view:
 
 The Recycle View feature allows users to view recycling information, displaying the latest information when online and local data when offline, ensuring uninterrupted access. 
+
+
+# Ethics video
+
+[Here](https://youtu.be/F4CaMG6xXf4) you can watch it!
