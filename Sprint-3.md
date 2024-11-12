@@ -35,7 +35,7 @@
 
 - **What percentage of users access the map through the navbar vs. the main page button?:** This is a type 3 question because it focuses on understanding user engagement with the app's flow. By analyzing this return frequency (fraction), the business can measure the most accessible way of entering this feature and consider changes on the user interface given the proportions of usage.
 
-- **How frequently do users choose to manually classify their garbage vs. taking offline pictures when there is no internet connection?:** This is a Type 3 question because it helps analyze user preferences and engagement with the scan feature's connectivity options. By understanding the proportion of users who prefer manual classification versus offline photo storage, the app team can assess the value of each option and potentially enhance the offline functionality based on user behavior.
+- **How frequently do users choose to classify their garbage through the scan feature versus consulting the recycle information section?:** This is a Type 3 question because it helps analyze user preferences and engagement with the app's core functionalities. By understanding the proportion of users who prefer the scan feature over the recycle information section, the app team can assess the value of each feature and explore potential enhancements based on user behavior.
 
 
 ### Type 5:
