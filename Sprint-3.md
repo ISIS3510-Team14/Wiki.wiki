@@ -40,7 +40,7 @@
 
 ### Type 5:
 
-- **What recycling tips should we add or update based on user engagement data to make them more effective?**: This is a Type 5 question, combining Type 3 (New or updated features) and Type 4 (Benefits from data). It focuses on analyzing user engagement data to identify which recycling tips are most effective and which need improvement, guiding updates or additions to enhance the feature's educational impact.
+- **What recycling information should we add or update based on user engagement data to different trash types to make the information more effective?**: This is a Type 5 question, combining Type 3 (New or updated features) and Type 4 (Benefits from data). It focuses on analyzing user engagement data to identify which recycling information tips is the most effective and which need improvement, guiding updates or additions to enhance the feature's educational impact.
 
 
 # Eventual Connectivity Strategies
