@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/a86f06de-727b-4a93-83be-21ee35cbeee3" width="400" />
+</div>
+
+
 In this sprint,you will continue building functionalities and BQs inyourapp and dashboard.   Moreover,   you   are   going   to   includemulti-threading/asynchronous strategies for threading/concurrencyand micro-optimization strategie
 
 # Value  Proposition
@@ -16,7 +21,49 @@ In this sprint,you will continue building functionalities and BQs inyourapp and 
 
 ## Sprint 2
 
+### Type 1 - App Telemetry (Performance):
+- How many users access the app by platform (Swift or Flutter) per hour of the day?
+This is a type 1 question because it analyzes the peaks of app usage by platform and hour, helping to manage service availability and resource allocation.
+
+### Type 2 - User Experience Improvement:
+- What is the time the app takes to scan an object and show the recommendation?
+This is a type 2 question because it directly improves the user experience by measuring and optimizing the efficiency of the scanning process in the app.
+
+### Type 3 - Feature Analysis (Functionality):
+- How many times do the users consult the recycle map section to locate the recycling points?
+This is a type 3 question because the feature might be upgraded to be more appealing or useful for the user.
+
+### Type 4 - Data-Derived Insights:
+- What is the most visited location to recycle on campus?
+This is a type 4 question because it focuses on identifying the strategic recycling locations on campus that students use the most. This information can help improve these locations.
+
+- Which platform (iOS or Android) has been the most used overtime? 
+This is is a type 4 question because it uses platform usage data (iOS vs Android) to inform strategic decisions about future resource allocation. By analyzing historical trends, the business can optimize development efforts, feature improvements, and support for the most-used platform, leading to more efficient resource utilization and potentially maximizing profit.
+
+- What are the most frequently recycled objects?
+This is a type 4 question because it focuses on understanding recycling patterns, which can help improve the placement of recycling bins and design educational initiatives based on recycling habits.
+
 ## Sprint 3
+
+### Type 2:
+
+- **What are the closest recycling points?:** It’s type 2 because the user is going to interact with the map displayed on the app.
+
+- **How effective is the ‘Daily Reminder to Recycle’ notification in encouraging users to login within the same day?**: This is a type 2 question because it measures user interaction with the daily notification by tracking how many users log a recycling activity after receiving it. The data helps optimize notification timing to maximize engagement,  and the notifications are shown to the user.
+
+### Type 3:
+
+- **How frequently do users return to the app within 24 hours of their last login?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
+
+- **What percentage of users access the map through the navbar vs. the main page button?:** This is a type 3 question because it focuses on understanding user engagement with the app's flow. By analyzing this return frequency (fraction), the business can measure the most accessible way of entering this feature and consider changes on the user interface given the proportions of usage.
+
+- **How frequently do users choose to classify their garbage through the scan feature versus consulting the recycle information section?:** This is a Type 3 question because it helps analyze user preferences and engagement with the app's core functionalities. By understanding the proportion of users who prefer the scan feature over the recycle information section, the app team can assess the value of each feature and explore potential enhancements based on user behavior.
+
+
+### Type 5:
+
+- **What recycling information should we add or update based on user engagement data to different trash types to make the information more effective?**: This is a Type 5 question, combining Type 3 (New or updated features) and Type 4 (Benefits from data). It focuses on analyzing user engagement data to identify which recycling information tips is the most effective and which need improvement, guiding updates or additions to enhance the feature's educational impact.
+
 
 ## Sprint 4 
 
