@@ -9,11 +9,57 @@ In this sprint,you will continue building functionalities and BQs inyourapp and 
 
 # Micro-optimization Strategies
 
+## Before Profiling 
+
+## After profiling
+
 # Features
 
 ## Sprint 2
 
+This are the implemented features for both apps:
+
+### Campus Recycling Map:
+
+* An interactive map that highlights the locations of recycling bins and other waste disposal points across the campus.
+* Users can find the nearest recycling bin, promoting convenience and accessibility.
+
+### App authentication
+
+* An interactive GUI that allows the user to log in and log out of the app using Auth0. 
+
+### Verification through Camera:
+
+* Image recognition feature that uses the phone’s camera to verify that users are properly recycling.
+* Users must scan their recycling actions, and points are only awarded after successful verification, ensuring accountability.
+
 ## Sprint 3
+
+This are the implemented features for both apps:
+
+### Campus Recycling Map:
+
+* An interactive map that highlights the locations of recycling bins and other waste disposal points across the campus.
+* Users can find the nearest recycling bin, promoting convenience and accessibility.
+
+### App authentication
+
+* An interactive GUI that allows the user to log in and log out of the app using Auth0. 
+
+### Verification through Camera:
+
+* Image recognition feature that uses the phone’s camera to verify that users are properly recycling.
+* Users must scan their recycling actions, and points are only awarded after successful verification, ensuring accountability.
+
+### Notifications:
+
+* Daily Reminder to Recycle: This notification can be scheduled to go off every day at a specific time.
+* End of Day Streak Reminder: This notification can be scheduled towards the end of the day to remind users to recycle and keep their streak.
+
+### Recycle view:
+
+The Recycle View feature allows users to view recycling information, displaying the latest information when online and local data when offline, ensuring uninterrupted access. 
+
 
 ## Sprint 4 
 
