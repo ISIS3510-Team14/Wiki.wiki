@@ -63,6 +63,32 @@ The Recycle View feature allows users to view recycling information, displaying 
 
 ## Sprint 4 
 
+### Scoreboard: Ranking of Users by Points
+
+A feature that displays a leaderboard of users ranked by their recycling points.
+
+* Multi-threading/Concurrency: Fetch and sort the list of users by points using a multi-threaded approach to ensure smooth performance and faster data processing.
+* Caching: Only the top 25 users are displayed, with the data being cached locally to improve load times and reduce redundant calls to Firebase.
+* Eventual Connectivity (EC): The scoreboard updates automatically when the app detects internet connectivity, ensuring the latest scores are reflected.
+* View: Scoreboard
+
+### Point Allocation for Recycled Objects
+
+Users earn points for recycling items, which are reported to Firebase for tracking and leaderboard updates.
+
+* Eventual Connectivity (EC): Points are awarded and logged in Firebase only when an image of the recycled object is scanned while the device is connected to the internet. If offline, the system queues the action for future submission.
+* Multi-threading/Concurrency: Scanning and uploading the image use concurrent threads to avoid blocking the main UI thread.
+* View: Profile
+
+### Streak Tracking: Calendar of Recycling Activity
+
+A calendar view displays the days a user has recycled, helping users track their streaks and stay motivated.
+
+* Local Storage: Recycling activity data is saved locally to ensure offline access and smooth loading.
+* Eventual Connectivity (EC): If there’s no internet, the calendar shows locally stored data. Once connected, the app synchronizes data with the server to ensure consistency.
+* View: Calendar
+
+
 # Business  questions  (BQ)
 
 ## Sprint 2
