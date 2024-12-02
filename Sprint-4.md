@@ -166,5 +166,60 @@ When users attempt to perform actions like saving their profile or logging out w
 
 # Multi-threading strategy(ies)
 
+## Flutter 
+
+In Flutter, the main thread, also called the UI thread, is responsible for rendering the interface and handling user interactions. Long-running or blocking tasks on this thread can cause the app to freeze or become unresponsive. To avoid such issues, Flutter relies on the Dart async and await keywords, along with isolates (Dart's threading model), to perform asynchronous operations in the background without blocking the UI.
+
+In other words, multithreading is implicitly achieved using Dart's Future, async, and await constructs. These enable the execution of asynchronous tasks, such as camera initialization, capturing photos, and updating Firestore, without blocking the UI thread. Here's how multithreading is utilized in the app: 
+
+´´´
+Future<void> _addPointsToFirestore(int newPoints) async {
+  final userDoc = FirebaseFirestore.instance.collection('users').doc(userEmail);
+
+  final docSnapshot = await userDoc.get(); // Async read from Firestore
+
+  if (docSnapshot.exists) {
+    final data = docSnapshot.data() as Map<String, dynamic>;
+    final history = List<Map<String, dynamic>>.from(data['points']['history'] ?? []);
+    final totalPoints = data['points']['total'] ?? 0;
+
+    // Updating Firestore
+    await userDoc.update({
+      'points.history': history,
+      'points.total': totalPoints + newPoints,
+    });
+  } else {
+    // Creating a new Firestore document
+    await userDoc.set({
+      'points': {
+        'history': [
+          {'date': DateTime.now().toIso8601String().split('T')[0], 'points': newPoints},
+        ],
+        'total': newPoints,
+      },
+    });
+  }
+}
+
+´´´
+
+* Firestore read (get) and write (update, set) operations are inherently asynchronous due to the network latency involved.
+* These operations are performed in the background using async and await, ensuring the UI remains responsive even during database updates.
+
+´´´
+Future<void> _checkInternetConnection() async {
+  var connectivityResult = await Connectivity().checkConnectivity();
+  setState(() {
+    _isConnected = connectivityResult == ConnectivityResult.mobile ||
+        connectivityResult == ConnectivityResult.wifi;
+  });
+}
+´´´
+* Checking the internet connection involves querying the device's current network state, which can be slow.
+* By making this call asynchronous with await, the app doesn't block the main thread while waiting for the result.
+* The connectivity state is updated in the background, and the UI is refreshed with setState once the result is available.
+
+Multiple operations, such as checking connectivity, initializing the camera, and updating Firestore, can occur simultaneously without interfering with each other.
+
 # Caching strategy(ies)
 
