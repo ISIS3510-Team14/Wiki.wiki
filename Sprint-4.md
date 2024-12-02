@@ -141,6 +141,24 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 # Eventual connectivity strategy(ies)
 
+### Profile view
+
+The connectivity handling in the Profile View is designed to achieve the following:
+
+* **Real-Time Monitoring:** Detect changes in internet connectivity as they happen.
+* **Safe Actions:** Prevent critical actions like saving profile updates or logging out if no internet connection is available.
+* **User Feedback:** Display clear messages to inform users when connectivity issues occur.
+
+![Profile View ECNs](https://github.com/user-attachments/assets/0a49f095-2890-4689-abbe-a5b7d01883fa)
+
+
+When the profile screen initializes, the app checks the current internet connection state using the Connectivity instance. This initial state is stored in a boolean variable, _isConnected, to determine whether the device is online. Additionally, a listener is set up to continuously monitor connectivity changes while the view is active.
+
+The _updateConnectionStatus method is called whenever the connectivity state changes. It updates the _isConnected variable and ensures that the UI reflects the current connection status. For instance, buttons for saving the profile or logging out are disabled if the device is offline.
+
+When users attempt to perform actions like saving their profile or logging out without an active connection, the app displays a SnackBar message notifying them of the issue. This ensures a smooth user experience by clearly explaining why the action cannot be completed.
+
+
 # Local storage strategy(ies)
 
 # Multi-threading strategy(ies)
