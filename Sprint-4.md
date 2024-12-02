@@ -143,7 +143,21 @@ This is a type 4 question because it focuses on understanding recycling patterns
 ### After profiling
 
 
-## Eventual connectivity strategy(ies)
+## Eventual connectivity strategies 
+We've implemented connectivity strategies to manage various scenarios where network availability may be intermittent or lost. The primary goal is to ensure that core functionalities remain accessible and usable, even in offline conditions, by leveraging local storage and reactive network monitoring.
+### Flutter & Swift
+---
+In both the Flutter and Swift versions of the app, we implemented the same eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the app:
+
+| ID Connectivity Scenario | 1 |
+|--------------------------|---|
+| **Event Description**    | Users attempt to access the scoreboard feature to view the top users for the first time. If they are offline, a pop-up message informs them that an internet connection is required for the initial data fetch. However, if they are online during the initial access, the app fetches the top users data from Firebase, caches it locally, and allows users to view the leaderboard offline in future sessions. |
+| **System Response**      | - **When Offline (First Access):** A pop-up is displayed, notifying users that an internet connection is needed to access the Scoreboard information for the first time. <br>- **When Online (First Access):** The app fetches data from Firebase, saves the top users in cache, and displays the data on the scoreboard. For subsequent offline sessions, users can access the cached scoreboard information even without an internet connection. |
+| **Possible Antipatterns**| - **Unclear Initial Requirement (Antipattern #7):** Not informing users that connectivity is necessary for initial access may lead to confusion if they try to access the scoreboard offline for the first time.<br>- **Excessive Connectivity Requirement (Antipattern #3):** Requiring an internet connection for each access after the initial fetch instead of caching the data could frustrate users in areas with limited connectivity. |
+| **Caching + Retrieving Strategy** | Firebase Data Caching for Offline Availability: On the first online access, the app retrieves the top users data from Firebase, caches it locally, and automatically checks for updates when connectivity is available. The cached data allows seamless access to the scoreboard information during offline sessions. |
+| **Storage Type**         | Local Device Cache (used for caching top users information retrieved from Firebase) |
+| **Storage Data Type**    | Firestore documents: data format for storing top users and other details in the local cache. |
+
 
 ### Profile view
 
