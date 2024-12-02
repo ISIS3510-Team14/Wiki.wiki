@@ -149,7 +149,10 @@ The connectivity handling in the Profile View is designed to achieve the followi
 * **Safe Actions:** Prevent critical actions like saving profile updates or logging out if no internet connection is available.
 * **User Feedback:** Display clear messages to inform users when connectivity issues occur.
 
-![Profile View ECNs](https://github.com/user-attachments/assets/0a49f095-2890-4689-abbe-a5b7d01883fa)
+
+![Pup up notification](https://github.com/user-attachments/assets/f23bfa4d-ccc7-4049-87f6-ecbf936f8194)
+
+![Profile View ECNs](https://github.com/user-attachments/assets/e757f882-60bb-458b-9ced-7e23484c0bdb)
 
 
 When the profile screen initializes, the app checks the current internet connection state using the Connectivity instance. This initial state is stored in a boolean variable, _isConnected, to determine whether the device is online. Additionally, a listener is set up to continuously monitor connectivity changes while the view is active.
