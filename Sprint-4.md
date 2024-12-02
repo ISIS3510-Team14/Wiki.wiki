@@ -239,3 +239,32 @@ Multiple operations, such as checking connectivity, initializing the camera, and
 
 ## Caching strategy(ies)
 
+To achieve eventual connectivity in Flutter we decided to implement a caching strategy in the scoreboard feature, this to improve performance and user experience.
+
+This specifically helps with the loading times and the offline access, as the scoreboard is fetching data from Firebase but this data is not constantly being updated, the app will have in cache the information if it has loaded before. This is specifically important when connectivity is inconsistent, for offline-first experience.
+
+In other cases it is expected to reduce network usage and Battery efficiency by avoiding the constant fetching, as accessing the server takes up high network usage which can impact performance and cause delays in mobile environments.
+
+Expected Behavior: Once the user access the scoreboard feature the app fetches all the information to be displayed in the list view.
+
+Behavior with eventual connectivity: When the user access for the first time to the scoreboard and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the top users information will be stored in cache, for when the user access offline he can still get the top users.
+
+
+```dart
+Future<void> _loadUsers() async {
+    try {
+      var querySnapshot = await FirebaseFirestore.instance
+                  .collection('users')
+                  .orderBy('points.total', descending: true)
+                  .get(GetOptions(source: Source.cache));
+      print("cargando usuario desde cache");
+      if (_isConnected)
+      {
+        querySnapshot = await FirebaseFirestore.instance
+                  .collection('users')
+                  .orderBy('points.total', descending: true)
+                  .get(GetOptions(source: Source.server));
+        print("cargando usuario desde server");
+      }
+     // ... resto del codigo ...
+```
