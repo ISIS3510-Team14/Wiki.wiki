@@ -172,7 +172,7 @@ In Flutter, the main thread, also called the UI thread, is responsible for rende
 
 In other words, multithreading is implicitly achieved using Dart's Future, async, and await constructs. These enable the execution of asynchronous tasks, such as camera initialization, capturing photos, and updating Firestore, without blocking the UI thread. Here's how multithreading is utilized in the app: 
 
-´´´
+```dart
 Future<void> _addPointsToFirestore(int newPoints) async {
   final userDoc = FirebaseFirestore.instance.collection('users').doc(userEmail);
 
@@ -200,13 +200,12 @@ Future<void> _addPointsToFirestore(int newPoints) async {
     });
   }
 }
-
 ´´´
 
 * Firestore read (get) and write (update, set) operations are inherently asynchronous due to the network latency involved.
 * These operations are performed in the background using async and await, ensuring the UI remains responsive even during database updates.
 
-´´´
+```dart
 Future<void> _checkInternetConnection() async {
   var connectivityResult = await Connectivity().checkConnectivity();
   setState(() {
@@ -215,6 +214,7 @@ Future<void> _checkInternetConnection() async {
   });
 }
 ´´´
+
 * Checking the internet connection involves querying the device's current network state, which can be slow.
 * By making this call asynchronous with await, the app doesn't block the main thread while waiting for the result.
 * The connectivity state is updated in the background, and the UI is refreshed with setState once the result is available.
