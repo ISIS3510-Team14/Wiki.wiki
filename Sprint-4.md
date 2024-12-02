@@ -7,11 +7,6 @@ In this sprint,you will continue building functionalities and BQs inyourapp and 
 
 # Value  Proposition
 
-# Micro-optimization Strategies
-
-## Before Profiling 
-
-## After profiling
 
 # Features
 
@@ -139,7 +134,16 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 ## Sprint 4 
 
-# Eventual connectivity strategy(ies)
+# Flutter
+
+## Micro-optimization Strategies
+
+### Before Profiling 
+
+### After profiling
+
+
+## Eventual connectivity strategy(ies)
 
 ### Profile view
 
@@ -162,11 +166,9 @@ The _updateConnectionStatus method is called whenever the connectivity state cha
 When users attempt to perform actions like saving their profile or logging out without an active connection, the app displays a SnackBar message notifying them of the issue. This ensures a smooth user experience by clearly explaining why the action cannot be completed.
 
 
-# Local storage strategy(ies)
+## Local storage strategy(ies)
 
-# Multi-threading strategy(ies)
-
-## Flutter 
+## Multi-threading strategy(ies)
 
 In Flutter, the main thread, also called the UI thread, is responsible for rendering the interface and handling user interactions. Long-running or blocking tasks on this thread can cause the app to freeze or become unresponsive. To avoid such issues, Flutter relies on the Dart async and await keywords, along with isolates (Dart's threading model), to perform asynchronous operations in the background without blocking the UI.
 
@@ -221,5 +223,5 @@ Future<void> _checkInternetConnection() async {
 
 Multiple operations, such as checking connectivity, initializing the camera, and updating Firestore, can occur simultaneously without interfering with each other.
 
-# Caching strategy(ies)
+## Caching strategy(ies)
 
