@@ -250,6 +250,16 @@ The red overlay in certain frames highlights shader compilation jank, with 13 fr
 
 The combination of UI thread jank, raster thread delays, and shader compilation results in visible stutters and delays in the Profile screen. This degrades the responsiveness of the application, leading to a poor user experience.
 
+_**CPU Profiling**_
+
+![Profile CPU](https://github.com/user-attachments/assets/892d2259-62be-4c5c-abc3-cd0353005bd9)
+
+The CPU Flame Chart showcases the distribution of CPU resources during the rendering of the Profile View. The chart reveals a duration of 2.8 seconds, highlighting significant activity in handling UI updates and rendering processes. Key areas of resource consumption include pointer data dispatch, widget rebuilding, layout recalculations, and painting operations.
+
+The initial portion of the chart is dominated by _dispatchPointerDataPacket and related gesture handling functions. This indicates that user interactions or pointer events are being processed. The efficient handling of these events is crucial for ensuring responsive user interactions.
+
+On the other hand, the flame chart shows substantial activity under SchedulerBinding.handleDrawFrame and subsequent widget rebuilding processes like Element.rebuild and StatefulElement.performRebuild. This signifies that the app is updating widgets dynamically, likely due to user-triggered actions or changes in the Profile View data. However, excessive rebuilding can indicate inefficiencies in the widget tree structure. However, the repeated calls to Element.rebuild suggest that the Profile View might be triggering unnecessary widget updates. Optimizing this process can reduce rebuild costs and improve performance.
+
 ----
 
 **Home View**
@@ -563,7 +573,7 @@ Wrapping the ListTile in a RepaintBoundary helps isolate its rendering from the 
 ```Dart
 child: RepaintBoundary(
   child: ListTile(
-    // ListTile content here
+    ...
   ),
 ),
 ```
