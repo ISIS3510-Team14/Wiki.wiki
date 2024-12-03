@@ -2,8 +2,21 @@
   <img src="https://github.com/user-attachments/assets/a86f06de-727b-4a93-83be-21ee35cbeee3" width="400" />
 </div>
 
+------ 
 
-In this sprint,you will continue building functionalities and BQs inyourapp and dashboard.   Moreover,   you   are   going   to   includemulti-threading/asynchronous strategies for threading/concurrencyand micro-optimization strategie
+### Flutter team:
+
+* Maria Alejandra Estrada Garcia 
+* Marilyn Stephany Joven Fonseca
+* David Cuevas Alba
+
+### Swift Team:
+
+* Ernesto José Duarte
+* Lina Gómez
+* Eduardo Herrera
+
+In this sprint, we will continue building functionalities and BQs inyourapp and dashboard.   Moreover,   we   are   going   to   includemulti-threading/asynchronous strategies for threading/concurrencyand micro-optimization strategie
 
 # Value  Proposition
 Empowering Sustainable Habits through Gamification and Accessibility
@@ -821,7 +834,7 @@ Future<void> _loadUsers() async {
 
 ## Swift
 
-#### Local storage strategy(ies)
+### Local storage strategy(ies)
 Our iOS app utilizes KeychainService for secure local storage of user data. This allows the app to access user credentials such as email, nickname, and profile picture, even when offline or not actively authenticated.
 ```swift
 struct KeychainService {
@@ -850,7 +863,7 @@ struct KeychainService {
 }
 ```
 
-#### Multi-threading strategy(ies)
+### Multi-threading strategy(ies)
 Our iOS app uses Grand Central Dispatch (GCD) and OperationQueues to handle asynchronous operations without blocking the main UI thread. This is particularly important for operations like image processing, network requests, and database updates. For example, in the request service:
 ```swift
 class RequestService {
@@ -869,7 +882,8 @@ class RequestService {
     }
 }
 ```
-#### Caching strategy(ies)
+### Caching strategy(ies)
+
 To achieve eventual connectivity in Swift we decided to implement a caching strategy in the scoreboard feature, this to improve performance and user experience.
 
 This specifically helps with the loading times and the offline access, as the scoreboard is fetching data from Firebase but this data is not constantly being updated, the app will have in cache the information if it has loaded before. This is specifically important when connectivity is inconsistent, for offline-first experience.
@@ -879,3 +893,5 @@ In other cases it is expected to reduce network usage and Battery efficiency by 
 Expected Behavior: Once the user access the scoreboard feature the app fetches all the information to be displayed in the list view.
 
 Behavior with eventual connectivity: When the user access for the first time to the scoreboard and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the top users information will be stored in cache, for when the user access offline he can still get the top users.
+
+# Ethics video
