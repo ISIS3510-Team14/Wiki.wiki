@@ -200,6 +200,8 @@ In both the Flutter and Swift versions of the app, we implemented the same event
 | **Storage Data Type**    | Key-value pairs: used for storing session tokens and user login states locally. |
 
 
+## Photos examples:
+
 ### Profile view
 
 The connectivity handling in the Profile View is designed to achieve the following:
@@ -219,6 +221,10 @@ When the profile screen initializes, the app checks the current internet connect
 The _updateConnectionStatus method is called whenever the connectivity state changes. It updates the _isConnected variable and ensures that the UI reflects the current connection status. For instance, buttons for saving the profile or logging out are disabled if the device is offline.
 
 When users attempt to perform actions like saving their profile or logging out without an active connection, the app displays a SnackBar message notifying them of the issue. This ensures a smooth user experience by clearly explaining why the action cannot be completed.
+
+![No internet](https://github.com/user-attachments/assets/91ee75ea-d401-4fc9-981d-491ec73794a8)
+
+This is what the user sees when they don't have an internet connection, the cached scoreboard is shown.
 
 # Flutter
 
