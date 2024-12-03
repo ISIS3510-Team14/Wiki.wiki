@@ -181,8 +181,7 @@ In both the Flutter and Swift versions of the app, we implemented the same event
 | ID Connectivity Scenario | 2 |
 |--------------------------|---|
 | **Event Description**    | Users attempt to update their profile information. If they are offline, a pop-up message informs them that an internet connection is required to save changes. However, if they are online during the update attempt, the app submits the changes to the server and updates the local cache for offline consistency. |
-| **System Response**      | - **When Offline:** A pop-up is displayed, notifying users that an internet connection is needed to save profile changes. Changes made offline are temporarily stored locally and flagged for submission once the device is back online.
-<br>- **When Online:** The app submits profile updates to the server and synchronizes the updated information to the local cache for offline access. |
+| **System Response**      | - **When Offline:** A pop-up is displayed, notifying users that an internet connection is needed to save profile changes. Changes made offline are temporarily stored locally and flagged for submission once the device is back online.<br>- **When Online:** The app submits profile updates to the server and synchronizes the updated information to the local cache for offline access. |
 | **Possible Antipatterns**| - **Unclear Update Behavior (Antipattern #5):** Not informing users that changes will not be saved without connectivity could lead to confusion.<br>- **Data Loss (Antipattern #4):** Failing to temporarily store unsaved changes made offline risks losing user inputs. |
 | **Caching + Retrieving Strategy** | Profile Data Synchronization for Offline Resilience: Changes made offline are queued in a temporary cache and submitted automatically once an internet connection is restored. For online updates, the server response is cached locally to ensure profile consistency during offline sessions. |
 | **Storage Type**         | Local Temporary Cache (for offline edits), Persistent Cache (for server-synced profile data) |
@@ -191,10 +190,8 @@ In both the Flutter and Swift versions of the app, we implemented the same event
 | ID Connectivity Scenario | 3 |
 |--------------------------|---|
 | **Event Description**    | Users attempt to log out of the app. If they are offline, a pop-up message informs them that logging out requires an internet connection to securely update their session status on the server. If they are online, the app logs the user out and clears session data locally. |
-| **System Response**      | - **When Offline:** A pop-up is displayed, notifying users that an internet connection is needed to log out securely.
-<br>- **When Online:** The app updates the session status on the server, clears the local session data, and redirects the user to the login screen. |
-| **Possible Antipatterns**| - **Insecure Logout (Antipattern #2):** Allowing offline logout without server synchronization could lead to inconsistent session states.
-<br>- ** Lack of Feedback (Antipattern #6):** Failing to clearly notify users about the need for connectivity during logout may cause frustration. |
+| **System Response**      | - **When Offline:** A pop-up is displayed, notifying users that an internet connection is needed to log out securely.<br>- **When Online:** The app updates the session status on the server, clears the local session data, and redirects the user to the login screen. |
+| **Possible Antipatterns**| - **Insecure Logout (Antipattern #2):** Allowing offline logout without server synchronization could lead to inconsistent session states.<br>- ** Lack of Feedback (Antipattern #6):** Failing to clearly notify users about the need for connectivity during logout may cause frustration. |
 | **Caching + Retrieving Strategy** | Secure Session Management: During online sessions, logout requests synchronize with the server, ensuring session consistency. Offline logout attempts are disallowed with clear messaging to maintain secure session states. |
 | **Storage Type**         | Local Session Data (cleared during logout) |
 | **Storage Data Type**    | Key-value pairs: used for storing session tokens and user login states locally. |
