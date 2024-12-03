@@ -234,6 +234,8 @@ This is what the user sees when they don't have an internet connection, the cach
 
 ### Before Profiling 
 
+### Micro-optimizations
+
 ### After profiling
 
 ## Local storage strategy(ies)
