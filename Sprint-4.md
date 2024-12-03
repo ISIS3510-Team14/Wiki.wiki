@@ -232,6 +232,16 @@ Memory stability is evident from the consistent horizontal lines in the graph, w
 
 This second image focuses on the performance profiling view, showcasing the application's frame rendering performance. The chart tracks frame rendering times in milliseconds (ms), with blue bars representing UI and raster times for each frame. All the frame times remain below the 16 ms threshold required to maintain a smooth 60 FPS (frames per second), indicating fluid rendering with no noticeable lag. The average FPS is displayed as 57, which, while slightly below the ideal target of 60 FPS, suggests strong performance with minimal jank (slow frames). Notably, the absence of red bars in the chart indicates that the app does not suffer from significant delays caused by jank or shader compilation, ensuring a responsive user experience. Although no specific frame is selected for detailed analysis, developers have the option to drill into timeline events to investigate individual frames for tasks like layout building or widget rebuilding, further optimizing performance if needed.
 
+_**Performance view**_
+
+![Profile Performance before](https://github.com/user-attachments/assets/8fcb44fd-0e78-4d7b-ad8c-4f46b8339273)
+
+The performance chart reveals significant jank (slow frames), with multiple red bars indicating frames exceeding the 16ms threshold for 60 FPS rendering. The average frame rate is 32 FPS, far below the desired target of 60 FPS, suggesting the app struggles with smooth rendering. This jank is primarily caused by both UI thread delays (blue bars) and raster thread delays (orange bars).
+
+The red overlay in certain frames highlights shader compilation jank, with 13 frames affected. These frames take excessive time due to the initial rendering of shaders, which happens when the app dynamically compiles graphical effects. One frame, in particular, experienced 18.5ms of shader compilation time, contributing significantly to overall jank.
+
+The combination of UI thread jank, raster thread delays, and shader compilation results in visible stutters and delays in the Profile screen. This degrades the responsiveness of the application, leading to a poor user experience.
+
 ----
 
 **Home View**
@@ -263,11 +273,129 @@ The absence of dark red bars in the chart confirms that no new shader compilatio
 
 Reducing janky frames and optimizing speed require addressing the workload of the raster thread. The processing time of the raster thread can be decreased by minimizing GPU-intensive tasks like excessive shadows, gradients, or overlapping layers (overdraw). Finding overdraw problems can be aided by tools such as the Flutter Performance Overlay. Additionally, the UI thread's effort can be reduced and the raster thread indirectly benefits from optimizing the widget tree by minimizing nesting and reusing widgets with const. Performance can also be improved by batching UI updates and making effective use of caching.
 
+------ 
+
+**Scoreboard**
+
+_**Memory view**_
+
+![image](https://github.com/user-attachments/assets/45ec7cb7-55d1-438b-bdc1-2d915e1ba0e8)
+Here we can see stable memory usage, with total memory at **92.6 MB** out of **103.1 MB**, and most allocations in the **Old Space** (91.4 MB), indicating long-lived objects. Garbage collection (GC) is efficient, with **14 collections** (4 in New Space at 2 ms latency and 10 in Old Space at 8 ms). The memory chart remains stable, with no significant spikes or leaks, and manual GC events (purple triangles) align with user interactions, such as loading user data from cache and server. Overall, memory management appears effective, though optimizing Old Space usage could further improve performance.
+
+_**Performance view**_
+
+![image](https://github.com/user-attachments/assets/bc88355d-85d2-4d01-9100-3e8241b4d84b)
+
+The Flutter DevTools performance view indicates consistently smooth rendering, with frame times holding steady below **7 ms**, well within the 16 ms threshold required for 60 FPS. This demonstrates efficient rendering and minimal performance bottlenecks, ensuring a responsive user interface. The steady frame times suggest optimized widget tree management and no noticeable jank, even during interactions or animations. Overall, the app's performance is highly stable, providing a seamless user experience without frame drops or lag.
+
+-----
+
+**Recycle View**
+
+_**Memory View**_
+
+![recyclem](https://github.com/user-attachments/assets/a2855551-86de-4e12-85e6-d8293ef60c93)
+
+Demonstrates steady memory usage of 92.6 MB, staying well within the allocated capacity of 103.1 MB. This reflects efficient resource usage without over-allocation. In the New Space, temporary objects occupy 1.2 MB with a capacity of 4.0 MB, and four garbage collection (GC) cycles occur with a latency of 2 ms, ensuring short-lived objects are cleaned quickly. Meanwhile, the Old Space, holding long-lived objects like persistent UI components, uses 91.4 MB out of 99.1 MB, with ten GC cycles at 8 ms latency.
+
+A total of 14 GC cycles (four in New Space and ten in Old Space) keep memory usage under control. The overall latency of 6 ms highlights non-intrusive and efficient cleanup. Blue circles in the chart indicate automatic GC events by Dart VM, while pink triangles represent manual snapshots for debugging. These markers show regular and consistent memory cleanup, avoiding memory bloat.
+
+The memory chart shows stable RSS (Resident Set Size), represented by the orange dashed line, and consistent allocated memory, represented by the blue dashed line. The absence of spikes confirms there are no memory leaks or unexpected allocations. This stability ensures the Recycle View runs smoothly without interruptions.
+
+_**Performance view**_
+
+![Recycle Performance before](https://github.com/user-attachments/assets/a6f2ed00-aab6-46b4-86c3-dbeb2c5c5203)
+
+The performance view for the Recycle View reveals severe jank, with almost every frame exceeding the 16ms threshold required for 60 FPS rendering. The average frame rate is a dismal 11 FPS, indicating that the app is significantly struggling to maintain smooth rendering. This level of performance would result in a highly unresponsive and laggy user experience.
+
+The majority of the frame rendering time is spent on the raster thread, as indicated by the tall orange bars. This suggests that graphical operations, such as drawing or compositing, are consuming excessive resources. These delays could be caused by inefficiencies in the graphical pipeline, such as overlapping opacities, excessive clipping, or complex shadows.
+
+Similar to the Profile View before optimization, shader compilation jank is present, with 13 frames affected and a total of 410.5ms spent on shader compilation. Shader compilation happens when graphical effects are rendered for the first time, and this delay is significant. It indicates a lack of pre-compiled shaders or overly complex visual effects in the Recycle View.
+
+Also, the blue bars indicate UI thread delays, though they are less pronounced compared to raster thread delays. However, combined with the raster issues, they contribute to the overall jank. This suggests that while widget rebuilding on the UI thread is not the primary bottleneck, inefficient rendering on the raster thread overshadows the entire process.
+
+
 ### Micro-optimization strategies
 
 **Micro-Optimization #1: Avoid Creating Unnecessary Objects in Loops**
 
-For the prfile view, to enhance performance, variables like _localData, which assign data from Firestore in the _loadUserProfile method, should be pre-initialized outside of loops or blocks. This reduces the overhead of repeatedly creating new instances during iteration, leading to more efficient memory usage and faster execution. At  the same time, to minimize redundant UI rebuilds in methods like _saveProfile or _loadUserProfile, consolidate setState calls. Grouping updates and invoking setState once ensures the widget tree rebuilds only when necessary, improving the app’s responsiveness and reducing computational load.
+For the profile view, to enhance performance, variables like _localData, which assign data from Firestore in the _loadUserProfile method, should be pre-initialized outside of loops or blocks. This reduces the overhead of repeatedly creating new instances during iteration, leading to more efficient memory usage and faster execution. At  the same time, to minimize redundant UI rebuilds in methods like _saveProfile or _loadUserProfile, consolidate setState calls. Grouping updates and invoking setState once ensures the widget tree rebuilds only when necessary, improving the app’s responsiveness and reducing computational load.
+
+This is the code before the optimization:
+
+```Dart
+Future<UserProfile> _loadUserProfile() async {
+    Map<String, dynamic>? credentials =
+        await _storageService.getUserCredentials();
+    final email = credentials?['email'] ?? 'Unknown Email';
+
+    final userDoc = await _firestore.collection('users').doc(email).get();
+    final userInfoDoc = await _firestore.collection('users_info').doc(email).get();
+
+    if (!userInfoDoc.exists) {
+      // Crear documento en caso de que no exista
+      await _firestore.collection('users_info').doc(email).set({
+        'career': '',
+        'semester': '',
+      });
+    }
+
+    final userData = userDoc.data() ?? {};
+    final userInfoData = userInfoDoc.data() ?? {};
+
+    // Guardar datos localmente
+    _localData['nickname'] = credentials?['nickname'] ?? 'Unknown User';
+    _localData['email'] = email;
+    _localData['profilePicture'] = credentials?['picture'];
+    _localData['totalPoints'] = userData['points']?['total'] ?? 0;
+    _localData['career'] = userInfoData['career'] ?? '';
+    _localData['semester'] = userInfoData['semester'] ?? '';
+
+    // Inicializar controladores con datos locales
+    _careerController.text = _localData['career'];
+    _semesterController.text = _localData['semester'];
+
+    return UserProfile(
+      nickname: _localData['nickname'],
+      email: _localData['email'],
+      profilePicture: _localData['profilePicture'],
+      totalPoints: _localData['totalPoints'],
+      career: _localData['career'],
+      semester: _localData['semester'],
+    );
+  }
+
+  Future<void> _saveProfile(String email, String? career, String? semester) async {
+    if (!_isConnected) {
+      _showNoInternetMessage();
+      return;
+    }
+
+    try {
+      await _firestore.collection('users_info').doc(email).set({
+        'career': career,
+        'semester': semester,
+      }, SetOptions(merge: true));
+
+      // Actualizar datos locales
+      setState(() {
+        _localData['career'] = career;
+        _localData['semester'] = semester;
+        _userProfile = _loadUserProfile(); // Refrescar perfil
+      });
+
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Profile updated successfully!')));
+    } catch (e) {
+      print('Failed to save profile: $e');
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Failed to update profile. Please try again.')),
+      );
+    }
+  }
+```
+
+This is after the optimization:
 
 ```Dart
 Future<UserProfile> _loadUserProfile() async {
@@ -359,29 +487,11 @@ Future<void> _saveProfile(String email, String? career, String? semester) async 
 }
 ```
 
-To optimize memory usage and reduce the overhead of creating new objects, variables such as credentials, email, userData, and userInfoData are reused. This approach eliminates unnecessary object instantiations, improving performance. Additionally, _localData and controllers like _careerController and _semesterController were updated directly, avoiding the creation of intermediate variables for these updates.
+The codes changed where, the optimized version reduces unnecessary object creation by reusing variables like userData and userInfoData and consolidating updates to _localData and controllers, leading to improved memory efficiency and execution speed. In _saveProfile, redundant calls to _loadUserProfile are replaced with direct state updates, minimizing UI rebuilds and ensuring smoother responsiveness. Firestore writes are streamlined with consolidated map updates, and cleaner logic improves readability and maintainability. Overall, the optimizations enhance performance, reduce overhead, and create a more efficient and responsive application.
+
+In other words, to optimize memory usage and reduce the overhead of creating new objects, variables such as credentials, email, userData, and userInfoData are reused. This approach eliminates unnecessary object instantiations, improving performance. Additionally, _localData and controllers like _careerController and _semesterController were updated directly, avoiding the creation of intermediate variables for these updates.
 
 To enhance UI performance, multiple setState calls in methods like _saveProfile and _loadUserProfile were consolidated into a single call. This reduces the frequency of UI rebuilds, improving the responsiveness of the application. Finally, redundant data assignments were removed to streamline operations. For instance, _careerController.text and _semesterController.text are now updated directly without relying on temporary variables. This makes the code cleaner and more efficient.
-
-### After Micro-Optmization Profiling
-
-
-### Before Micro-Optimization Profiling
-
-**Scoreboard**
-
-_**Memory view**_
-
-![image](https://github.com/user-attachments/assets/45ec7cb7-55d1-438b-bdc1-2d915e1ba0e8)
-Here we can see stable memory usage, with total memory at **92.6 MB** out of **103.1 MB**, and most allocations in the **Old Space** (91.4 MB), indicating long-lived objects. Garbage collection (GC) is efficient, with **14 collections** (4 in New Space at 2 ms latency and 10 in Old Space at 8 ms). The memory chart remains stable, with no significant spikes or leaks, and manual GC events (purple triangles) align with user interactions, such as loading user data from cache and server. Overall, memory management appears effective, though optimizing Old Space usage could further improve performance.
-
-_**Performance view**_
-
-![image](https://github.com/user-attachments/assets/bc88355d-85d2-4d01-9100-3e8241b4d84b)
-
-The Flutter DevTools performance view indicates consistently smooth rendering, with frame times holding steady below **7 ms**, well within the 16 ms threshold required for 60 FPS. This demonstrates efficient rendering and minimal performance bottlenecks, ensuring a responsive user interface. The steady frame times suggest optimized widget tree management and no noticeable jank, even during interactions or animations. Overall, the app's performance is highly stable, providing a seamless user experience without frame drops or lag.
-
-### Micro-optimization strategies
 
 **Micro-Optimization #4: Use indexed loops instead of iterator and for-each loop**
 
@@ -424,6 +534,29 @@ Main optimizations:
 - Using `SliverList` enhances scroll performance, particularly with large lists, by rendering only the visible items and reducing memory usage.
 - Reducing widget nesting helps streamline the layout, making the UI more responsive and easier to manage.
 - Optimizing space with `SliverFillRemaining` ensures that remaining space is used effectively, improving the visual layout without wasting resources.
+
+
+### After Micro-Optmization Profiling
+
+**Profile View**
+
+_**Memory view**_
+
+![Profile Memory After](https://github.com/user-attachments/assets/d87e0c16-6e16-43a6-9550-f4dfd8ec7137)
+
+After implementing the micro-optimization, the memory view demonstrates significant improvements in stability and efficient usage. The reduced frequency of garbage collection (GC) events highlights a better-managed object lifecycle, with fewer unnecessary objects being created and discarded during runtime. This not only minimizes memory fragmentation but also reduces GC overhead. The memory utilization is now consistent, as seen by the flat RSS (Resident Set Size) and allocated memory lines. These lines indicate that the app no longer suffers from spikes in memory usage, which were previously indicative of suboptimal memory allocation. Additionally, the total memory usage of 97.3 MB is well within the allocated capacity, ensuring no memory leaks or over-allocation issues.
+
+_**Performance view**_
+
+![Profile Performance After](https://github.com/user-attachments/assets/1a13e9b6-de14-43e2-b22b-c40d466bbc4f)
+
+The performance view shows a remarkable reduction in jank (represented by red bars) and shader compilation delays compared to the previous state. The average frame rate has improved significantly, resulting in a smoother and more responsive user experience. By consolidating setState calls, the app avoids triggering excessive UI rebuilds, which previously caused frame delays and increased rendering overhead. Additionally, the absence of dark red bars indicates that shader compilation, which was previously causing performance bottlenecks, has been addressed through pre-compilation or optimized GPU usage. The workload is now evenly distributed between the UI thread and Raster thread, with frame times consistently below the critical 16ms threshold. These changes ensure that animations and transitions occur seamlessly, without visible lags or dropped frames.
+
+_**CPU Profiling**_
+
+![Prodile CPU After](https://github.com/user-attachments/assets/6c479e03-aa49-43ff-a684-af2aba3ac04b)
+
+The effect of the optimizations on the Dart execution and rendering tasks of the application is reflected in the CPU profiler. Tasks like Element.rebuild take a lot less processing time, as seen by the flame chart's decreased frame build times. This suggests that needless computational effort has been reduced by eliminating the need for redundant widget rebuilds. Because of less nesting of activities and a more effective execution flow, the timeline's depth is likewise shallower. Additionally, procedures like _drawFrame and SchedulerBinding.handleDrawFrame exhibit faster and more efficient execution due to their lower duration. By avoiding the spikes that once caused slowdowns and unresponsive behavior, the total CPU resource utilization is more balanced.
 
 
 ## Eventual connectivity strategies 
