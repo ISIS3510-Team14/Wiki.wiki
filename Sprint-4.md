@@ -344,14 +344,14 @@ Future<void> _loadUsers() async {
 
 # Swift
 
-## Micro-optimization strategies
+## Micro-optimization strategy(ies)
 
-### Begore profiling
+### Before profiling
 
 ### After profiling
 
-## Local storage strategi(es)
+## Local storage strategy(ies)
 
-## Multi-threading strategi(es)
+## Multi-threading strategy(ies)
 
-## Caching strateg(ies)
+## Caching strategy(ies)
