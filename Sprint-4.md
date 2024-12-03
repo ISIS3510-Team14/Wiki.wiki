@@ -251,6 +251,17 @@ On the other hand, it shows that it performed a total of 14 garbage collection c
 
 Hence, the app demonstrates its ability to maintain stable memory usage even while handling background processes such as notification permissions and FCM token generation. This scalability ensures the app can handle additional features or higher data volumes without performance degradation. Additionally, the absence of memory spikes and consistent garbage collection latency show that the app is free from memory leaks or unnecessary object creation. As a result, users are unlikely to experience lags or crashes, contributing to a smooth and seamless user experience. 
 
+_**Performance view**_
+
+Important details about the frame rendering procedure are revealed by the Flutter DevTools' performance view of the Home screen. Two bars are used to represent each frame: orange bars for the raster thread and blue bars for the user interface thread. Red overlays represent frames that above the crucial threshold of 16 milliseconds needed for 60 frames per second performance, and these bars show how long it takes each thread to finish its job. More time spent on either thread causes jank, which makes interactions or animations stutter.
+
+![homep](https://github.com/user-attachments/assets/c3b38f5c-b0ae-4f21-ad15-1e23e189d99d)
+
+Several frames in the chart show red overlays, indicating janky frames that took longer than 16 milliseconds to render. While the blue bars (UI thread) remain relatively small in most cases, the orange bars (raster thread) display significant spikes for certain frames. This suggests that the bottleneck in performance is primarily on the raster thread, which handles GPU-intensive operations such as rendering shadows, gradients, or clipping. These spikes could be caused by expensive graphics operations or complex UI layouts.
+
+The absence of dark red bars in the chart confirms that no new shader compilations occurred during the session. This is a positive sign, as shader compilations often cause significant jank when first triggered. However, the average FPS for the session is 57, slightly below the target of 60 FPS. While this indicates stable performance overall, the janky frames reduce the smoothness of animations and user interactions, which can impact the user experience.
+
+Reducing janky frames and optimizing speed require addressing the workload of the raster thread. The processing time of the raster thread can be decreased by minimizing GPU-intensive tasks like excessive shadows, gradients, or overlapping layers (overdraw). Finding overdraw problems can be aided by tools such as the Flutter Performance Overlay. Additionally, the UI thread's effort can be reduced and the raster thread indirectly benefits from optimizing the widget tree by minimizing nesting and reusing widgets with const. Performance can also be improved by batching UI updates and making effective use of caching.
 
 ### Micro-optimization startegies
 
@@ -352,7 +363,7 @@ To optimize memory usage and reduce the overhead of creating new objects, variab
 
 To enhance UI performance, multiple setState calls in methods like _saveProfile and _loadUserProfile were consolidated into a single call. This reduces the frequency of UI rebuilds, improving the responsiveness of the application. Finally, redundant data assignments were removed to streamline operations. For instance, _careerController.text and _semesterController.text are now updated directly without relying on temporary variables. This makes the code cleaner and more efficient.
 
-### After Micro-Optmixation Profiling
+### After Micro-Optmization Profiling
 
 
 
