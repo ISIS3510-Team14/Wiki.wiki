@@ -222,6 +222,8 @@ The _updateConnectionStatus method is called whenever the connectivity state cha
 
 When users attempt to perform actions like saving their profile or logging out without an active connection, the app displays a SnackBar message notifying them of the issue. This ensures a smooth user experience by clearly explaining why the action cannot be completed.
 
+### Scoreboard
+
 ![No internet](https://github.com/user-attachments/assets/91ee75ea-d401-4fc9-981d-491ec73794a8)
 
 This is what the user sees when they don't have an internet connection, the cached scoreboard is shown.
