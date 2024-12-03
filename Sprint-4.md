@@ -344,3 +344,64 @@ Future<void> _loadUsers() async {
       }
      // ... resto del codigo ...
 ```
+
+## Swift
+
+#### Local storage strategy(ies)
+Our iOS app utilizes KeychainService for secure local storage of user data. This allows the app to access user credentials such as email, nickname, and profile picture, even when offline or not actively authenticated.
+```swift
+struct KeychainService {
+    static let keychain = Keychain(service: "com.yourapp.SustainU")
+
+    static func saveProfile(_ profile: UserProfile) {
+        do {
+            let data = try JSONEncoder().encode(profile)
+            keychain["profile"] = data.base64EncodedString()
+        } catch {
+            print("Error saving profile: \(error)")
+        }
+    }
+
+    static func loadProfile() -> UserProfile? {
+        do {
+            if let profileString = keychain["profile"],
+               let data = Data(base64Encoded: profileString) {
+                return try JSONDecoder().decode(UserProfile.self, from: data)
+            }
+        } catch {
+            print("Error loading profile: \(error)")
+        }
+        return nil
+    }
+}
+```
+
+#### Multi-threading strategy(ies)
+Our iOS app uses Grand Central Dispatch (GCD) and OperationQueues to handle asynchronous operations without blocking the main UI thread. This is particularly important for operations like image processing, network requests, and database updates. For example, in the request service:
+```swift
+class RequestService {
+    private let imageProcessingQueue = DispatchQueue(label: "com.app.imageProcessing", 
+                                                   qos: .userInitiated)
+    
+    func sendRequest(prompt: String, photoBase64: String, completion: @escaping (String?) -> Void) {
+        imageProcessingQueue.async {
+            // Heavy image processing work...
+            
+            DispatchQueue.main.async {
+                // UI updates
+                completion(result)
+            }
+        }
+    }
+}
+```
+#### Caching strategy(ies)
+To achieve eventual connectivity in Swift we decided to implement a caching strategy in the scoreboard feature, this to improve performance and user experience.
+
+This specifically helps with the loading times and the offline access, as the scoreboard is fetching data from Firebase but this data is not constantly being updated, the app will have in cache the information if it has loaded before. This is specifically important when connectivity is inconsistent, for offline-first experience.
+
+In other cases it is expected to reduce network usage and Battery efficiency by avoiding the constant fetching, as accessing the server takes up high network usage which can impact performance and cause delays in mobile environments.
+
+Expected Behavior: Once the user access the scoreboard feature the app fetches all the information to be displayed in the list view.
+
+Behavior with eventual connectivity: When the user access for the first time to the scoreboard and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the top users information will be stored in cache, for when the user access offline he can still get the top users.
