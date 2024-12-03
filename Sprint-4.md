@@ -181,8 +181,8 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 ### Type 2 - User Experience Improvement:
 
-- **How much time do users spend on the leaderboard before navigating away or closing the app?:**  
-  This is a type 2 question because it measures user engagement with the leaderboard feature, providing insights for optimizing its design and usability.
+- **How many points does a user earn after a scan event?:**  
+  This is a Type 2 business question because it directly informs the user about the points earned after a scan event, thereby improving the user experience by providing immediate feedback and engagement.
 
 - **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
   This is a type 2 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
