@@ -212,9 +212,147 @@ Following micro-optimizations applied to the map feature, there is a noticeable 
 
 ## Flutter
 
-### Before Profiling 
+### Before Micro-Optimization Profiling
 
-### After profiling
+**Profile View**
+
+_**Memory view**_
+
+A visual illustration of memory utilization over time is the memory chart which offers information about how the program uses and maintains memory. It enables developers to determine which area of the program is using memory by classifying memory usage into several portions, such as the Raster Layer, Flutter Native, and Dart Heap.
+
+Key visual elements include pink triangles, which represent manual garbage collection (GC) or snapshots taken by the developer, and blue circles, which indicate automatic garbage collection triggered by the Dart Virtual Machine (VM). The chart also features dashed lines that illustrate the Resident Set Size (RSS) and allocated memory boundaries. These boundaries provide a clear picture of the memory allocated versus the memory currently in use.
+
+![profile](https://github.com/user-attachments/assets/6478a9d3-7933-48ad-9ddc-90b71ffb7133)
+
+The image displays the memory profiling view in Flutter DevTools, highlighting an efficient memory management process. The memory usage is segmented into two key areas: new space, which handles short-lived objects with a usage of 1.2 MB (out of a 4.0 MB capacity), and old space, which stores long-lived objects, using 91.4 MB (close to its 99.1 MB capacity). The garbage collection (GC) activity shows a total of 14 collections, with minimal latencies of 6 ms for new space and 8 ms for old space, reflecting efficient cleanup processes. The blue circles on the chart represent automatic GCs triggered by the Dart VM, ensuring stability in memory usage. 
+
+Memory stability is evident from the consistent horizontal lines in the graph, with no significant spikes or drops. The Resident Set Size (RSS), shown by the dashed orange line, and the allocated memory, represented by the dashed blue line, remain steady, indicating no signs of memory leaks or excessive allocation. The pink triangles on the chart denote manual GC snapshots, which are valuable for debugging memory allocations at specific intervals. Additionally, the console logs confirm that the app is loading user data first from the cache and then from the server, aligning with the observed consistent memory activity as no significant memory spikes occur during this process.
+
+![profile2](https://github.com/user-attachments/assets/4731e529-9d0c-4da3-8cb2-2bba2dac999f)
+
+This second image focuses on the performance profiling view, showcasing the application's frame rendering performance. The chart tracks frame rendering times in milliseconds (ms), with blue bars representing UI and raster times for each frame. All the frame times remain below the 16 ms threshold required to maintain a smooth 60 FPS (frames per second), indicating fluid rendering with no noticeable lag. The average FPS is displayed as 57, which, while slightly below the ideal target of 60 FPS, suggests strong performance with minimal jank (slow frames). Notably, the absence of red bars in the chart indicates that the app does not suffer from significant delays caused by jank or shader compilation, ensuring a responsive user experience. Although no specific frame is selected for detailed analysis, developers have the option to drill into timeline events to investigate individual frames for tasks like layout building or widget rebuilding, further optimizing performance if needed.
+
+----
+
+**Home View**
+
+_**Memory view**_
+
+The total memory usage is recorded at 92.6 MB, which is well within the allocated capacity of 103.1 MB. This demonstrates that memory is being utilized efficiently without unnecessary over-allocation. The memory is divided into two main areas: New Space for short-lived objects and Old Space for long-lived objects.
+
+![homeM](https://github.com/user-attachments/assets/2f063d29-02aa-4e84-b344-d56fb859a3e0)
+
+
+The new space shows a usage of 1.2 MB out of a capacity of 4.0 MB, with four garbage collection cycles occurring during the session. The garbage collection latency is impressively low at 2 ms, ensuring that temporary objects, such as transient UI elements or lightweight computations, are promptly and efficiently cleaned up without impacting performance.
+
+However, the old space holds 91.4 MB of memory, close to its capacity of 99.1 MB. This is indicative of long-lived objects, such as UI components, background services, or cached data, being effectively managed. Ten garbage collection cycles occurred in the old space with an average latency of 8 ms, which is efficient for cleaning up persistent data structures without affecting the application's responsiveness.
+
+On the other hand, it shows that it performed a total of 14 garbage collection cycles during the profiling session, split between new and old spaces. The garbage collection latency averages around 6 ms, showcasing that memory cleanup is quick and non-intrusive. This efficiency ensures the application remains stable and responsive during user interactions.
+
+Hence, the app demonstrates its ability to maintain stable memory usage even while handling background processes such as notification permissions and FCM token generation. This scalability ensures the app can handle additional features or higher data volumes without performance degradation. Additionally, the absence of memory spikes and consistent garbage collection latency show that the app is free from memory leaks or unnecessary object creation. As a result, users are unlikely to experience lags or crashes, contributing to a smooth and seamless user experience. 
+
+
+### Micro-optimization startegies
+
+**Micro-Optimization #1: Avoid Creating Unnecessary Objects in Loops**
+
+For the prfile view, to enhance performance, variables like _localData, which assign data from Firestore in the _loadUserProfile method, should be pre-initialized outside of loops or blocks. This reduces the overhead of repeatedly creating new instances during iteration, leading to more efficient memory usage and faster execution. At  the same time, to minimize redundant UI rebuilds in methods like _saveProfile or _loadUserProfile, consolidate setState calls. Grouping updates and invoking setState once ensures the widget tree rebuilds only when necessary, improving the app’s responsiveness and reducing computational load.
+
+```Dart
+Future<UserProfile> _loadUserProfile() async {
+  // Pre-declare and reuse variables to avoid redundant object creation
+  Map<String, dynamic>? credentials = await _storageService.getUserCredentials();
+  String email = credentials?['email'] ?? 'Unknown Email';
+
+  DocumentSnapshot userDoc = await _firestore.collection('users').doc(email).get();
+  DocumentSnapshot userInfoDoc = await _firestore.collection('users_info').doc(email).get();
+
+  if (!userInfoDoc.exists) {
+    // Initialize default values only once when the document does not exist
+    await _firestore.collection('users_info').doc(email).set({
+      'career': '',
+      'semester': '',
+    });
+  }
+
+  // Consolidate data extraction
+  Map<String, dynamic> userData = userDoc.data() ?? {};
+  Map<String, dynamic> userInfoData = userInfoDoc.data() ?? {};
+
+  // Update controller values directly without creating new objects
+  _careerController.text = userInfoData['career'] ?? '';
+  _semesterController.text = userInfoData['semester'] ?? '';
+
+  // Update local data efficiently
+  _localData = {
+    'nickname': credentials?['nickname'] ?? 'Unknown User',
+    'email': email,
+    'profilePicture': credentials?['picture'],
+    'totalPoints': userData['points']?['total'] ?? 0,
+    'career': _careerController.text,
+    'semester': _semesterController.text,
+  };
+
+  // Return updated profile without redundant variables
+  return UserProfile(
+    nickname: _localData['nickname'],
+    email: _localData['email'],
+    profilePicture: _localData['profilePicture'],
+    totalPoints: _localData['totalPoints'],
+    career: _localData['career'],
+    semester: _localData['semester'],
+  );
+}
+
+Future<void> _saveProfile(String email, String? career, String? semester) async {
+  // Check for connectivity before proceeding
+  if (!_isConnected) {
+    _showNoInternetMessage();
+    return;
+  }
+
+  try {
+    // Consolidate Firestore write operation to prevent redundant object creation
+    await _firestore.collection('users_info').doc(email).set({
+      'career': career,
+      'semester': semester,
+    }, SetOptions(merge: true));
+
+    // Update local data efficiently
+    _localData['career'] = career;
+    _localData['semester'] = semester;
+
+    // Avoid redundant setState calls
+    setState(() {
+      _userProfile = Future.value(UserProfile(
+        nickname: _localData['nickname'],
+        email: _localData['email'],
+        profilePicture: _localData['profilePicture'],
+        totalPoints: _localData['totalPoints'],
+        career: _localData['career'],
+        semester: _localData['semester'],
+      ));
+    });
+
+    // Inform the user of success
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text('Profile updated successfully!')),
+    );
+  } catch (e) {
+    // Catch and handle errors
+    print('Failed to save profile: $e');
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text('Failed to update profile. Please try again.')),
+    );
+  }
+}
+```
+
+To optimize memory usage and reduce the overhead of creating new objects, variables such as credentials, email, userData, and userInfoData are reused. This approach eliminates unnecessary object instantiations, improving performance. Additionally, _localData and controllers like _careerController and _semesterController were updated directly, avoiding the creation of intermediate variables for these updates.
+
+To enhance UI performance, multiple setState calls in methods like _saveProfile and _loadUserProfile were consolidated into a single call. This reduces the frequency of UI rebuilds, improving the responsiveness of the application. Finally, redundant data assignments were removed to streamline operations. For instance, _careerController.text and _semesterController.text are now updated directly without relying on temporary variables. This makes the code cleaner and more efficient.
+
+### After Micro-Optmixation Profiling
 
 
 
