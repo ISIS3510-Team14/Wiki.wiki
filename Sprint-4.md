@@ -160,34 +160,67 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 ## Sprint 4 
 
+
 ### Type 1:
 
 - **What is the average load time for viewing and editing a user's profile?:**  
   This is a type 1 question because it focuses on identifying performance bottlenecks in profile-related actions, ensuring a smooth and responsive user experience.
 
 ### Type 2:
-- **Who has the highest score in SustainU?**: It’s type 2 because the user is going to interact with the scoreboard displayed on the app.
 
 - **How much time do users spend on the leaderboard before navigating away or closing the app?:**  
   This is a type 2 question because it measures user engagement with the leaderboard feature, providing insights for optimizing its design and usability.
 
-
 - **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
   This is a type 2 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
-
-### Type 3 - Feature Analysis (Functionality):
-- **What percentage of users provide complete personal information (career and semester) compared to those who leave these fields empty?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
-
 
 ### Type 5:
 
 - **What is the relationship between maintaining a streak and increased usage of other features, such as checking the leaderboard or recycling map?:**  
   This is a type 5 question because it combines Type 2 (user engagement analysis) and Type 3 (feature engagement evaluation) to determine if streak tracking influences broader app usage and engagement.
 
-# Eventual connectivity strategies 
 
+# Micro-optimization Strategies
+
+## Swift
+
+### Performance Improvements in the Camera Feature
+
+After implementing micro-optimizations in the camera feature, a clear reduction in CPU usage is observed. The **"before"** analysis demonstrates higher CPU load, particularly in the **CPU Total Load** and **CPU User Load**, indicating less efficient resource allocation. Following the optimizations, the **"after"** analysis reveals a notable decrease in these metrics, showcasing improved efficiency and reduced processing overhead. These optimizations result in a smoother and more responsive user experience while lowering energy consumption, critical for mobile devices.
+
+#### Before Optimization
+![WhatsApp Image 2024-12-02 at 8 12 08 PM](https://github.com/user-attachments/assets/1bb527e0-9cff-4117-8245-8de2b6792641)
+
+
+#### After Optimization
+![WhatsApp Image 2024-12-02 at 8 43 40 PM](https://github.com/user-attachments/assets/846da3be-bab4-4099-b046-f4835f367707)
+
+
+### Performance Improvements in the Map Feature
+
+Following micro-optimizations applied to the map feature, there is a noticeable reduction in CPU usage and resource consumption. In the **"before"** analysis, the map feature displayed elevated CPU load and higher energy demands, particularly in the **CPU Total Load**. The **"after"** analysis shows a significant reduction in these metrics, highlighting enhanced efficiency in rendering and interaction processes. These improvements contribute to better performance and a more energy-efficient experience for users.
+
+#### Before Profiling 
+
+![WhatsApp Image 2024-12-02 at 8 10 10 PM](https://github.com/user-attachments/assets/b163005b-4b0b-4913-8297-25e27db7760f)
+
+
+#### After profiling
+
+![WhatsApp Image 2024-12-02 at 9 00 12 PM](https://github.com/user-attachments/assets/fa3dd2e5-a7ee-4240-b851-43fc0d8b76c2)
+
+
+## Flutter
+
+### Before Profiling 
+
+### After profiling
+
+
+
+
+## Eventual connectivity strategies 
 We've implemented connectivity strategies to manage various scenarios where network availability may be intermittent or lost. The primary goal is to ensure that core functionalities remain accessible and usable, even in offline conditions, by leveraging local storage and reactive network monitoring.
-
 ### Flutter & Swift
 ---
 In both the Flutter and Swift versions of the app, we implemented the same eventual connectivity strategies to address various scenarios where network availability may be intermittent or lost. The goal is to provide a robust and seamless user experience by managing connectivity fluctuations effectively. Here are the key connectivity scenarios and design solutions for the app:
@@ -201,26 +234,6 @@ In both the Flutter and Swift versions of the app, we implemented the same event
 | **Storage Type**         | Local Device Cache (used for caching top users information retrieved from Firebase) |
 | **Storage Data Type**    | Firestore documents: data format for storing top users and other details in the local cache. |
 
-| ID Connectivity Scenario | 2 |
-|--------------------------|---|
-| **Event Description**    | Users attempt to update their profile information. If they are offline, a pop-up message informs them that an internet connection is required to save changes. However, if they are online during the update attempt, the app submits the changes to the server and updates the local cache for offline consistency. |
-| **System Response**      | - **When Offline:** A pop-up is displayed, notifying users that an internet connection is needed to save profile changes. Changes made offline are temporarily stored locally and flagged for submission once the device is back online.<br>- **When Online:** The app submits profile updates to the server and synchronizes the updated information to the local cache for offline access. |
-| **Possible Antipatterns**| - **Unclear Update Behavior (Antipattern #5):** Not informing users that changes will not be saved without connectivity could lead to confusion.<br>- **Data Loss (Antipattern #4):** Failing to temporarily store unsaved changes made offline risks losing user inputs. |
-| **Caching + Retrieving Strategy** | Profile Data Synchronization for Offline Resilience: Changes made offline are queued in a temporary cache and submitted automatically once an internet connection is restored. For online updates, the server response is cached locally to ensure profile consistency during offline sessions. |
-| **Storage Type**         | Local Temporary Cache (for offline edits), Persistent Cache (for server-synced profile data) |
-| **Storage Data Type**    | JSON objects: used for storing user profile information locally and synchronizing with the server. |
-
-| ID Connectivity Scenario | 3 |
-|--------------------------|---|
-| **Event Description**    | Users attempt to log out of the app. If they are offline, a pop-up message informs them that logging out requires an internet connection to securely update their session status on the server. If they are online, the app logs the user out and clears session data locally. |
-| **System Response**      | - **When Offline:** A pop-up is displayed, notifying users that an internet connection is needed to log out securely.<br>- **When Online:** The app updates the session status on the server, clears the local session data, and redirects the user to the login screen. |
-| **Possible Antipatterns**| - **Insecure Logout (Antipattern #2):** Allowing offline logout without server synchronization could lead to inconsistent session states.<br>- ** Lack of Feedback (Antipattern #6):** Failing to clearly notify users about the need for connectivity during logout may cause frustration. |
-| **Caching + Retrieving Strategy** | Secure Session Management: During online sessions, logout requests synchronize with the server, ensuring session consistency. Offline logout attempts are disallowed with clear messaging to maintain secure session states. |
-| **Storage Type**         | Local Session Data (cleared during logout) |
-| **Storage Data Type**    | Key-value pairs: used for storing session tokens and user login states locally. |
-
-
-## Photos examples:
 
 ### Profile view
 
@@ -242,51 +255,8 @@ The _updateConnectionStatus method is called whenever the connectivity state cha
 
 When users attempt to perform actions like saving their profile or logging out without an active connection, the app displays a SnackBar message notifying them of the issue. This ensures a smooth user experience by clearly explaining why the action cannot be completed.
 
-### Scoreboard
-
-![No internet](https://github.com/user-attachments/assets/91ee75ea-d401-4fc9-981d-491ec73794a8)
-
-This is what the user sees when they don't have an internet connection, the cached scoreboard is shown.
-
-# Flutter
-
-## Micro-optimization Strategies
-
-### Before Profiling 
-
-### Micro-optimizations
-
-### After profiling
 
 ## Local storage strategy(ies)
-
-local storage is utilized through the StorageService class, which interacts with the device's persistent storage to store and retrieve user-related data. This allows the application to access user credentials such as email, nickname, and profile picture, even when the app is offline or the user is not actively authenticated.
-
-First, the application uses the StorageService class to retrieve user credentials stored locally. This is crucial for loading the user's profile without requiring constant network requests, thus improving performance and offline usability.
-
-```dart
-Future<UserProfile> _loadUserProfile() async {
-  Map<String, dynamic>? credentials = await _storageService.getUserCredentials();
-  final email = credentials?['email'] ?? 'Unknown Email';
-
-  // Process data from Firestore and local storage
-  _localData['nickname'] = credentials?['nickname'] ?? 'Unknown User';
-  _localData['email'] = email;
-  _localData['profilePicture'] = credentials?['picture'];
-
-  return UserProfile(
-    nickname: _localData['nickname'],
-    email: _localData['email'],
-    profilePicture: _localData['profilePicture'],
-  );
-}
-```
-
-Local storage is utilized for the following reasons:
-
-* **Offline Availability:** User data remains accessible even when the user is offline.
-* **Performance Optimization:** Avoids unnecessary network calls to Firestore for frequently accessed data like nickname or email.
-* **Session Management:** Retains essential user information between app sessions, ensuring a seamless experience.
 
 ## Multi-threading strategy(ies)
 
@@ -374,75 +344,3 @@ Future<void> _loadUsers() async {
       }
      // ... resto del codigo ...
 ```
-
-# Swift
-
-## Micro-optimization strategy(ies)
-
-### Before profiling
-
-### After profiling
-
-## Local storage strategy(ies)
-Our iOS app utilizes KeychainService for secure local storage of user data. This allows the app to access user credentials such as email, nickname, and profile picture, even when offline or not actively authenticated.
-
-```swift
-struct KeychainService {
-    static let keychain = Keychain(service: "com.yourapp.SustainU")
-
-    static func saveProfile(_ profile: UserProfile) {
-        do {
-            let data = try JSONEncoder().encode(profile)
-            keychain["profile"] = data.base64EncodedString()
-        } catch {
-            print("Error saving profile: \(error)")
-        }
-    }
-
-    static func loadProfile() -> UserProfile? {
-        do {
-            if let profileString = keychain["profile"],
-               let data = Data(base64Encoded: profileString) {
-                return try JSONDecoder().decode(UserProfile.self, from: data)
-            }
-        } catch {
-            print("Error loading profile: \(error)")
-        }
-        return nil
-    }
-}
-```
-
-## Multi-threading strategy(ies)
-
-Our iOS app uses Grand Central Dispatch (GCD) and OperationQueues to handle asynchronous operations without blocking the main UI thread. This is particularly important for operations like image processing, network requests, and database updates. For example, in the request service:
-
-```swift
-class RequestService {
-    private let imageProcessingQueue = DispatchQueue(label: "com.app.imageProcessing", 
-                                                   qos: .userInitiated)
-    
-    func sendRequest(prompt: String, photoBase64: String, completion: @escaping (String?) -> Void) {
-        imageProcessingQueue.async {
-            // Heavy image processing work...
-            
-            DispatchQueue.main.async {
-                // UI updates
-                completion(result)
-            }
-        }
-    }
-}
-```
-
-## Caching strategy(ies)
-
-To achieve eventual connectivity in Swift we decided to implement a caching strategy in the scoreboard feature, this to improve performance and user experience.
-
-This specifically helps with the loading times and the offline access, as the scoreboard is fetching data from Firebase but this data is not constantly being updated, the app will have in cache the information if it has loaded before. This is specifically important when connectivity is inconsistent, for offline-first experience.
-
-In other cases it is expected to reduce network usage and Battery efficiency by avoiding the constant fetching, as accessing the server takes up high network usage which can impact performance and cause delays in mobile environments.
-
-Expected Behavior: Once the user access the scoreboard feature the app fetches all the information to be displayed in the list view.
-
-Behavior with eventual connectivity: When the user access for the first time to the scoreboard and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the top users information will be stored in cache, for when the user access offline he can still get the top users.
