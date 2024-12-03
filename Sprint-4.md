@@ -895,3 +895,5 @@ Expected Behavior: Once the user access the scoreboard feature the app fetches a
 Behavior with eventual connectivity: When the user access for the first time to the scoreboard and has no connection to internet a pop-up will be displayed saying that should be connected to access for the first time when data should be fetched from Firebase. If the user access this feature for the first time with connectivity, all the top users information will be stored in cache, for when the user access offline he can still get the top users.
 
 # Ethics video
+
+https://youtu.be/7Tkk10v60ZU
