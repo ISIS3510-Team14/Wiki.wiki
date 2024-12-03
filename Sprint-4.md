@@ -354,6 +354,34 @@ Future<void> _loadUsers() async {
 ### After profiling
 
 ## Local storage strategy(ies)
+Our iOS app utilizes KeychainService for secure local storage of user data. This allows the app to access user credentials such as email, nickname, and profile picture, even when offline or not actively authenticated.
+
+```
+struct KeychainService {
+    static let keychain = Keychain(service: "com.yourapp.SustainU")
+
+    static func saveProfile(_ profile: UserProfile) {
+        do {
+            let data = try JSONEncoder().encode(profile)
+            keychain["profile"] = data.base64EncodedString()
+        } catch {
+            print("Error saving profile: \(error)")
+        }
+    }
+
+    static func loadProfile() -> UserProfile? {
+        do {
+            if let profileString = keychain["profile"],
+               let data = Data(base64Encoded: profileString) {
+                return try JSONDecoder().decode(UserProfile.self, from: data)
+            }
+        } catch {
+            print("Error loading profile: \(error)")
+        }
+        return nil
+    }
+}
+```
 
 ## Multi-threading strategy(ies)
 
