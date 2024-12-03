@@ -356,7 +356,7 @@ Future<void> _loadUsers() async {
 ## Local storage strategy(ies)
 Our iOS app utilizes KeychainService for secure local storage of user data. This allows the app to access user credentials such as email, nickname, and profile picture, even when offline or not actively authenticated.
 
-```
+```swift
 struct KeychainService {
     static let keychain = Keychain(service: "com.yourapp.SustainU")
 
