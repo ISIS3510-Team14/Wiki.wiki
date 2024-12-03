@@ -372,6 +372,15 @@ To enhance UI performance, multiple setState calls in methods like _saveProfile 
 
 _**Memory view**_
 
+![image](https://github.com/user-attachments/assets/45ec7cb7-55d1-438b-bdc1-2d915e1ba0e8)
+Here we can see stable memory usage, with total memory at **92.6 MB** out of **103.1 MB**, and most allocations in the **Old Space** (91.4 MB), indicating long-lived objects. Garbage collection (GC) is efficient, with **14 collections** (4 in New Space at 2 ms latency and 10 in Old Space at 8 ms). The memory chart remains stable, with no significant spikes or leaks, and manual GC events (purple triangles) align with user interactions, such as loading user data from cache and server. Overall, memory management appears effective, though optimizing Old Space usage could further improve performance.
+
+_**Performance view**_
+
+![image](https://github.com/user-attachments/assets/bc88355d-85d2-4d01-9100-3e8241b4d84b)
+
+The Flutter DevTools performance view indicates consistently smooth rendering, with frame times holding steady below **7 ms**, well within the 16 ms threshold required for 60 FPS. This demonstrates efficient rendering and minimal performance bottlenecks, ensuring a responsive user interface. The steady frame times suggest optimized widget tree management and no noticeable jank, even during interactions or animations. Overall, the app's performance is highly stable, providing a seamless user experience without frame drops or lag.
+
 ### Micro-optimization strategies
 
 **Micro-Optimization #4: Use indexed loops instead of iterator and for-each loop**
