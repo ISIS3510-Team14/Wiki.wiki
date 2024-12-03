@@ -562,6 +562,19 @@ _**CPU Profiling**_
 
 The effect of the optimizations on the Dart execution and rendering tasks of the application is reflected in the CPU profiler. Tasks like Element.rebuild take a lot less processing time, as seen by the flame chart's decreased frame build times. This suggests that needless computational effort has been reduced by eliminating the need for redundant widget rebuilds. Because of less nesting of activities and a more effective execution flow, the timeline's depth is likewise shallower. Additionally, procedures like _drawFrame and SchedulerBinding.handleDrawFrame exhibit faster and more efficient execution due to their lower duration. By avoiding the spikes that once caused slowdowns and unresponsive behavior, the total CPU resource utilization is more balanced.
 
+**Scoreboard**
+
+_**Memory view**_
+
+![image](https://github.com/user-attachments/assets/eaa1ed81-3d9a-4495-b806-1aae0a3e08e2)
+
+The Flutter DevTools memory inspector shows a stable pattern, with most memory allocated to long-lived objects. Garbage collection remains efficient, with consistent behavior and no significant changes in latency or frequency. A recent micro-optimization was implemented, but it did not noticeably affect memory usage or allocation patterns. While the app’s memory management is already reliable, the minimal impact of the optimization suggests that more substantial adjustments might be needed to achieve further improvements.
+
+_**Performance view**_
+
+![image](https://github.com/user-attachments/assets/1b61a79a-1aca-4b8c-ab86-f69c43f72900)
+
+The Flutter DevTools performance view shows consistently smooth rendering, with frame times well below the threshold needed for smooth performance. This reflects efficient rendering and minimal bottlenecks, ensuring a responsive and fluid user interface. The stable frame times suggest well-optimized widget tree management and no noticeable jank, even during complex interactions or animations. Overall, the app's performance remains highly stable, providing a seamless experience without interruptions or delays. Despite implementing a micro-optimization, it had little effect on performance, indicating that further improvements may require more substantial changes.
 
 ## Eventual connectivity strategies 
 We've implemented connectivity strategies to manage various scenarios where network availability may be intermittent or lost. The primary goal is to ensure that core functionalities remain accessible and usable, even in offline conditions, by leveraging local storage and reactive network monitoring.
