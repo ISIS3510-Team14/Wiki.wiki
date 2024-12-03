@@ -393,4 +393,24 @@ struct KeychainService {
 
 ## Multi-threading strategy(ies)
 
+Our iOS app uses Grand Central Dispatch (GCD) and OperationQueues to handle asynchronous operations without blocking the main UI thread. This is particularly important for operations like image processing, network requests, and database updates. For example, in the request service:
+
+```swift
+class RequestService {
+    private let imageProcessingQueue = DispatchQueue(label: "com.app.imageProcessing", 
+                                                   qos: .userInitiated)
+    
+    func sendRequest(prompt: String, photoBase64: String, completion: @escaping (String?) -> Void) {
+        imageProcessingQueue.async {
+            // Heavy image processing work...
+            
+            DispatchQueue.main.async {
+                // UI updates
+                completion(result)
+            }
+        }
+    }
+}
+```
+
 ## Caching strategy(ies)
