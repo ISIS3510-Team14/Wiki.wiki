@@ -160,12 +160,29 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 ## Sprint 4 
 
-### Type 3 - Feature Analysis (Functionality):
-- **What percentage of users provide complete personal information (career and semester) compared to those who leave these fields empty?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
+### Type 1:
+
+- **What is the average load time for viewing and editing a user's profile?:**  
+  This is a type 1 question because it focuses on identifying performance bottlenecks in profile-related actions, ensuring a smooth and responsive user experience.
 
 ### Type 2:
 - **Who has the highest score in SustainU?**: It’s type 2 because the user is going to interact with the scoreboard displayed on the app.
 
+- **How much time do users spend on the leaderboard before navigating away or closing the app?:**  
+  This is a type 2 question because it measures user engagement with the leaderboard feature, providing insights for optimizing its design and usability.
+
+
+- **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
+  This is a type 2 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
+
+### Type 3 - Feature Analysis (Functionality):
+- **What percentage of users provide complete personal information (career and semester) compared to those who leave these fields empty?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
+
+
+### Type 5:
+
+- **What is the relationship between maintaining a streak and increased usage of other features, such as checking the leaderboard or recycling map?:**  
+  This is a type 5 question because it combines Type 2 (user engagement analysis) and Type 3 (feature engagement evaluation) to determine if streak tracking influences broader app usage and engagement.
 
 # Eventual connectivity strategies 
 
