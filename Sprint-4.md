@@ -208,6 +208,34 @@ When users attempt to perform actions like saving their profile or logging out w
 
 ## Local storage strategy(ies)
 
+local storage is utilized through the StorageService class, which interacts with the device's persistent storage to store and retrieve user-related data. This allows the application to access user credentials such as email, nickname, and profile picture, even when the app is offline or the user is not actively authenticated.
+
+First, the application uses the StorageService class to retrieve user credentials stored locally. This is crucial for loading the user's profile without requiring constant network requests, thus improving performance and offline usability.
+
+```dart
+Future<UserProfile> _loadUserProfile() async {
+  Map<String, dynamic>? credentials = await _storageService.getUserCredentials();
+  final email = credentials?['email'] ?? 'Unknown Email';
+
+  // Process data from Firestore and local storage
+  _localData['nickname'] = credentials?['nickname'] ?? 'Unknown User';
+  _localData['email'] = email;
+  _localData['profilePicture'] = credentials?['picture'];
+
+  return UserProfile(
+    nickname: _localData['nickname'],
+    email: _localData['email'],
+    profilePicture: _localData['profilePicture'],
+  );
+}
+```
+
+Local storage is utilized for the following reasons:
+
+* **Offline Availability:** User data remains accessible even when the user is offline.
+* **Performance Optimization:** Avoids unnecessary network calls to Firestore for frequently accessed data like nickname or email.
+* **Session Management:** Retains essential user information between app sessions, ensuring a seamless experience.
+
 ## Multi-threading strategy(ies)
 
 In Flutter, the main thread, also called the UI thread, is responsible for rendering the interface and handling user interactions. Long-running or blocking tasks on this thread can cause the app to freeze or become unresponsive. To avoid such issues, Flutter relies on the Dart async and await keywords, along with isolates (Dart's threading model), to perform asynchronous operations in the background without blocking the UI.
@@ -294,3 +322,5 @@ Future<void> _loadUsers() async {
       }
      // ... resto del codigo ...
 ```
+
+# Swift
