@@ -174,6 +174,10 @@ This is a type 4 question because it focuses on understanding recycling patterns
 - **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
   This is a type 2 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
 
+- **How many days and which days has the user recycled?**
+This is type 2 because it is displayed on the home sceen and history view as part of the streak to motivate the user to use more the app.
+
+
 ### Type 3 - Feature Analysis (Functionality):
 
 - **What percentage of users provide complete personal information (career and semester) compared to those who leave fields empty, and how can this insight guide improvements to the profile completion process?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
@@ -317,6 +321,19 @@ The majority of the frame rendering time is spent on the raster thread, as indic
 Similar to the Profile View before optimization, shader compilation jank is present, with 13 frames affected and a total of 410.5ms spent on shader compilation. Shader compilation happens when graphical effects are rendered for the first time, and this delay is significant. It indicates a lack of pre-compiled shaders or overly complex visual effects in the Recycle View.
 
 Also, the blue bars indicate UI thread delays, though they are less pronounced compared to raster thread delays. However, combined with the raster issues, they contribute to the overall jank. This suggests that while widget rebuilding on the UI thread is not the primary bottleneck, inefficient rendering on the raster thread overshadows the entire process.
+
+----
+
+**Map View**
+![ca28a538-6212-4049-a153-17dfaa1017d4](https://github.com/user-attachments/assets/5d358d7e-35d6-4f9f-ac65-f07d982ea11c)
+
+The Map View shows clear signs of jank. The build phase is the longest UI phase in this frame, taking 123.6ms, which exceeds the 16ms frame budget needed for smooth 60 FPS animations. Additionally, the raster phase is also problematic, consuming 312.8ms, indicating inefficiencies in rendering. Widgets such as ListTile, Image, and Text are identified as the most frequently rebuilt widgets in this frame. The repeated rebuilding of these elements significantly contributes to the jank.
+
+![6334b538-e00a-470c-a1ea-0759e06272c2](https://github.com/user-attachments/assets/d3fc0deb-004a-43cd-96b9-b4e253452097)
+
+The performance overlay analysis shows high raster and UI times. In the top graph, raster times peak at 32.6ms per frame on average, indicating significant time spent on painting operations such as rendering images and other visual elements. In the bottom graph, the UI phase shows average times of 81.6ms per frame, highlighting expensive rebuild operations in widgets like ListView, Image, Text, and GestureDetector, especially within the draggable list. The high rebuild count—approximately 10 rebuilds per frame—adds to the performance issues.
+
+High raster times indicate inefficiencies in rendering operations, particularly for painting visual elements such as images or shadows. The build phase also reveals expensive UI operations due to frequent widget rebuilds, especially in commonly used widgets such as ListTile, Image, and Text. With 10 rebuilds per frame, performance degradation is evident.
 
 
 ### Micro-optimization strategies
@@ -540,6 +557,61 @@ Main optimizations:
 - Optimizing space with `SliverFillRemaining` ensures that remaining space is used effectively, improving the visual layout without wasting resources.
 
 
+**Micro-Optimization #8: Outside of ListTile**
+
+Wrapping the ListTile in a RepaintBoundary helps isolate its rendering from the parent and sibling widgets. This ensures that when the ListTile updates, it does not trigger unnecessary repaints of the entire widget tree. This is particularly useful in lists or complex layouts where each widget may need independent updates.
+```Dart
+child: RepaintBoundary(
+  child: ListTile(
+    // ListTile content here
+  ),
+),
+```
+
+**Micro-Optimization #9: Reducing Widget Nesting in subtitle**
+Deeply nested widget trees can increase the cost of layout and rebuild operations. Instead of using a Column with multiple child widgets, we can simplify it with Text.rich, which allows combining multiple text styles in a single widget. This reduces the layout complexity and improves performance.
+
+From this:
+```Dart
+subtitle: Column(
+  crossAxisAlignment: CrossAxisAlignment.start,
+  children: [
+    Text(point.description),
+    const SizedBox(height: 5),
+    GestureDetector(
+      onTap: () {},
+      child: const Text(
+        "Recyclables and Organic",
+        style: TextStyle(
+          color: Color.fromRGBO(17, 144, 198, 1),
+          fontWeight: FontWeight.bold,
+        ),
+      ),
+    ),
+  ],
+),
+```
+To this:
+```Dart
+subtitle: Text.rich(
+  TextSpan(
+    children: [
+      TextSpan(
+        text: "${point.description}\n",
+        style: DefaultTextStyle.of(context).style,
+      ),
+      TextSpan(
+        text: "Recyclables and Organic",
+        style: const TextStyle(
+          color: Color.fromRGBO(17, 144, 198, 1),
+          fontWeight: FontWeight.bold,
+        ),
+      ),
+    ],
+  ),
+),
+
+```
 ### After Micro-Optmization Profiling
 
 **Profile View**
@@ -575,6 +647,14 @@ _**Performance view**_
 ![image](https://github.com/user-attachments/assets/1b61a79a-1aca-4b8c-ab86-f69c43f72900)
 
 The Flutter DevTools performance view shows consistently smooth rendering, with frame times well below the threshold needed for smooth performance. This reflects efficient rendering and minimal bottlenecks, ensuring a responsive and fluid user interface. The stable frame times suggest well-optimized widget tree management and no noticeable jank, even during complex interactions or animations. Overall, the app's performance remains highly stable, providing a seamless experience without interruptions or delays. Despite implementing a micro-optimization, it had little effect on performance, indicating that further improvements may require more substantial changes.
+
+**Map View**
+
+_**Frame analysis view**_
+![ee6de4ca-c099-4140-959b-398def6722ff](https://github.com/user-attachments/assets/f2b2407a-66c2-4918-999f-dace6464d648)
+The updated analysis of frame 2571 shows significant improvements in performance due to the applied optimizations, including the use of RepaintBoundary, reducing widget nesting, and precaching images. Build time has decreased to 23.7ms, and raster time is now 48.7ms, a substantial reduction compared to the earlier analysis where rasterization exceeded 200ms. The number of rebuilds for critical widgets like ListTile, Image, and Text has also dropped to 2 per frame, compared to 10 before, reflecting the effectiveness of simplifying widget hierarchies and isolating repaint operations. While Canvas.saveLayer() is still invoked, its impact has been mitigated, with the painting phase now being the primary contributor at 79.7ms. These results demonstrate that the optimizations have successfully reduced both UI and raster jank, improving the app’s responsiveness. Further improvements can focus on optimizing paint operations and exploring lazy loading for larger lists to enhance performance even further.
+
+After the whole optimizations on the map feature, 
 
 ## Eventual connectivity strategies 
 We've implemented connectivity strategies to manage various scenarios where network availability may be intermittent or lost. The primary goal is to ensure that core functionalities remain accessible and usable, even in offline conditions, by leveraging local storage and reactive network monitoring.
@@ -612,8 +692,35 @@ The _updateConnectionStatus method is called whenever the connectivity state cha
 
 When users attempt to perform actions like saving their profile or logging out without an active connection, the app displays a SnackBar message notifying them of the issue. This ensures a smooth user experience by clearly explaining why the action cannot be completed.
 
+### History view
+![83f12a4d-98e5-483e-9ed5-68c1f684b93b](https://github.com/user-attachments/assets/a80a6a4f-7841-47fb-be5e-e6c3ff626e42)
+
+For the eventual connectivity in the history view, the corresponding connection was checked and if there is no connection the shown image lets the user know there is no connection, but from the local data, the days of the month where the user has recycled should be shown.
 
 ## Local storage strategy(ies)
+
+ SQLite for storing history data was the approach used to ensure seamless functionality and data availability in mobile applications. This strategy combines local storage for offline access with remote synchronization using Firestore, providing a resilient and user-friendly experience. By structuring the local SQLite database with a table specifically for history data (e.g., with columns like id for unique identification and date for recording timestamps), the app ensures quick, queryable access to user data, even when network connectivity is unavailable. Firestore acts as the single source of truth, syncing the latest updates to the SQLite database when the app is online, thereby maintaining data consistency across sessions. This approach not only enhances performance by reducing network dependency but also supports robust error handling, enabling users to interact with their history data reliably in all conditions.
+
+The database was initialized as:
+```Dart
+Future<Database> _initDatabase() async {
+    final databasesPath = await getDatabasesPath();
+    final dbPath = join(databasesPath, 'app_data.db');
+
+    return await openDatabase(
+      dbPath,
+      version: 1,
+      onCreate: (db, version) {
+        db.execute('''
+        CREATE TABLE history (
+          id INTEGER PRIMARY KEY AUTOINCREMENT,
+          date TEXT NOT NULL
+        )
+      ''');
+      },
+    );
+  }
+```
 
 ## Multi-threading strategy(ies)
 
