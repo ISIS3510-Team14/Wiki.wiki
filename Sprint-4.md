@@ -160,6 +160,9 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 ## Sprint 4 
 
+### Type 3 - Feature Analysis (Functionality):
+- **What percentage of users provide complete personal information (career and semester) compared to those who leave these fields empty?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
+
 
 # Eventual connectivity strategies 
 
