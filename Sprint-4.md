@@ -263,7 +263,7 @@ The absence of dark red bars in the chart confirms that no new shader compilatio
 
 Reducing janky frames and optimizing speed require addressing the workload of the raster thread. The processing time of the raster thread can be decreased by minimizing GPU-intensive tasks like excessive shadows, gradients, or overlapping layers (overdraw). Finding overdraw problems can be aided by tools such as the Flutter Performance Overlay. Additionally, the UI thread's effort can be reduced and the raster thread indirectly benefits from optimizing the widget tree by minimizing nesting and reusing widgets with const. Performance can also be improved by batching UI updates and making effective use of caching.
 
-### Micro-optimization startegies
+### Micro-optimization strategies
 
 **Micro-Optimization #1: Avoid Creating Unnecessary Objects in Loops**
 
@@ -366,6 +366,55 @@ To enhance UI performance, multiple setState calls in methods like _saveProfile 
 ### After Micro-Optmization Profiling
 
 
+### Before Micro-Optimization Profiling
+
+**Scoreboard**
+
+_**Memory view**_
+
+### Micro-optimization strategies
+
+**Micro-Optimization #4: Use indexed loops instead of iterator and for-each loop**
+
+This optimization can provide a slight performance improvement, especially when working with large datasets, as it:
+
+- Avoids the creation of iterators
+- Reduces the overhead of higher-order functions
+- Accesses elements directly by index
+
+**Code before:**
+```Dart
+filteredUsers = users
+            .where((user) =>
+                user.name.toLowerCase().contains(query.toLowerCase()))
+            .toList();
+
+```
+**Code after**
+```Dart
+List<User> filtered = [];
+        String lowercaseQuery = query.toLowerCase();
+        
+        // Bucle indexado en lugar de where
+        for (int i = 0; i < users.length; i++) {
+          if (users[i].name.toLowerCase().contains(lowercaseQuery)) {
+            filtered.add(users[i]);
+          }
+        }
+        filteredUsers = filtered;
+
+```
+
+However, it is important to note that in this specific case, given the relatively small size of the data being handled, the performance improvement might be minimal.
+
+**Micro-Optimization #7: Use relative layouts or constraint layouts instead nested linear layouts**
+Main optimizations:
+
+- Replacing `SingleChildScrollView` + `Column` with `CustomScrollView` improves scroll performance by allowing for more efficient handling of large, scrollable content.
+- Removing unnecessary `Expanded` reduces layout complexity and overhead, leading to a simpler and more efficient rendering process.
+- Using `SliverList` enhances scroll performance, particularly with large lists, by rendering only the visible items and reducing memory usage.
+- Reducing widget nesting helps streamline the layout, making the UI more responsive and easier to manage.
+- Optimizing space with `SliverFillRemaining` ensures that remaining space is used effectively, improving the visual layout without wasting resources.
 
 
 ## Eventual connectivity strategies 
