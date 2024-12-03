@@ -138,13 +138,13 @@ This is a type 4 question because it focuses on understanding recycling patterns
 
 ## Sprint 3
 
-### Type 2:
+### Type 2 - User Experience Improvement:
 
 - **What are the closest recycling points?:** It’s type 2 because the user is going to interact with the map displayed on the app.
 
 - **How effective is the ‘Daily Reminder to Recycle’ notification in encouraging users to login within the same day?**: This is a type 2 question because it measures user interaction with the daily notification by tracking how many users log a recycling activity after receiving it. The data helps optimize notification timing to maximize engagement,  and the notifications are shown to the user.
 
-### Type 3:
+### Type 3 - Feature Analysis (Functionality):
 
 - **How frequently do users return to the app within 24 hours of their last login?:** This is a type 3 question because it focuses on understanding user engagement with the app's core functionality. By analyzing this return frequency, the business can gauge the app's ability to retain users and make data-driven decisions on features or improvements that may increase user retention and re-engagement.
 
@@ -153,7 +153,7 @@ This is a type 4 question because it focuses on understanding recycling patterns
 - **How frequently do users choose to classify their garbage through the scan feature versus consulting the recycle information section?:** This is a Type 3 question because it helps analyze user preferences and engagement with the app's core functionalities. By understanding the proportion of users who prefer the scan feature over the recycle information section, the app team can assess the value of each feature and explore potential enhancements based on user behavior.
 
 
-### Type 5:
+### Type 5 (*) Multi-type:
 
 - **What recycling information should we add or update based on user engagement data to different trash types to make the information more effective?**: This is a Type 5 question, combining Type 3 (New or updated features) and Type 4 (Benefits from data). It focuses on analyzing user engagement data to identify which recycling information tips is the most effective and which need improvement, guiding updates or additions to enhance the feature's educational impact.
 
@@ -161,12 +161,12 @@ This is a type 4 question because it focuses on understanding recycling patterns
 ## Sprint 4 
 
 
-### Type 1:
+### Type 1 - App Telemetry (Performance):
 
 - **What is the average load time for viewing and editing a user's profile?:**  
   This is a type 1 question because it focuses on identifying performance bottlenecks in profile-related actions, ensuring a smooth and responsive user experience.
 
-### Type 2:
+### Type 2 - User Experience Improvement:
 
 - **How much time do users spend on the leaderboard before navigating away or closing the app?:**  
   This is a type 2 question because it measures user engagement with the leaderboard feature, providing insights for optimizing its design and usability.
@@ -174,7 +174,11 @@ This is a type 4 question because it focuses on understanding recycling patterns
 - **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
   This is a type 2 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
 
-### Type 5:
+### Type 3 - Feature Analysis (Functionality):
+
+- **What percentage of users provide complete personal information (career and semester) compared to those who leave fields empty, and how can this insight guide improvements to the profile completion process?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
+
+### Type 5 (*) Multi-type:
 
 - **What is the relationship between maintaining a streak and increased usage of other features, such as checking the leaderboard or recycling map?:**  
   This is a type 5 question because it combines Type 2 (user engagement analysis) and Type 3 (feature engagement evaluation) to determine if streak tracking influences broader app usage and engagement.
