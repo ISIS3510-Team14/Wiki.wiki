@@ -193,7 +193,7 @@ It’s type 2 because the user is going to interact with the scoreboard displaye
 ### Type 3 - Feature Analysis (Functionality):
 
 - **How much personal information do users provide (if they fill in their career, semester, or leave it blank)?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface and it helps decide on features related to user data collection and privacy.
-### Type 4 
+### Type 4 - data derived insights
 
 - **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
   This is a type 4 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
