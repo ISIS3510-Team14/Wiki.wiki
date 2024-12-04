@@ -184,9 +184,6 @@ This is a type 4 question because it focuses on understanding recycling patterns
 - **How many points does a user earn after a scan event?:**  
   This is a Type 2 business question because it directly informs the user about the points earned after a scan event, thereby improving the user experience by providing immediate feedback and engagement.
 
-- **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
-  This is a type 2 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
-
 - **How many days and which days has the user recycled?**
 This is type 2 because it is displayed on the home sceen and history view as part of the streak to motivate the user to use more the app.
 
@@ -196,6 +193,10 @@ It’s type 2 because the user is going to interact with the scoreboard displaye
 ### Type 3 - Feature Analysis (Functionality):
 
 - **How much personal information do users provide (if they fill in their career, semester, or leave it blank)?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface and it helps decide on features related to user data collection and privacy.
+### Type 4 
+
+- **What percentage of users actively maintain their streak by logging recycling activities for at least seven consecutive days?:**  
+  This is a type 4 question because it evaluates how well the streak feature motivates users to engage consistently, helping to enhance its effectiveness.
 
 ### Type 5 (*) Multi-type:
 
