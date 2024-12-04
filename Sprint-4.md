@@ -187,6 +187,9 @@ This is a type 4 question because it focuses on understanding recycling patterns
 - **How many days and which days has the user recycled?**
 This is type 2 because it is displayed on the home sceen and history view as part of the streak to motivate the user to use more the app.
 
+- **How many consecutive days has a user maintained their streak?**  
+This is a Type 2 business question because it directly informs the user about the number of consecutive days they’ve maintained their streak, providing immediate feedback on their engagement. This visibility helps motivate the user to keep up their sustainable habits, as they can track their progress visually in the app.
+
 - **Who has the highest score in SustainU?**
 It’s type 2 because the user is going to interact with the scoreboard displayed on the app.
 
