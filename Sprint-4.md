@@ -16,7 +16,7 @@
 * Lina Gómez
 * Eduardo Herrera
 
-In this sprint, we will continue building functionalities and BQs inyourapp and dashboard.   Moreover,   we   are   going   to   includemulti-threading/asynchronous strategies for threading/concurrencyand micro-optimization strategie
+In this sprint, we will continue building functionalities and BQs inyourapp and dashboard.   Moreover,   we   are   going   to   includemulti-threading/asynchronous strategies for threading/concurrencyand micro-optimization strategies.
 
 # Value  Proposition
 Empowering Sustainable Habits through Gamification and Accessibility
