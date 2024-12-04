@@ -195,7 +195,7 @@ It’s type 2 because the user is going to interact with the scoreboard displaye
 
 ### Type 3 - Feature Analysis (Functionality):
 
-- **What percentage of users provide complete personal information (career and semester) compared to those who leave fields empty, and how can this insight guide improvements to the profile completion process?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
+- **What percentage of users provide complete personal information (career and semester) compared to those who leave fields empty?**: This is a Type 3 question because it helps evaluate and optimize the feature by analyzing user behavior, potentially leading to changes in the profile interface or data collection strategy.
 
 ### Type 5 (*) Multi-type:
 
