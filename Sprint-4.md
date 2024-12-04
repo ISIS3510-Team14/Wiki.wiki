@@ -372,74 +372,131 @@ This is the code before the optimization:
 
 ```Dart
 Future<UserProfile> _loadUserProfile() async {
-    Map<String, dynamic>? credentials =
-        await _storageService.getUserCredentials();
-    final email = credentials?['email'] ?? 'Unknown Email';
+  // Obtener las credenciales del usuario repetidamente
+  Map<String, dynamic>? credentials = await _storageService.getUserCredentials();
+  String email = credentials?['email'] ?? 'Unknown Email';
 
-    final userDoc = await _firestore.collection('users').doc(email).get();
-    final userInfoDoc = await _firestore.collection('users_info').doc(email).get();
+  // Obtener los documentos de Firestore sin consolidar operaciones
+  DocumentSnapshot userDoc = await _firestore.collection('users').doc(email).get();
+  DocumentSnapshot userInfoDoc = await _firestore.collection('users_info').doc(email).get();
 
-    if (!userInfoDoc.exists) {
-      // Crear documento en caso de que no exista
-      await _firestore.collection('users_info').doc(email).set({
-        'career': '',
-        'semester': '',
-      });
-    }
+  // Verificar si el documento existe y crear objetos nuevos para manejarlo
+  if (!userInfoDoc.exists) {
+    Map<String, String> defaultData = {
+      'career': '',
+      'semester': '',
+    };
+    await _firestore.collection('users_info').doc(email).set(defaultData);
+  }
 
-    final userData = userDoc.data() ?? {};
-    final userInfoData = userInfoDoc.data() ?? {};
+  // Crear un nuevo mapa por cada acceso de datos
+  Map<String, dynamic> userData = {};
+  userData.addAll(userDoc.data() ?? {});
 
-    // Guardar datos localmente
-    _localData['nickname'] = credentials?['nickname'] ?? 'Unknown User';
-    _localData['email'] = email;
-    _localData['profilePicture'] = credentials?['picture'];
-    _localData['totalPoints'] = userData['points']?['total'] ?? 0;
-    _localData['career'] = userInfoData['career'] ?? '';
-    _localData['semester'] = userInfoData['semester'] ?? '';
+  Map<String, dynamic> userInfoData = {};
+  userInfoData.addAll(userInfoDoc.data() ?? {});
 
-    // Inicializar controladores con datos locales
-    _careerController.text = _localData['career'];
-    _semesterController.text = _localData['semester'];
+  // Repetidamente crear objetos de tipo `String` para asignar valores
+  String career = '';
+  String semester = '';
 
-    return UserProfile(
-      nickname: _localData['nickname'],
-      email: _localData['email'],
-      profilePicture: _localData['profilePicture'],
-      totalPoints: _localData['totalPoints'],
-      career: _localData['career'],
-      semester: _localData['semester'],
+  if (userInfoData.containsKey('career')) {
+    career = userInfoData['career'] ?? '';
+  }
+
+  if (userInfoData.containsKey('semester')) {
+    semester = userInfoData['semester'] ?? '';
+  }
+
+  // Actualizar controladores de texto usando variables separadas
+  _careerController.text = career;
+  _semesterController.text = semester;
+
+  // Crear un objeto nuevo en cada asignación del local data. 
+  Map<String, dynamic> localData = {};
+  localData['nickname'] = credentials?['nickname'] ?? 'Unknown User';
+  localData['email'] = email;
+  localData['profilePicture'] = credentials?['picture'];
+  localData['totalPoints'] = userData.containsKey('points') ? userData['points']?['total'] ?? 0 : 0;
+  localData['career'] = career;
+  localData['semester'] = semester;
+
+  // Repetir llamadas para crear nuevos objetos en lugar de reutilizarlos
+  String nickname = localData['nickname'] ?? 'Unknown User';
+  String profilePicture = localData['profilePicture'] ?? '';
+
+  // Crear y retornar el perfil con nuevas referencias, por cada vez que entra. 
+  return UserProfile(
+    nickname: nickname,
+    email: localData['email'],
+    profilePicture: profilePicture,
+    totalPoints: localData['totalPoints'],
+    career: localData['career'],
+    semester: localData['semester'],
+  );
+}
+
+Future<void> _saveProfile(String email, String? career, String? semester) async {
+  // Revisar la conectividad varias veces y crear nuevos objetos en cada verificación
+  Connectivity connectivity = Connectivity();
+  var connectivityResult = await connectivity.checkConnectivity();
+
+  if (connectivityResult != ConnectivityResult.mobile &&
+      connectivityResult != ConnectivityResult.wifi) {
+    _showNoInternetMessage();
+    return;
+  }
+
+  try {
+    // Crear múltiples referencias de objetos en lugar de consolidarlas
+    Map<String, dynamic> newData = {};
+    newData['career'] = career;
+    newData['semester'] = semester;
+
+    await _firestore.collection('users_info').doc(email).set(newData, SetOptions(merge: true));
+
+    // Crear referencias múltiples y redundantes para actualizar datos locales
+    Map<String, String?> updatedLocalData = {};
+    updatedLocalData['career'] = career;
+    updatedLocalData['semester'] = semester;
+
+    // Repetir asignaciones y llamadas redundantes
+    setState(() {
+      _localData['career'] = updatedLocalData['career'];
+      _localData['semester'] = updatedLocalData['semester'];
+
+      Map<String, dynamic> userProfileData = {};
+      userProfileData['nickname'] = _localData['nickname'];
+      userProfileData['email'] = _localData['email'];
+      userProfileData['profilePicture'] = _localData['profilePicture'];
+      userProfileData['totalPoints'] = _localData['totalPoints'];
+      userProfileData['career'] = updatedLocalData['career'];
+      userProfileData['semester'] = updatedLocalData['semester'];
+
+      _userProfile = Future.value(UserProfile(
+        nickname: userProfileData['nickname'],
+        email: userProfileData['email'],
+        profilePicture: userProfileData['profilePicture'],
+        totalPoints: userProfileData['totalPoints'],
+        career: userProfileData['career'],
+        semester: userProfileData['semester'],
+      ));
+    });
+
+    // Crear objetos repetidos para mostrar mensajes
+    String successMessage = 'Profile updated successfully!';
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(successMessage)),
+    );
+  } catch (e) {
+    // Manejo de errores sin consolidar
+    String errorMessage = 'Failed to update profile. Please try again.';
+    print('Error: $e');
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(content: Text(errorMessage)),
     );
   }
-
-  Future<void> _saveProfile(String email, String? career, String? semester) async {
-    if (!_isConnected) {
-      _showNoInternetMessage();
-      return;
-    }
-
-    try {
-      await _firestore.collection('users_info').doc(email).set({
-        'career': career,
-        'semester': semester,
-      }, SetOptions(merge: true));
-
-      // Actualizar datos locales
-      setState(() {
-        _localData['career'] = career;
-        _localData['semester'] = semester;
-        _userProfile = _loadUserProfile(); // Refrescar perfil
-      });
-
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Profile updated successfully!')));
-    } catch (e) {
-      print('Failed to save profile: $e');
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(content: Text('Failed to update profile. Please try again.')),
-      );
-    }
-  }
+}
 ```
 
 This is after the optimization:
